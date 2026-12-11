@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:43:47.326Z",
+  "updatedAt": "2026-12-11T13:43:59.617Z",
   "problems": [
     {
       "frontendId": "49",
@@ -224,6 +224,26 @@
           "path": "Easy/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "e4965b6b2bb5f9524f24f56f17be3284cff16121",
           "lastSyncedAt": "2026-12-11T13:40:05.865Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "Easy/0645-set-mismatch/",
+      "readmePath": "Easy/0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0645-set-mismatch.py",
+          "path": "Easy/0645-set-mismatch/0645-set-mismatch.py",
+          "sha": "055329a326f0bbd9892e2f819a0ee2ade15c944b",
+          "lastSyncedAt": "2026-12-11T13:43:59.617Z"
         }
       ]
     },
