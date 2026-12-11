@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T10:12:27.450Z",
+  "updatedAt": "2026-12-11T10:12:41.225Z",
   "problems": [
     {
       "frontendId": "1",
@@ -194,8 +194,8 @@
       "problemName": "1207-unique-number-of-occurrences",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
-      "folderPath": "1207-unique-number-of-occurrences/",
-      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "folderPath": "Easy/1207-unique-number-of-occurrences/",
+      "readmePath": "Easy/1207-unique-number-of-occurrences/README.md",
       "solutions": [
         {
           "language": "Java",
@@ -203,7 +203,7 @@
           "filename": "1207-unique-number-of-occurrences.java",
           "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
           "sha": "06070914af2f7043751751410c131164ad69a30f",
-          "lastSyncedAt": "2026-12-11T05:31:30.111Z"
+          "lastSyncedAt": "2026-12-11T10:12:41.225Z"
         }
       ]
     },
