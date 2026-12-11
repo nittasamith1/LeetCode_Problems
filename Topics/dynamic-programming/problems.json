@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T10:14:12.886Z",
+  "updatedAt": "2026-12-11T10:15:29.063Z",
   "problems": [
     {
       "frontendId": "5",
@@ -44,6 +44,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.py",
           "sha": "d79637901bb98cd6200bf2ea1a30d50d1719c2eb",
           "lastSyncedAt": "2026-12-11T10:10:22.322Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "Medium/0053-maximum-subarray/",
+      "readmePath": "Medium/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0053-maximum-subarray.py",
+          "path": "Medium/0053-maximum-subarray/0053-maximum-subarray.py",
+          "sha": "65051067d82e4d1e23f6e1472f908dbd1a8e7b00",
+          "lastSyncedAt": "2026-12-11T10:15:29.063Z"
         }
       ]
     },
