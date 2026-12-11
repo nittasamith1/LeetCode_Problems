@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:49:42.405Z",
+  "updatedAt": "2026-12-11T13:51:29.438Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
           "lastSyncedAt": "2026-12-11T13:49:06.908Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4044",
+      "title": "Count Good Cyclic Rotations",
+      "slug": "count-good-cyclic-rotations",
+      "problemName": "4044-count-good-cyclic-rotations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-cyclic-rotations/",
+      "folderPath": "Medium/4044-count-good-cyclic-rotations/",
+      "readmePath": "Medium/4044-count-good-cyclic-rotations/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4044-count-good-cyclic-rotations.py",
+          "path": "Medium/4044-count-good-cyclic-rotations/4044-count-good-cyclic-rotations.py",
+          "sha": "0cabe3f3175d18ea5ffa2b72ba6baa6f3a95965d",
+          "lastSyncedAt": "2026-12-11T13:51:29.438Z"
         }
       ]
     },
