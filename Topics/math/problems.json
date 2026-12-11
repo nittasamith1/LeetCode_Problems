@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:48:10.352Z",
+  "updatedAt": "2026-12-11T13:48:33.844Z",
   "problems": [
     {
       "frontendId": "9",
@@ -664,6 +664,26 @@
           "path": "2652-sum-multiples/2652-sum-multiples.py",
           "sha": "ff806074afb52fa2badb15a2bc650495381789f0",
           "lastSyncedAt": "2026-12-11T13:36:40.133Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4050",
+      "title": "Minimum Days to Score Exactly N Points",
+      "slug": "minimum-days-to-score-exactly-n-points",
+      "problemName": "4050-minimum-days-to-score-exactly-n-points",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-days-to-score-exactly-n-points/",
+      "folderPath": "Medium/4050-minimum-days-to-score-exactly-n-points/",
+      "readmePath": "Medium/4050-minimum-days-to-score-exactly-n-points/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4050-minimum-days-to-score-exactly-n-points.py",
+          "path": "Medium/4050-minimum-days-to-score-exactly-n-points/4050-minimum-days-to-score-exactly-n-points.py",
+          "sha": "dc203cc7a80e9d872bf697dbbd43f1eb2b18e98d",
+          "lastSyncedAt": "2026-12-11T13:48:33.844Z"
         }
       ]
     }
