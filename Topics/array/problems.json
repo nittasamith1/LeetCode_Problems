@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:32:10.192Z",
+  "updatedAt": "2026-12-11T13:32:21.710Z",
   "problems": [
     {
       "frontendId": "1",
@@ -554,8 +554,8 @@
       "problemName": "2073-time-needed-to-buy-tickets",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
-      "folderPath": "2073-time-needed-to-buy-tickets/",
-      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "folderPath": "Easy/2073-time-needed-to-buy-tickets/",
+      "readmePath": "Easy/2073-time-needed-to-buy-tickets/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -563,7 +563,7 @@
           "filename": "2073-time-needed-to-buy-tickets.py",
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.py",
           "sha": "a32f7653a1158e0ab6bd1ba7686a7893af525bbe",
-          "lastSyncedAt": "2026-12-11T10:09:23.046Z"
+          "lastSyncedAt": "2026-12-11T13:32:21.710Z"
         }
       ]
     },
