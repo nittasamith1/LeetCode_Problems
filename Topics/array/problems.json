@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:48:55.622Z",
+  "updatedAt": "2026-12-11T13:49:06.908Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1064,6 +1064,26 @@
           "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
           "lastSyncedAt": "2026-12-11T13:43:14.745Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "Easy/3483-unique-3-digit-even-numbers/",
+      "readmePath": "Easy/3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3483-unique-3-digit-even-numbers.py",
+          "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
+          "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
+          "lastSyncedAt": "2026-12-11T13:49:06.908Z"
         }
       ]
     },
