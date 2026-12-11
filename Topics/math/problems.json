@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T05:21:25.112Z",
+  "updatedAt": "2026-12-11T05:23:28.853Z",
   "problems": [
     {
       "frontendId": "319",
@@ -104,6 +104,26 @@
           "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "6c37dbba7a050c2de584c702ff5a72e71ad49f09",
           "lastSyncedAt": "2026-12-11T05:19:42.260Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2520",
+      "title": "Count the Digits That Divide a Number",
+      "slug": "count-the-digits-that-divide-a-number",
+      "problemName": "2520-count-the-digits-that-divide-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-digits-that-divide-a-number/",
+      "folderPath": "2520-count-the-digits-that-divide-a-number/",
+      "readmePath": "2520-count-the-digits-that-divide-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2520-count-the-digits-that-divide-a-number.py",
+          "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.py",
+          "sha": "b14956ab6c49dceebd37b5e7a3801daefe2631f7",
+          "lastSyncedAt": "2026-12-11T05:23:28.853Z"
         }
       ]
     }
