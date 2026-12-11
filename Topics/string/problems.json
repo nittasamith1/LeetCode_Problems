@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T05:23:36.124Z",
+  "updatedAt": "2026-12-11T05:23:56.797Z",
   "problems": [
     {
       "frontendId": "3",
@@ -184,6 +184,26 @@
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
           "lastSyncedAt": "2026-12-11T05:21:08.579Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1544",
+      "title": "Make The String Great",
+      "slug": "make-the-string-great",
+      "problemName": "1544-make-the-string-great",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-the-string-great/",
+      "folderPath": "1544-make-the-string-great/",
+      "readmePath": "1544-make-the-string-great/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1544-make-the-string-great.py",
+          "path": "1544-make-the-string-great/1544-make-the-string-great.py",
+          "sha": "cb56f159f9cacc3fdbb7b63d8b49086227e1aa36",
+          "lastSyncedAt": "2026-12-11T05:23:56.797Z"
         }
       ]
     },
