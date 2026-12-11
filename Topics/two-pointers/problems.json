@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T10:13:51.255Z",
+  "updatedAt": "2026-12-11T10:14:12.886Z",
   "problems": [
     {
       "frontendId": "5",
@@ -154,8 +154,8 @@
       "problemName": "0392-is-subsequence",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
-      "folderPath": "0392-is-subsequence/",
-      "readmePath": "0392-is-subsequence/README.md",
+      "folderPath": "Easy/0392-is-subsequence/",
+      "readmePath": "Easy/0392-is-subsequence/README.md",
       "solutions": [
         {
           "language": "Java",
@@ -163,7 +163,7 @@
           "filename": "0392-is-subsequence.java",
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
-          "lastSyncedAt": "2026-12-11T10:10:49.957Z"
+          "lastSyncedAt": "2026-12-11T10:14:12.886Z"
         }
       ]
     },
