@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-11T05:24:09.000Z",
+  "updatedAt": "2026-12-11T05:25:21.869Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "1c9aa9fca1d4dd27f238c8cfd291920bcfff9fcb",
           "lastSyncedAt": "2026-12-11T05:23:36.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1763-longest-nice-substring.py",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.py",
+          "sha": "011d45c82d695a6e0800384b40e1465a2dd647f1",
+          "lastSyncedAt": "2026-12-11T05:25:21.869Z"
         }
       ]
     },
