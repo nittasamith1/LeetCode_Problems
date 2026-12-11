@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T05:26:26.074Z",
+  "updatedAt": "2026-12-11T05:27:43.356Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.py",
           "sha": "011d45c82d695a6e0800384b40e1465a2dd647f1",
           "lastSyncedAt": "2026-12-11T05:25:21.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1832",
+      "title": "Check if the Sentence Is Pangram",
+      "slug": "check-if-the-sentence-is-pangram",
+      "problemName": "1832-check-if-the-sentence-is-pangram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/",
+      "folderPath": "1832-check-if-the-sentence-is-pangram/",
+      "readmePath": "1832-check-if-the-sentence-is-pangram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1832-check-if-the-sentence-is-pangram.py",
+          "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.py",
+          "sha": "5e354e1457c7cfb8064101aa609b61eabf1f5f90",
+          "lastSyncedAt": "2026-12-11T05:27:43.356Z"
         }
       ]
     },
