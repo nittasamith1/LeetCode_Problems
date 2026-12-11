@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T05:19:47.936Z",
+  "updatedAt": "2026-12-11T05:21:25.112Z",
   "problems": [
     {
       "frontendId": "319",
@@ -24,6 +24,26 @@
           "path": "0319-bulb-switcher/0319-bulb-switcher.py",
           "sha": "3f21a5563fd590e33d9d7960006089a381226fbe",
           "lastSyncedAt": "2026-12-11T05:19:30.987Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0342-power-of-four.cpp",
+          "path": "0342-power-of-four/0342-power-of-four.cpp",
+          "sha": "9e31ef46d9121fcb29ee3488bf19a7f1c8863efe",
+          "lastSyncedAt": "2026-12-11T05:21:25.112Z"
         }
       ]
     },
