@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-11T10:09:50.764Z",
+  "updatedAt": "2026-12-11T10:11:58.378Z",
   "problems": [
     {
       "frontendId": "20",
@@ -34,8 +34,8 @@
       "problemName": "1544-make-the-string-great",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/make-the-string-great/",
-      "folderPath": "1544-make-the-string-great/",
-      "readmePath": "1544-make-the-string-great/README.md",
+      "folderPath": "Easy/1544-make-the-string-great/",
+      "readmePath": "Easy/1544-make-the-string-great/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -43,7 +43,7 @@
           "filename": "1544-make-the-string-great.py",
           "path": "1544-make-the-string-great/1544-make-the-string-great.py",
           "sha": "cb56f159f9cacc3fdbb7b63d8b49086227e1aa36",
-          "lastSyncedAt": "2026-12-11T10:07:57.442Z"
+          "lastSyncedAt": "2026-12-11T10:11:58.378Z"
         }
       ]
     }
