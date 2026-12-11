@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-11T13:48:10.352Z",
+  "updatedAt": "2026-12-11T13:48:21.059Z",
   "problems": [
     {
       "frontendId": "54",
@@ -184,6 +184,26 @@
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.py",
           "sha": "a32f7653a1158e0ab6bd1ba7686a7893af525bbe",
           "lastSyncedAt": "2026-12-11T13:32:21.710Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4052",
+      "title": "Cyclically Shift Rows and Columns",
+      "slug": "cyclically-shift-rows-and-columns",
+      "problemName": "4052-cyclically-shift-rows-and-columns",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/cyclically-shift-rows-and-columns/",
+      "folderPath": "Easy/4052-cyclically-shift-rows-and-columns/",
+      "readmePath": "Easy/4052-cyclically-shift-rows-and-columns/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4052-cyclically-shift-rows-and-columns.py",
+          "path": "Easy/4052-cyclically-shift-rows-and-columns/4052-cyclically-shift-rows-and-columns.py",
+          "sha": "d2aa812540c796096ee24024f8e3f44f39ab98a9",
+          "lastSyncedAt": "2026-12-11T13:48:21.059Z"
         }
       ]
     },
