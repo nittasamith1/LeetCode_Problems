@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:40:47.059Z",
+  "updatedAt": "2026-12-11T13:40:56.516Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "Medium/0073-set-matrix-zeroes/0073-set-matrix-zeroes.py",
           "sha": "28d714a2d3ffd86de473f56210e4a23d478ab2a9",
           "lastSyncedAt": "2026-12-11T13:39:18.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Easy/0169-majority-element/",
+      "readmePath": "Easy/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "Easy/0169-majority-element/0169-majority-element.cpp",
+          "sha": "38f2576e4bb61bfed551e2f914841a4d3d3b402b",
+          "lastSyncedAt": "2026-12-11T13:40:56.516Z"
         }
       ]
     },
