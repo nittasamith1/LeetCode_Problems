@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T05:31:43.321Z",
+  "updatedAt": "2026-12-11T05:32:09.224Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.py",
           "sha": "0e8ab55cd1cbaa2e7423d7be0f9588eeb38e4263",
           "lastSyncedAt": "2026-12-11T05:25:43.317Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "problemName": "0438-find-all-anagrams-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+      "folderPath": "0438-find-all-anagrams-in-a-string/",
+      "readmePath": "0438-find-all-anagrams-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0438-find-all-anagrams-in-a-string.py",
+          "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
+          "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
+          "lastSyncedAt": "2026-12-11T05:32:09.224Z"
         }
       ]
     },
