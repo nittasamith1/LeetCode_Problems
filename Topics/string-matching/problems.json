@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-11T13:34:28.070Z",
+  "updatedAt": "2026-12-11T13:46:15.353Z",
   "problems": [
     {
       "frontendId": "28",
@@ -44,6 +44,26 @@
           "path": "0459-repeated-substring-pattern/0459-repeated-substring-pattern.py",
           "sha": "00588e92c616933821de561132b5d6d05e859862",
           "lastSyncedAt": "2026-12-11T13:34:28.070Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "problemName": "0796-rotate-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+      "folderPath": "Easy/0796-rotate-string/",
+      "readmePath": "Easy/0796-rotate-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0796-rotate-string.py",
+          "path": "Easy/0796-rotate-string/0796-rotate-string.py",
+          "sha": "2da7c36f406c7b11e3091b5ff28425549e6b1f2e",
+          "lastSyncedAt": "2026-12-11T13:46:15.353Z"
         }
       ]
     }
