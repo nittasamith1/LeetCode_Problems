@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:32:36.111Z",
+  "updatedAt": "2026-12-11T13:32:39.136Z",
   "problems": [
     {
       "frontendId": "3",
@@ -634,8 +634,8 @@
       "problemName": "2124-check-if-all-as-appears-before-all-bs",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
-      "folderPath": "2124-check-if-all-as-appears-before-all-bs/",
-      "readmePath": "2124-check-if-all-as-appears-before-all-bs/README.md",
+      "folderPath": "Easy/2124-check-if-all-as-appears-before-all-bs/",
+      "readmePath": "Easy/2124-check-if-all-as-appears-before-all-bs/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -643,7 +643,7 @@
           "filename": "2124-check-if-all-as-appears-before-all-bs.py",
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
           "sha": "f48334a302f26cdbdecb160e9ad3598a5bc08b79",
-          "lastSyncedAt": "2026-12-11T10:09:50.964Z"
+          "lastSyncedAt": "2026-12-11T13:32:39.136Z"
         }
       ]
     }
