@@ -5,7 +5,7 @@
     "name": "Z Algorithm",
     "tagId": "86036"
   },
-  "updatedAt": "2026-12-11T05:22:51.734Z",
+  "updatedAt": "2026-12-11T05:24:26.932Z",
   "problems": [
     {
       "frontendId": "28",
@@ -24,6 +24,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
           "lastSyncedAt": "2026-12-11T05:22:51.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "459",
+      "title": "Repeated Substring Pattern",
+      "slug": "repeated-substring-pattern",
+      "problemName": "0459-repeated-substring-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/repeated-substring-pattern/",
+      "folderPath": "0459-repeated-substring-pattern/",
+      "readmePath": "0459-repeated-substring-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0459-repeated-substring-pattern.py",
+          "path": "0459-repeated-substring-pattern/0459-repeated-substring-pattern.py",
+          "sha": "00588e92c616933821de561132b5d6d05e859862",
+          "lastSyncedAt": "2026-12-11T05:24:26.932Z"
         }
       ]
     }
