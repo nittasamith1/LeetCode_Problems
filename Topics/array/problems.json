@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:43:14.745Z",
+  "updatedAt": "2026-12-11T13:43:25.368Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "Easy/0219-contains-duplicate-ii/0219-contains-duplicate-ii.py",
           "sha": "6794776fd1142870172b6ca71850dee8f2aede79",
           "lastSyncedAt": "2026-12-11T13:41:16.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "Medium/0287-find-the-duplicate-number/",
+      "readmePath": "Medium/0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0287-find-the-duplicate-number.py",
+          "path": "Medium/0287-find-the-duplicate-number/0287-find-the-duplicate-number.py",
+          "sha": "4e9edc7748cd54d489d8fd820cef59f0341656fd",
+          "lastSyncedAt": "2026-12-11T13:43:25.368Z"
         }
       ]
     },
