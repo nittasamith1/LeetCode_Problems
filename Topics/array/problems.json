@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:31:34.610Z",
+  "updatedAt": "2026-12-11T13:31:40.449Z",
   "problems": [
     {
       "frontendId": "1",
@@ -14,8 +14,8 @@
       "problemName": "0001-two-sum",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
-      "folderPath": "0001-two-sum/",
-      "readmePath": "0001-two-sum/README.md",
+      "folderPath": "Easy/0001-two-sum/",
+      "readmePath": "Easy/0001-two-sum/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -23,7 +23,7 @@
           "filename": "0001-two-sum.py",
           "path": "0001-two-sum/0001-two-sum.py",
           "sha": "ff01989c9f5987696badef657817720635358105",
-          "lastSyncedAt": "2026-12-11T10:01:21.082Z"
+          "lastSyncedAt": "2026-12-11T13:31:40.449Z"
         }
       ]
     },
