@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:51:41.717Z",
+  "updatedAt": "2026-12-11T13:58:06.948Z",
   "problems": [
     {
       "frontendId": "3",
@@ -364,6 +364,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
           "lastSyncedAt": "2026-12-11T13:35:51.670Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "402",
+      "title": "Remove K Digits",
+      "slug": "remove-k-digits",
+      "problemName": "0402-remove-k-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+      "folderPath": "Medium/0402-remove-k-digits/",
+      "readmePath": "Medium/0402-remove-k-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0402-remove-k-digits.java",
+          "path": "Medium/0402-remove-k-digits/0402-remove-k-digits.java",
+          "sha": "12b27ba5d5279ba8dd9146aaaae9db5b29ff073f",
+          "lastSyncedAt": "2026-12-11T13:58:06.948Z"
         }
       ]
     },
