@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "stack",
+    "name": "Stack",
+    "tagId": "15"
+  },
+  "updatedAt": "2026-12-11T05:23:56.797Z",
+  "problems": [
+    {
+      "frontendId": "1544",
+      "title": "Make The String Great",
+      "slug": "make-the-string-great",
+      "problemName": "1544-make-the-string-great",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-the-string-great/",
+      "folderPath": "1544-make-the-string-great/",
+      "readmePath": "1544-make-the-string-great/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1544-make-the-string-great.py",
+          "path": "1544-make-the-string-great/1544-make-the-string-great.py",
+          "sha": "cb56f159f9cacc3fdbb7b63d8b49086227e1aa36",
+          "lastSyncedAt": "2026-12-11T05:23:56.797Z"
+        }
+      ]
+    }
+  ]
+}
