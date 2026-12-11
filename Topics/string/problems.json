@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:44:27.079Z",
+  "updatedAt": "2026-12-11T13:46:03.501Z",
   "problems": [
     {
       "frontendId": "3",
@@ -504,6 +504,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.py",
           "sha": "9ab1b982e7f40fbb760c944bcedb1e8ea91845c4",
           "lastSyncedAt": "2026-12-11T13:33:56.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "Easy/1021-remove-outermost-parentheses/",
+      "readmePath": "Easy/1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1021-remove-outermost-parentheses.py",
+          "path": "Easy/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.py",
+          "sha": "7c202fd0405eec97409b600a0f6442e8080c5a47",
+          "lastSyncedAt": "2026-12-11T13:46:03.501Z"
         }
       ]
     },
