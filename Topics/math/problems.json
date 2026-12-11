@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:47:46.294Z",
+  "updatedAt": "2026-12-11T13:47:52.845Z",
   "problems": [
     {
       "frontendId": "9",
@@ -124,6 +124,26 @@
           "path": "0231-power-of-two/0231-power-of-two.java",
           "sha": "5d9f3895d92c6bbb1df0e8f3e5e9b89065e23638",
           "lastSyncedAt": "2026-12-11T13:36:23.683Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "263",
+      "title": "Ugly Number",
+      "slug": "ugly-number",
+      "problemName": "0263-ugly-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number/",
+      "folderPath": "Easy/0263-ugly-number/",
+      "readmePath": "Easy/0263-ugly-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0263-ugly-number.py",
+          "path": "Easy/0263-ugly-number/0263-ugly-number.py",
+          "sha": "f84d2642db2ed7ca8590a31dced74ab7baa7a8e8",
+          "lastSyncedAt": "2026-12-11T13:47:52.845Z"
         }
       ]
     },
