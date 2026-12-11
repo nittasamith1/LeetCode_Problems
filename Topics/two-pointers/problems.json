@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T10:10:26.709Z",
+  "updatedAt": "2026-12-11T10:10:49.957Z",
   "problems": [
     {
       "frontendId": "5",
@@ -163,7 +163,7 @@
           "filename": "0392-is-subsequence.java",
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
-          "lastSyncedAt": "2026-12-11T05:27:19.623Z"
+          "lastSyncedAt": "2026-12-11T10:10:49.957Z"
         }
       ]
     },
