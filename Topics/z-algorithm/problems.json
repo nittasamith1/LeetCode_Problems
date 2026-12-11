@@ -5,7 +5,7 @@
     "name": "Z Algorithm",
     "tagId": "86036"
   },
-  "updatedAt": "2026-12-11T13:34:28.070Z",
+  "updatedAt": "2026-12-11T14:01:48.320Z",
   "problems": [
     {
       "frontendId": "28",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
-          "lastSyncedAt": "2026-12-11T13:33:40.250Z"
+          "lastSyncedAt": "2026-12-11T14:01:48.320Z"
         }
       ]
     },
