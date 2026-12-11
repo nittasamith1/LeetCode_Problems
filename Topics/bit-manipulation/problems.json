@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T05:21:08.579Z",
+  "updatedAt": "2026-12-11T05:21:25.112Z",
   "problems": [
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0342-power-of-four.cpp",
+          "path": "0342-power-of-four/0342-power-of-four.cpp",
+          "sha": "9e31ef46d9121fcb29ee3488bf19a7f1c8863efe",
+          "lastSyncedAt": "2026-12-11T05:21:25.112Z"
+        }
+      ]
+    },
     {
       "frontendId": "1371",
       "title": "Find the Longest Substring Containing Vowels in Even Counts",
