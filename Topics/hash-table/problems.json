@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:47:17.204Z",
+  "updatedAt": "2026-12-11T13:48:44.405Z",
   "problems": [
     {
       "frontendId": "1",
@@ -584,6 +584,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.py",
           "sha": "3db2dc87c8aa9143e1411cd6bab6be6259750912",
           "lastSyncedAt": "2026-12-11T13:34:19.157Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4049",
+      "title": "Count Values With Equally Spaced Occurrences II",
+      "slug": "count-values-with-equally-spaced-occurrences-ii",
+      "problemName": "4049-count-values-with-equally-spaced-occurrences-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-ii/",
+      "folderPath": "Medium/4049-count-values-with-equally-spaced-occurrences-ii/",
+      "readmePath": "Medium/4049-count-values-with-equally-spaced-occurrences-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4049-count-values-with-equally-spaced-occurrences-ii.py",
+          "path": "Medium/4049-count-values-with-equally-spaced-occurrences-ii/4049-count-values-with-equally-spaced-occurrences-ii.py",
+          "sha": "8255bbee9a27455fea5d78e6e4263b745d68c8fb",
+          "lastSyncedAt": "2026-12-11T13:48:44.405Z"
         }
       ]
     },
