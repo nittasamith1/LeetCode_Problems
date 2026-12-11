@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:42:46.049Z",
+  "updatedAt": "2026-12-11T13:42:53.798Z",
   "problems": [
     {
       "frontendId": "48",
@@ -224,6 +224,26 @@
           "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "6c37dbba7a050c2de584c702ff5a72e71ad49f09",
           "lastSyncedAt": "2026-12-11T13:32:02.355Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "Easy/1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "Easy/1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.py",
+          "path": "Easy/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.py",
+          "sha": "2c624bad99859a2cdbd669402ffabae6e67d3882",
+          "lastSyncedAt": "2026-12-11T13:42:53.798Z"
         }
       ]
     },
