@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-11T10:13:04.188Z",
+  "updatedAt": "2026-12-11T10:16:17.862Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0438-find-all-anagrams-in-a-string.py",
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
           "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
-          "lastSyncedAt": "2026-12-11T10:13:04.188Z"
+          "lastSyncedAt": "2026-12-11T10:16:17.862Z"
         }
       ]
     },
