@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:51:21.014Z",
+  "updatedAt": "2026-12-11T13:51:41.717Z",
   "problems": [
     {
       "frontendId": "3",
@@ -804,6 +804,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
           "sha": "f48334a302f26cdbdecb160e9ad3598a5bc08b79",
           "lastSyncedAt": "2026-12-11T13:32:39.136Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4043",
+      "title": "Count Rotations With Exactly K Equal Adjacent Pairs",
+      "slug": "count-rotations-with-exactly-k-equal-adjacent-pairs",
+      "problemName": "4043-count-rotations-with-exactly-k-equal-adjacent-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-rotations-with-exactly-k-equal-adjacent-pairs/",
+      "folderPath": "Easy/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/",
+      "readmePath": "Easy/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4043-count-rotations-with-exactly-k-equal-adjacent-pairs.py",
+          "path": "Easy/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/4043-count-rotations-with-exactly-k-equal-adjacent-pairs.py",
+          "sha": "4f5ccc7916bf2c319703f7660d08e1b147b78bfa",
+          "lastSyncedAt": "2026-12-11T13:51:41.717Z"
         }
       ]
     }
