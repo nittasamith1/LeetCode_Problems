@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-11T05:21:08.579Z",
+  "problems": [
+    {
+      "frontendId": "1371",
+      "title": "Find the Longest Substring Containing Vowels in Even Counts",
+      "slug": "find-the-longest-substring-containing-vowels-in-even-counts",
+      "problemName": "1371-find-the-longest-substring-containing-vowels-in-even-counts",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts/",
+      "folderPath": "1371-find-the-longest-substring-containing-vowels-in-even-counts/",
+      "readmePath": "1371-find-the-longest-substring-containing-vowels-in-even-counts/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
+          "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
+          "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
+          "lastSyncedAt": "2026-12-11T05:21:08.579Z"
+        }
+      ]
+    }
+  ]
+}
