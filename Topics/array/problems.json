@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:40:16.990Z",
+  "updatedAt": "2026-12-11T13:40:28.257Z",
   "problems": [
     {
       "frontendId": "1",
@@ -364,6 +364,26 @@
           "path": "Easy/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "e4965b6b2bb5f9524f24f56f17be3284cff16121",
           "lastSyncedAt": "2026-12-11T13:40:05.865Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "Easy/0724-find-pivot-index/",
+      "readmePath": "Easy/0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0724-find-pivot-index.java",
+          "path": "Easy/0724-find-pivot-index/0724-find-pivot-index.java",
+          "sha": "84d24250eccf2900f6f1a934343cfa23ffb9d78c",
+          "lastSyncedAt": "2026-12-11T13:40:28.257Z"
         }
       ]
     },
