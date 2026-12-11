@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T10:16:41.928Z",
+  "updatedAt": "2026-12-11T10:16:53.995Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "Easy/0766-toeplitz-matrix/0766-toeplitz-matrix.py",
           "sha": "20a4be9aead1da0e560c5e656bdeee021fa418e3",
           "lastSyncedAt": "2026-12-11T10:14:51.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "769",
+      "title": "Max Chunks To Make Sorted",
+      "slug": "max-chunks-to-make-sorted",
+      "problemName": "0769-max-chunks-to-make-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-chunks-to-make-sorted/",
+      "folderPath": "Medium/0769-max-chunks-to-make-sorted/",
+      "readmePath": "Medium/0769-max-chunks-to-make-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0769-max-chunks-to-make-sorted.py",
+          "path": "Medium/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
+          "sha": "ffd5262e465483eb5558905fca93070d61cd823c",
+          "lastSyncedAt": "2026-12-11T10:16:53.995Z"
         }
       ]
     },
