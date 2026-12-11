@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:46:15.353Z",
+  "updatedAt": "2026-12-11T13:47:05.845Z",
   "problems": [
     {
       "frontendId": "3",
@@ -344,6 +344,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
           "lastSyncedAt": "2026-12-11T13:35:51.670Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "405",
+      "title": "Convert a Number to Hexadecimal",
+      "slug": "convert-a-number-to-hexadecimal",
+      "problemName": "0405-convert-a-number-to-hexadecimal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/",
+      "folderPath": "Easy/0405-convert-a-number-to-hexadecimal/",
+      "readmePath": "Easy/0405-convert-a-number-to-hexadecimal/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0405-convert-a-number-to-hexadecimal.py",
+          "path": "Easy/0405-convert-a-number-to-hexadecimal/0405-convert-a-number-to-hexadecimal.py",
+          "sha": "ddea002d11b2fbc037c32cf44371b50089dbd617",
+          "lastSyncedAt": "2026-12-11T13:47:05.845Z"
         }
       ]
     },
