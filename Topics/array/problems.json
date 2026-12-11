@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T10:16:53.995Z",
+  "updatedAt": "2026-12-11T10:17:16.006Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "Easy/4065-rearrange-array-by-removing-distinct-values/4065-rearrange-array-by-removing-distinct-values.py",
           "sha": "ae2f4afe49980bf9ad5b31fc9f4da29ef1388f4a",
           "lastSyncedAt": "2026-12-11T10:14:21.114Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4066",
+      "title": "Maximum Equal Adjacent Pairs After at Most One Replacement",
+      "slug": "maximum-equal-adjacent-pairs-after-at-most-one-replacement",
+      "problemName": "4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/",
+      "folderPath": "Medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/",
+      "readmePath": "Medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py",
+          "path": "Medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py",
+          "sha": "bc5e1ec396067f7671a02a9e207c6cbabfbe2a02",
+          "lastSyncedAt": "2026-12-11T10:17:16.006Z"
         }
       ]
     }
