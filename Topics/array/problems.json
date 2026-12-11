@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:42:27.011Z",
+  "updatedAt": "2026-12-11T13:42:37.302Z",
   "problems": [
     {
       "frontendId": "1",
@@ -664,6 +664,26 @@
           "path": "Easy/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.py",
           "sha": "9c7f5ca64e820ecd60cf852720b0e824489c628d",
           "lastSyncedAt": "2026-12-11T13:42:18.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "Easy/1480-running-sum-of-1d-array/",
+      "readmePath": "Easy/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "7eb628919fc230312caeea1b93cc3e97fc08bde6",
+          "lastSyncedAt": "2026-12-11T13:42:37.302Z"
         }
       ]
     },
