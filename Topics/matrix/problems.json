@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T10:14:51.203Z",
+  "updatedAt": "2026-12-11T10:15:01.375Z",
   "problems": [
+    {
+      "frontendId": "59",
+      "title": "Spiral Matrix II",
+      "slug": "spiral-matrix-ii",
+      "problemName": "0059-spiral-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-ii/",
+      "folderPath": "Medium/0059-spiral-matrix-ii/",
+      "readmePath": "Medium/0059-spiral-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0059-spiral-matrix-ii.py",
+          "path": "Medium/0059-spiral-matrix-ii/0059-spiral-matrix-ii.py",
+          "sha": "fbce312a9e5ef59f45ab9efae40778b7e2a6b0ca",
+          "lastSyncedAt": "2026-12-11T10:15:01.375Z"
+        }
+      ]
+    },
     {
       "frontendId": "766",
       "title": "Toeplitz Matrix",
