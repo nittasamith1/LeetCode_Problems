@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T10:11:58.377Z",
+  "updatedAt": "2026-12-11T10:12:02.973Z",
   "problems": [
     {
       "frontendId": "168",
@@ -214,8 +214,8 @@
       "problemName": "2544-alternating-digit-sum",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/alternating-digit-sum/",
-      "folderPath": "2544-alternating-digit-sum/",
-      "readmePath": "2544-alternating-digit-sum/README.md",
+      "folderPath": "Easy/2544-alternating-digit-sum/",
+      "readmePath": "Easy/2544-alternating-digit-sum/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -223,7 +223,7 @@
           "filename": "2544-alternating-digit-sum.py",
           "path": "2544-alternating-digit-sum/2544-alternating-digit-sum.py",
           "sha": "965a3d64528c7bcd7db5ebdd2e5d8437bb60c68a",
-          "lastSyncedAt": "2026-12-11T05:29:58.143Z"
+          "lastSyncedAt": "2026-12-11T10:12:02.973Z"
         }
       ]
     },
