@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T10:13:39.926Z",
+  "updatedAt": "2026-12-11T10:14:02.086Z",
   "problems": [
     {
       "frontendId": "1",
@@ -34,8 +34,8 @@
       "problemName": "0014-longest-common-prefix",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
-      "folderPath": "0014-longest-common-prefix/",
-      "readmePath": "0014-longest-common-prefix/README.md",
+      "folderPath": "Easy/0014-longest-common-prefix/",
+      "readmePath": "Easy/0014-longest-common-prefix/README.md",
       "solutions": [
         {
           "language": "C++",
@@ -43,7 +43,7 @@
           "filename": "0014-longest-common-prefix.cpp",
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.cpp",
           "sha": "b9148b135ced44376d4b0bcd79e679a5f9d1f7a8",
-          "lastSyncedAt": "2026-12-11T10:10:38.827Z"
+          "lastSyncedAt": "2026-12-11T10:14:02.086Z"
         }
       ]
     },
