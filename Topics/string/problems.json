@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T05:21:59.652Z",
+  "updatedAt": "2026-12-11T05:22:09.994Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.py",
           "sha": "4b867a6d01bfb99e2514b9ac1211d225a3357086",
           "lastSyncedAt": "2026-12-11T05:21:59.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0451-sort-characters-by-frequency.py",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
+          "sha": "fc95200b0f7e1ec795e1cb4fd7763996880a3acd",
+          "lastSyncedAt": "2026-12-11T05:22:09.994Z"
         }
       ]
     },
