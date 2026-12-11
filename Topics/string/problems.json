@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:32:59.801Z",
+  "updatedAt": "2026-12-11T13:33:10.448Z",
   "problems": [
     {
       "frontendId": "3",
@@ -234,8 +234,8 @@
       "problemName": "0205-isomorphic-strings",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
-      "folderPath": "0205-isomorphic-strings/",
-      "readmePath": "0205-isomorphic-strings/README.md",
+      "folderPath": "Easy/0205-isomorphic-strings/",
+      "readmePath": "Easy/0205-isomorphic-strings/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -243,7 +243,7 @@
           "filename": "0205-isomorphic-strings.py",
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.py",
           "sha": "4b867a6d01bfb99e2514b9ac1211d225a3357086",
-          "lastSyncedAt": "2026-12-11T10:10:36.237Z"
+          "lastSyncedAt": "2026-12-11T13:33:10.448Z"
         }
       ]
     },
