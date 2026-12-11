@@ -5,7 +5,7 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-12-11T10:14:02.086Z",
+  "updatedAt": "2026-12-11T13:35:44.523Z",
   "problems": [
     {
       "frontendId": "14",
@@ -23,7 +23,7 @@
           "filename": "0014-longest-common-prefix.cpp",
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.cpp",
           "sha": "b9148b135ced44376d4b0bcd79e679a5f9d1f7a8",
-          "lastSyncedAt": "2026-12-11T10:14:02.086Z"
+          "lastSyncedAt": "2026-12-11T13:35:44.523Z"
         }
       ]
     }
