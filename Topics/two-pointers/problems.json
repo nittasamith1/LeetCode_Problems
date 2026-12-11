@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T13:43:25.368Z",
+  "updatedAt": "2026-12-11T13:45:46.051Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
           "lastSyncedAt": "2026-12-11T13:35:51.670Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "Easy/0455-assign-cookies/",
+      "readmePath": "Easy/0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0455-assign-cookies.py",
+          "path": "Easy/0455-assign-cookies/0455-assign-cookies.py",
+          "sha": "b5c92c05a775b904537883d12cee61dd06bf430e",
+          "lastSyncedAt": "2026-12-11T13:45:46.051Z"
         }
       ]
     },
