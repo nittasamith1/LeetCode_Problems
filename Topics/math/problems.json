@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:44:14.008Z",
+  "updatedAt": "2026-12-11T13:46:25.726Z",
   "problems": [
     {
       "frontendId": "48",
@@ -304,6 +304,26 @@
           "path": "Easy/1512-number-of-good-pairs/1512-number-of-good-pairs.py",
           "sha": "4fd15e58c0eca8eb882e3875c5616dabddb7ec45",
           "lastSyncedAt": "2026-12-11T13:44:14.008Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1523",
+      "title": "Count Odd Numbers in an Interval Range",
+      "slug": "count-odd-numbers-in-an-interval-range",
+      "problemName": "1523-count-odd-numbers-in-an-interval-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/",
+      "folderPath": "Easy/1523-count-odd-numbers-in-an-interval-range/",
+      "readmePath": "Easy/1523-count-odd-numbers-in-an-interval-range/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1523-count-odd-numbers-in-an-interval-range.py",
+          "path": "Easy/1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.py",
+          "sha": "ebac4b4e8a9f06eced32f01a1db92680460894b3",
+          "lastSyncedAt": "2026-12-11T13:46:25.726Z"
         }
       ]
     },
