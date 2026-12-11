@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:51:53.044Z",
+  "updatedAt": "2026-12-11T13:52:10.808Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
           "lastSyncedAt": "2026-12-11T13:49:06.908Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "problemName": "3903-smallest-stable-index-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-i/",
+      "folderPath": "Easy/3903-smallest-stable-index-i/",
+      "readmePath": "Easy/3903-smallest-stable-index-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3903-smallest-stable-index-i.py",
+          "path": "Easy/3903-smallest-stable-index-i/3903-smallest-stable-index-i.py",
+          "sha": "012af9307dca20ce43bd4c6d32a4819149875bd3",
+          "lastSyncedAt": "2026-12-11T13:52:10.808Z"
         }
       ]
     },
