@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-11T10:09:32.661Z",
+  "updatedAt": "2026-12-11T13:32:28.816Z",
   "problems": [
     {
       "frontendId": "933",
@@ -14,8 +14,8 @@
       "problemName": "0933-number-of-recent-calls",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/number-of-recent-calls/",
-      "folderPath": "0933-number-of-recent-calls/",
-      "readmePath": "0933-number-of-recent-calls/README.md",
+      "folderPath": "Easy/0933-number-of-recent-calls/",
+      "readmePath": "Easy/0933-number-of-recent-calls/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -23,7 +23,7 @@
           "filename": "0933-number-of-recent-calls.py",
           "path": "0933-number-of-recent-calls/0933-number-of-recent-calls.py",
           "sha": "23e4a96315ec955634e2c3d257722ab7efc746f8",
-          "lastSyncedAt": "2026-12-11T10:09:32.661Z"
+          "lastSyncedAt": "2026-12-11T13:32:28.816Z"
         }
       ]
     }
