@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "monotonic-stack",
+    "name": "Monotonic Stack",
+    "tagId": "61054"
+  },
+  "updatedAt": "2026-12-11T13:39:40.174Z",
+  "problems": [
+    {
+      "frontendId": "769",
+      "title": "Max Chunks To Make Sorted",
+      "slug": "max-chunks-to-make-sorted",
+      "problemName": "0769-max-chunks-to-make-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-chunks-to-make-sorted/",
+      "folderPath": "Medium/0769-max-chunks-to-make-sorted/",
+      "readmePath": "Medium/0769-max-chunks-to-make-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0769-max-chunks-to-make-sorted.py",
+          "path": "Medium/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
+          "sha": "ffd5262e465483eb5558905fca93070d61cd823c",
+          "lastSyncedAt": "2026-12-11T13:39:40.174Z"
+        }
+      ]
+    }
+  ]
+}
