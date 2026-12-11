@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T10:10:00.932Z",
+  "updatedAt": "2026-12-11T10:10:11.564Z",
   "problems": [
     {
       "frontendId": "231",
@@ -43,7 +43,7 @@
           "filename": "0342-power-of-four.cpp",
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "9e31ef46d9121fcb29ee3488bf19a7f1c8863efe",
-          "lastSyncedAt": "2026-12-11T10:04:11.785Z"
+          "lastSyncedAt": "2026-12-11T10:10:11.564Z"
         }
       ]
     },
