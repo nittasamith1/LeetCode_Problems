@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:42:37.302Z",
+  "updatedAt": "2026-12-11T13:43:14.745Z",
   "problems": [
     {
       "frontendId": "1",
@@ -804,6 +804,26 @@
           "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
           "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
           "lastSyncedAt": "2026-12-11T13:36:45.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2529",
+      "title": "Maximum Count of Positive Integer and Negative Integer",
+      "slug": "maximum-count-of-positive-integer-and-negative-integer",
+      "problemName": "2529-maximum-count-of-positive-integer-and-negative-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/",
+      "folderPath": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/",
+      "readmePath": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2529-maximum-count-of-positive-integer-and-negative-integer.py",
+          "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
+          "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
+          "lastSyncedAt": "2026-12-11T13:43:14.745Z"
         }
       ]
     },
