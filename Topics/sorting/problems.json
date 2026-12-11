@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:44:54.905Z",
+  "updatedAt": "2026-12-11T13:45:22.158Z",
   "problems": [
     {
       "frontendId": "49",
@@ -344,6 +344,26 @@
           "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
           "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
           "lastSyncedAt": "2026-12-11T13:36:45.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4057",
+      "title": "Number of Intersecting Interval Pairs II",
+      "slug": "number-of-intersecting-interval-pairs-ii",
+      "problemName": "4057-number-of-intersecting-interval-pairs-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-intersecting-interval-pairs-ii/",
+      "folderPath": "Medium/4057-number-of-intersecting-interval-pairs-ii/",
+      "readmePath": "Medium/4057-number-of-intersecting-interval-pairs-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4057-number-of-intersecting-interval-pairs-ii.py",
+          "path": "Medium/4057-number-of-intersecting-interval-pairs-ii/4057-number-of-intersecting-interval-pairs-ii.py",
+          "sha": "6adfcb93b3fa6c9e3c54fbb814f14ea202e15da2",
+          "lastSyncedAt": "2026-12-11T13:45:22.158Z"
         }
       ]
     },
