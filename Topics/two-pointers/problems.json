@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T13:33:56.527Z",
+  "updatedAt": "2026-12-11T13:34:38.025Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.py",
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
           "sha": "5ea54d3ebde52a67f8b64fb5eb5821e322635b54",
-          "lastSyncedAt": "2026-12-11T10:12:28.274Z"
+          "lastSyncedAt": "2026-12-11T13:34:38.025Z"
         }
       ]
     },
