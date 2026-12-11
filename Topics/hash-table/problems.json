@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:31:40.449Z",
+  "updatedAt": "2026-12-11T13:32:42.292Z",
   "problems": [
     {
       "frontendId": "1",
@@ -294,8 +294,8 @@
       "problemName": "1371-find-the-longest-substring-containing-vowels-in-even-counts",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts/",
-      "folderPath": "1371-find-the-longest-substring-containing-vowels-in-even-counts/",
-      "readmePath": "1371-find-the-longest-substring-containing-vowels-in-even-counts/README.md",
+      "folderPath": "Medium/1371-find-the-longest-substring-containing-vowels-in-even-counts/",
+      "readmePath": "Medium/1371-find-the-longest-substring-containing-vowels-in-even-counts/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -303,7 +303,7 @@
           "filename": "1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
-          "lastSyncedAt": "2026-12-11T10:09:57.455Z"
+          "lastSyncedAt": "2026-12-11T13:32:42.292Z"
         }
       ]
     },
