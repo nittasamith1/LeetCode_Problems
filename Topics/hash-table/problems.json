@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T05:31:30.111Z",
+  "updatedAt": "2026-12-11T05:31:43.321Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.py",
           "sha": "4b867a6d01bfb99e2514b9ac1211d225a3357086",
           "lastSyncedAt": "2026-12-11T05:21:59.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "4981488554d736f2608b935f19fc30878ee63497",
+          "lastSyncedAt": "2026-12-11T05:31:43.321Z"
         }
       ]
     },
