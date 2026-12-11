@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T05:27:43.356Z",
+  "updatedAt": "2026-12-11T05:31:30.111Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0819-most-common-word/0819-most-common-word.py",
           "sha": "dc286f6c347e3752d1f9ae30dad09b90bc26f064",
           "lastSyncedAt": "2026-12-11T05:22:36.209Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1207-unique-number-of-occurrences.java",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
+          "sha": "06070914af2f7043751751410c131164ad69a30f",
+          "lastSyncedAt": "2026-12-11T05:31:30.111Z"
         }
       ]
     },
