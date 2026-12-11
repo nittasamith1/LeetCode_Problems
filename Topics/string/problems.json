@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T05:27:03.147Z",
+  "updatedAt": "2026-12-11T05:27:19.623Z",
   "problems": [
     {
       "frontendId": "3",
@@ -224,6 +224,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.py",
           "sha": "f75acabbc8f3c39fa83b0e47921602ac84b64774",
           "lastSyncedAt": "2026-12-11T05:26:08.657Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
+          "lastSyncedAt": "2026-12-11T05:27:19.623Z"
         }
       ]
     },
