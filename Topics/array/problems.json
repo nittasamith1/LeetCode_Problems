@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T05:20:58.267Z",
+  "updatedAt": "2026-12-11T05:22:36.209Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "37308f86cdc9e719707a4ebf64def54fa468073d",
           "lastSyncedAt": "2026-12-11T05:19:36.855Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "819",
+      "title": "Most Common Word",
+      "slug": "most-common-word",
+      "problemName": "0819-most-common-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-common-word/",
+      "folderPath": "0819-most-common-word/",
+      "readmePath": "0819-most-common-word/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0819-most-common-word.py",
+          "path": "0819-most-common-word/0819-most-common-word.py",
+          "sha": "dc286f6c347e3752d1f9ae30dad09b90bc26f064",
+          "lastSyncedAt": "2026-12-11T05:22:36.209Z"
         }
       ]
     },
