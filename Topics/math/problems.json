@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T05:23:28.853Z",
+  "updatedAt": "2026-12-11T05:28:25.891Z",
   "problems": [
     {
       "frontendId": "319",
@@ -24,6 +24,26 @@
           "path": "0319-bulb-switcher/0319-bulb-switcher.py",
           "sha": "3f21a5563fd590e33d9d7960006089a381226fbe",
           "lastSyncedAt": "2026-12-11T05:19:30.987Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "0326-power-of-three/",
+      "readmePath": "0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0326-power-of-three.java",
+          "path": "0326-power-of-three/0326-power-of-three.java",
+          "sha": "c7fb384fc0f581e05dc60a78ff691961ac60b08d",
+          "lastSyncedAt": "2026-12-11T05:28:25.891Z"
         }
       ]
     },
