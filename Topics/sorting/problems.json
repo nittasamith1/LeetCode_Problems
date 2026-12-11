@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T10:17:07.511Z",
+  "updatedAt": "2026-12-11T10:17:18.272Z",
   "problems": [
     {
       "frontendId": "49",
@@ -104,6 +104,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
           "sha": "fc95200b0f7e1ec795e1cb4fd7763996880a3acd",
           "lastSyncedAt": "2026-12-11T10:10:43.943Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "Easy/0561-array-partition/",
+      "readmePath": "Easy/0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0561-array-partition.py",
+          "path": "Easy/0561-array-partition/0561-array-partition.py",
+          "sha": "4a304b9e3d6abeae6721ef90a948a7fa5e0f91a3",
+          "lastSyncedAt": "2026-12-11T10:17:18.272Z"
         }
       ]
     },
