@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T13:40:16.990Z",
+  "updatedAt": "2026-12-11T13:42:27.011Z",
   "problems": [
     {
       "frontendId": "48",
@@ -164,6 +164,26 @@
           "path": "Easy/1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
           "sha": "e3af55148d108b28b0158b4a1b87ce677042ef57",
           "lastSyncedAt": "2026-12-11T13:38:54.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "problemName": "1672-richest-customer-wealth",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/richest-customer-wealth/",
+      "folderPath": "Easy/1672-richest-customer-wealth/",
+      "readmePath": "Easy/1672-richest-customer-wealth/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1672-richest-customer-wealth.py",
+          "path": "Easy/1672-richest-customer-wealth/1672-richest-customer-wealth.py",
+          "sha": "e1309162f0dfe6db20f9994f7707cbe047ce87ed",
+          "lastSyncedAt": "2026-12-11T13:42:27.011Z"
         }
       ]
     }
