@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-11T13:40:56.516Z",
+  "updatedAt": "2026-12-11T13:49:42.405Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "Easy/0169-majority-element/0169-majority-element.cpp",
           "sha": "38f2576e4bb61bfed551e2f914841a4d3d3b402b",
           "lastSyncedAt": "2026-12-11T13:40:56.516Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "Hard/0493-reverse-pairs/",
+      "readmePath": "Hard/0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0493-reverse-pairs.py",
+          "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
+          "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
+          "lastSyncedAt": "2026-12-11T13:49:42.405Z"
         }
       ]
     },
