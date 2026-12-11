@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:46:53.348Z",
+  "updatedAt": "2026-12-11T13:46:59.355Z",
   "problems": [
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "Easy/0009-palindrome-number/",
+      "readmePath": "Easy/0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0009-palindrome-number.cpp",
+          "path": "Easy/0009-palindrome-number/0009-palindrome-number.cpp",
+          "sha": "43a0c79ff601e0daef40774cad79eb19ea728f77",
+          "lastSyncedAt": "2026-12-11T13:46:59.355Z"
+        }
+      ]
+    },
     {
       "frontendId": "48",
       "title": "Rotate Image",
