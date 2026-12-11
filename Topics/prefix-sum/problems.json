@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T05:21:08.579Z",
+  "updatedAt": "2026-12-11T05:30:10.163Z",
   "problems": [
     {
       "frontendId": "1371",
@@ -24,6 +24,26 @@
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
           "lastSyncedAt": "2026-12-11T05:21:08.579Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2406",
+      "title": "Divide Intervals Into Minimum Number of Groups",
+      "slug": "divide-intervals-into-minimum-number-of-groups",
+      "problemName": "2406-divide-intervals-into-minimum-number-of-groups",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+      "folderPath": "2406-divide-intervals-into-minimum-number-of-groups/",
+      "readmePath": "2406-divide-intervals-into-minimum-number-of-groups/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2406-divide-intervals-into-minimum-number-of-groups.py",
+          "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
+          "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
+          "lastSyncedAt": "2026-12-11T05:30:10.163Z"
         }
       ]
     }
