@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:41:28.151Z",
+  "updatedAt": "2026-12-11T13:41:38.995Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
           "sha": "06070914af2f7043751751410c131164ad69a30f",
           "lastSyncedAt": "2026-12-11T13:37:12.350Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1390",
+      "title": "Four Divisors",
+      "slug": "four-divisors",
+      "problemName": "1390-four-divisors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/four-divisors/",
+      "folderPath": "Medium/1390-four-divisors/",
+      "readmePath": "Medium/1390-four-divisors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1390-four-divisors.py",
+          "path": "Medium/1390-four-divisors/1390-four-divisors.py",
+          "sha": "a00950cccd094c7d5ee1a6f6121459c8cd19cdf6",
+          "lastSyncedAt": "2026-12-11T13:41:38.995Z"
         }
       ]
     },
