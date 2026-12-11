@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T14:00:36.429Z",
+  "updatedAt": "2026-12-11T14:00:40.561Z",
   "problems": [
     {
       "frontendId": "3",
@@ -663,7 +663,7 @@
           "filename": "1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
-          "lastSyncedAt": "2026-12-11T13:32:42.292Z"
+          "lastSyncedAt": "2026-12-11T14:00:40.561Z"
         }
       ]
     },
