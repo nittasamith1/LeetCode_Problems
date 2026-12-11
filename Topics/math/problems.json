@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:50:23.503Z",
+  "updatedAt": "2026-12-11T13:50:46.647Z",
   "problems": [
     {
       "frontendId": "9",
@@ -664,6 +664,26 @@
           "path": "2652-sum-multiples/2652-sum-multiples.py",
           "sha": "ff806074afb52fa2badb15a2bc650495381789f0",
           "lastSyncedAt": "2026-12-11T13:36:40.133Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3870",
+      "title": "Count Commas in Range",
+      "slug": "count-commas-in-range",
+      "problemName": "3870-count-commas-in-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range/",
+      "folderPath": "Easy/3870-count-commas-in-range/",
+      "readmePath": "Easy/3870-count-commas-in-range/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3870-count-commas-in-range.py",
+          "path": "Easy/3870-count-commas-in-range/3870-count-commas-in-range.py",
+          "sha": "09c3de25c33f6d8aa0a44692293cc8d7c8bdc8dc",
+          "lastSyncedAt": "2026-12-11T13:50:46.647Z"
         }
       ]
     },
