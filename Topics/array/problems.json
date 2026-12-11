@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:44:37.098Z",
+  "updatedAt": "2026-12-11T13:44:46.616Z",
   "problems": [
     {
       "frontendId": "1",
@@ -884,6 +884,26 @@
           "path": "Easy/1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.py",
           "sha": "ee2e70464c547b2cb8e6065cf3da39e0512cb53e",
           "lastSyncedAt": "2026-12-11T13:44:27.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "Easy/1929-concatenation-of-array/",
+      "readmePath": "Easy/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1929-concatenation-of-array.py",
+          "path": "Easy/1929-concatenation-of-array/1929-concatenation-of-array.py",
+          "sha": "cb820e4eb1b7454dfa3a76bf7171a78a706f40d6",
+          "lastSyncedAt": "2026-12-11T13:44:46.616Z"
         }
       ]
     },
