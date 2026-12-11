@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T05:32:25.274Z",
+  "updatedAt": "2026-12-11T05:32:42.915Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.py",
           "sha": "61b92a59b5bf2dcdae70c5fce7b1b428f8413f79",
           "lastSyncedAt": "2026-12-11T05:32:25.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1748-sum-of-unique-elements.py",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.py",
+          "sha": "6f17796ecef10aef31a0e499cfb8134e561f1ba0",
+          "lastSyncedAt": "2026-12-11T05:32:42.915Z"
         }
       ]
     },
