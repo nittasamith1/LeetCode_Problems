@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T10:26:19.135Z",
+  "updatedAt": "2026-12-11T10:26:25.085Z",
   "problems": [
     {
       "frontendId": "48",
@@ -84,6 +84,26 @@
           "path": "Medium/0073-set-matrix-zeroes/0073-set-matrix-zeroes.py",
           "sha": "28d714a2d3ffd86de473f56210e4a23d478ab2a9",
           "lastSyncedAt": "2026-12-11T10:16:09.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "problemName": "0074-search-a-2d-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "folderPath": "Medium/0074-search-a-2d-matrix/",
+      "readmePath": "Medium/0074-search-a-2d-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0074-search-a-2d-matrix.py",
+          "path": "Medium/0074-search-a-2d-matrix/0074-search-a-2d-matrix.py",
+          "sha": "9cb6093ca712dc1af22f78c187e6ffcb5707c78a",
+          "lastSyncedAt": "2026-12-11T10:26:25.085Z"
         }
       ]
     },
