@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:45:46.051Z",
+  "updatedAt": "2026-12-11T14:00:05.606Z",
   "problems": [
     {
       "frontendId": "49",
@@ -303,7 +303,7 @@
           "filename": "0950-reveal-cards-in-increasing-order.py",
           "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.py",
           "sha": "f0b187249d3633d2a9ac0bc547a86d178c81f2ae",
-          "lastSyncedAt": "2026-12-11T13:32:10.192Z"
+          "lastSyncedAt": "2026-12-11T14:00:05.606Z"
         }
       ]
     },
