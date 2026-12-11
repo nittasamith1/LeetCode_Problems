@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T10:12:47.903Z",
+  "updatedAt": "2026-12-11T10:13:04.188Z",
   "problems": [
     {
       "frontendId": "3",
@@ -354,8 +354,8 @@
       "problemName": "0438-find-all-anagrams-in-a-string",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
-      "folderPath": "0438-find-all-anagrams-in-a-string/",
-      "readmePath": "0438-find-all-anagrams-in-a-string/README.md",
+      "folderPath": "Medium/0438-find-all-anagrams-in-a-string/",
+      "readmePath": "Medium/0438-find-all-anagrams-in-a-string/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -363,7 +363,7 @@
           "filename": "0438-find-all-anagrams-in-a-string.py",
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
           "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
-          "lastSyncedAt": "2026-12-11T05:32:09.224Z"
+          "lastSyncedAt": "2026-12-11T10:13:04.188Z"
         }
       ]
     },
