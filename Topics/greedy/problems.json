@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-11T10:15:22.226Z",
+  "updatedAt": "2026-12-11T10:15:43.458Z",
   "problems": [
+    {
+      "frontendId": "55",
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "problemName": "0055-jump-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+      "folderPath": "Medium/0055-jump-game/",
+      "readmePath": "Medium/0055-jump-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0055-jump-game.py",
+          "path": "Medium/0055-jump-game/0055-jump-game.py",
+          "sha": "f2d2749b85f4931775819289cfdebb6d99f18cdc",
+          "lastSyncedAt": "2026-12-11T10:15:43.458Z"
+        }
+      ]
+    },
     {
       "frontendId": "409",
       "title": "Longest Palindrome",
