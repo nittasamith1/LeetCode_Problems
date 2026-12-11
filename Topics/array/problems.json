@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:47:59.430Z",
+  "updatedAt": "2026-12-11T13:48:21.059Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1064,6 +1064,26 @@
           "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
           "lastSyncedAt": "2026-12-11T13:43:14.745Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4052",
+      "title": "Cyclically Shift Rows and Columns",
+      "slug": "cyclically-shift-rows-and-columns",
+      "problemName": "4052-cyclically-shift-rows-and-columns",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/cyclically-shift-rows-and-columns/",
+      "folderPath": "Easy/4052-cyclically-shift-rows-and-columns/",
+      "readmePath": "Easy/4052-cyclically-shift-rows-and-columns/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4052-cyclically-shift-rows-and-columns.py",
+          "path": "Easy/4052-cyclically-shift-rows-and-columns/4052-cyclically-shift-rows-and-columns.py",
+          "sha": "d2aa812540c796096ee24024f8e3f44f39ab98a9",
+          "lastSyncedAt": "2026-12-11T13:48:21.059Z"
         }
       ]
     },
