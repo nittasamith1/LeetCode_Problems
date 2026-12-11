@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:41:28.151Z",
+  "updatedAt": "2026-12-11T13:43:47.326Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
           "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
           "lastSyncedAt": "2026-12-11T13:37:28.302Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "Medium/0442-find-all-duplicates-in-an-array/",
+      "readmePath": "Medium/0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0442-find-all-duplicates-in-an-array.py",
+          "path": "Medium/0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.py",
+          "sha": "985ddf84f09c0035df0ca5c52060835179be7094",
+          "lastSyncedAt": "2026-12-11T13:43:47.326Z"
         }
       ]
     },
