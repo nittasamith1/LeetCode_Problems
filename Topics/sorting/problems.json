@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T14:01:20.267Z",
+  "updatedAt": "2026-12-11T14:03:39.010Z",
   "problems": [
     {
       "frontendId": "49",
@@ -123,7 +123,7 @@
           "filename": "0389-find-the-difference.py",
           "path": "0389-find-the-difference/0389-find-the-difference.py",
           "sha": "f75acabbc8f3c39fa83b0e47921602ac84b64774",
-          "lastSyncedAt": "2026-12-11T13:35:18.582Z"
+          "lastSyncedAt": "2026-12-11T14:03:39.010Z"
         }
       ]
     },
