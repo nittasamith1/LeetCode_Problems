@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T10:05:28.286Z",
+  "updatedAt": "2026-12-11T10:07:16.327Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.py",
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "1c9aa9fca1d4dd27f238c8cfd291920bcfff9fcb",
-          "lastSyncedAt": "2026-12-11T05:23:36.124Z"
+          "lastSyncedAt": "2026-12-11T10:07:16.327Z"
         }
       ]
     },
