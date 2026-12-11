@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T10:14:23.418Z",
+  "updatedAt": "2026-12-11T10:14:37.966Z",
   "problems": [
     {
       "frontendId": "5",
@@ -114,8 +114,8 @@
       "problemName": "0345-reverse-vowels-of-a-string",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
-      "folderPath": "0345-reverse-vowels-of-a-string/",
-      "readmePath": "0345-reverse-vowels-of-a-string/README.md",
+      "folderPath": "Easy/0345-reverse-vowels-of-a-string/",
+      "readmePath": "Easy/0345-reverse-vowels-of-a-string/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -123,7 +123,7 @@
           "filename": "0345-reverse-vowels-of-a-string.py",
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.py",
           "sha": "b7f8bd8cd977900f7b25416520e4f795897c8a50",
-          "lastSyncedAt": "2026-12-11T05:28:07.451Z"
+          "lastSyncedAt": "2026-12-11T10:14:37.966Z"
         }
       ]
     },
