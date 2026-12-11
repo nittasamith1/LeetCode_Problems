@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-11T05:22:09.994Z",
+  "updatedAt": "2026-12-11T05:30:10.163Z",
   "problems": [
     {
       "frontendId": "451",
@@ -24,6 +24,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
           "sha": "fc95200b0f7e1ec795e1cb4fd7763996880a3acd",
           "lastSyncedAt": "2026-12-11T05:22:09.994Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2406",
+      "title": "Divide Intervals Into Minimum Number of Groups",
+      "slug": "divide-intervals-into-minimum-number-of-groups",
+      "problemName": "2406-divide-intervals-into-minimum-number-of-groups",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+      "folderPath": "2406-divide-intervals-into-minimum-number-of-groups/",
+      "readmePath": "2406-divide-intervals-into-minimum-number-of-groups/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2406-divide-intervals-into-minimum-number-of-groups.py",
+          "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
+          "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
+          "lastSyncedAt": "2026-12-11T05:30:10.163Z"
         }
       ]
     }
