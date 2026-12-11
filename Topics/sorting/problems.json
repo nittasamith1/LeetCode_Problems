@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:40:12.824Z",
+  "updatedAt": "2026-12-11T13:40:56.516Z",
   "problems": [
     {
       "frontendId": "49",
@@ -24,6 +24,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "875da13899a75335a86b00e27473637b532b3d57",
           "lastSyncedAt": "2026-12-11T13:35:28.264Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Easy/0169-majority-element/",
+      "readmePath": "Easy/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "Easy/0169-majority-element/0169-majority-element.cpp",
+          "sha": "38f2576e4bb61bfed551e2f914841a4d3d3b402b",
+          "lastSyncedAt": "2026-12-11T13:40:56.516Z"
         }
       ]
     },
