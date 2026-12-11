@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T05:26:42.652Z",
+  "updatedAt": "2026-12-11T05:27:19.623Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.java",
           "sha": "88a9768cdb07bd92908871ca80a1eff304cd5e93",
           "lastSyncedAt": "2026-12-11T05:19:23.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
+          "lastSyncedAt": "2026-12-11T05:27:19.623Z"
         }
       ]
     },
