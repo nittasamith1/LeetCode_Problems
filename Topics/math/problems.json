@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T10:17:36.707Z",
+  "updatedAt": "2026-12-11T13:27:45.753Z",
   "problems": [
     {
       "frontendId": "48",
@@ -44,6 +44,26 @@
           "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
           "sha": "3423163dc8075b60d989ee06ed915e60d74dd4c7",
           "lastSyncedAt": "2026-12-11T10:15:01.401Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "Medium/0189-rotate-array/",
+      "readmePath": "Medium/0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0189-rotate-array.py",
+          "path": "Medium/0189-rotate-array/0189-rotate-array.py",
+          "sha": "a764d0a485ae93354c81dcac7addc5a38829839e",
+          "lastSyncedAt": "2026-12-11T13:27:45.753Z"
         }
       ]
     },
