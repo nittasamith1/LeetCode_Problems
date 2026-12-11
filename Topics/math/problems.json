@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:32:02.355Z",
+  "updatedAt": "2026-12-11T13:32:07.470Z",
   "problems": [
     {
       "frontendId": "48",
@@ -194,8 +194,8 @@
       "problemName": "0728-self-dividing-numbers",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/self-dividing-numbers/",
-      "folderPath": "0728-self-dividing-numbers/",
-      "readmePath": "0728-self-dividing-numbers/README.md",
+      "folderPath": "Easy/0728-self-dividing-numbers/",
+      "readmePath": "Easy/0728-self-dividing-numbers/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -203,7 +203,7 @@
           "filename": "0728-self-dividing-numbers.py",
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.py",
           "sha": "b2dc628a8311671bf138574e8fedfaef78f7656c",
-          "lastSyncedAt": "2026-12-11T10:09:06.248Z"
+          "lastSyncedAt": "2026-12-11T13:32:07.470Z"
         }
       ]
     },
