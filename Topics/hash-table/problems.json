@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T10:13:26.238Z",
+  "updatedAt": "2026-12-11T10:13:31.763Z",
   "problems": [
     {
       "frontendId": "1",
@@ -114,8 +114,8 @@
       "problemName": "0387-first-unique-character-in-a-string",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
-      "folderPath": "0387-first-unique-character-in-a-string/",
-      "readmePath": "0387-first-unique-character-in-a-string/README.md",
+      "folderPath": "Easy/0387-first-unique-character-in-a-string/",
+      "readmePath": "Easy/0387-first-unique-character-in-a-string/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -123,7 +123,7 @@
           "filename": "0387-first-unique-character-in-a-string.py",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
           "sha": "309b469069294de03eb19c7823402b354e020546",
-          "lastSyncedAt": "2026-12-11T05:33:05.825Z"
+          "lastSyncedAt": "2026-12-11T10:13:31.763Z"
         }
       ]
     },
