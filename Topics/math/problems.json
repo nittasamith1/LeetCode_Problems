@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T05:28:44.789Z",
+  "updatedAt": "2026-12-11T05:29:08.659Z",
   "problems": [
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "0168-excel-sheet-column-title/",
+      "readmePath": "0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0168-excel-sheet-column-title.py",
+          "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
+          "sha": "3423163dc8075b60d989ee06ed915e60d74dd4c7",
+          "lastSyncedAt": "2026-12-11T05:29:08.659Z"
+        }
+      ]
+    },
     {
       "frontendId": "231",
       "title": "Power of Two",
