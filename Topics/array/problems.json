@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:45:33.746Z",
+  "updatedAt": "2026-12-11T13:45:46.051Z",
   "problems": [
     {
       "frontendId": "1",
@@ -444,6 +444,26 @@
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "37308f86cdc9e719707a4ebf64def54fa468073d",
           "lastSyncedAt": "2026-12-11T13:31:56.427Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "Easy/0455-assign-cookies/",
+      "readmePath": "Easy/0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0455-assign-cookies.py",
+          "path": "Easy/0455-assign-cookies/0455-assign-cookies.py",
+          "sha": "b5c92c05a775b904537883d12cee61dd06bf430e",
+          "lastSyncedAt": "2026-12-11T13:45:46.051Z"
         }
       ]
     },
