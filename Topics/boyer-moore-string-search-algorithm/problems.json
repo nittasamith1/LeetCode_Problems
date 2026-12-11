@@ -5,7 +5,7 @@
     "name": "Boyer–Moore String-Search Algorithm",
     "tagId": "122019"
   },
-  "updatedAt": "2026-12-11T10:11:18.117Z",
+  "updatedAt": "2026-12-11T13:33:40.250Z",
   "problems": [
     {
       "frontendId": "28",
@@ -14,8 +14,8 @@
       "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
-      "folderPath": "0028-find-the-index-of-the-first-occurrence-in-a-string/",
-      "readmePath": "0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "folderPath": "Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
-          "lastSyncedAt": "2026-12-11T10:11:18.117Z"
+          "lastSyncedAt": "2026-12-11T13:33:40.250Z"
         }
       ]
     }
