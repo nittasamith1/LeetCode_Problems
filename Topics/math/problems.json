@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T10:01:58.155Z",
+  "updatedAt": "2026-12-11T10:02:09.418Z",
   "problems": [
     {
       "frontendId": "168",
@@ -123,7 +123,7 @@
           "filename": "0453-minimum-moves-to-equal-array-elements.py",
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "37308f86cdc9e719707a4ebf64def54fa468073d",
-          "lastSyncedAt": "2026-12-11T05:19:36.855Z"
+          "lastSyncedAt": "2026-12-11T10:02:09.418Z"
         }
       ]
     },
