@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-11T13:43:03.155Z",
+  "updatedAt": "2026-12-11T13:44:37.098Z",
   "problems": [
     {
       "frontendId": "54",
@@ -104,6 +104,26 @@
           "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.py",
           "sha": "f0b187249d3633d2a9ac0bc547a86d178c81f2ae",
           "lastSyncedAt": "2026-12-11T13:32:10.192Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "Easy/1389-create-target-array-in-the-given-order/",
+      "readmePath": "Easy/1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1389-create-target-array-in-the-given-order.py",
+          "path": "Easy/1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.py",
+          "sha": "e88647e8f9ea6cae109dfeb7a20d49fd839ca313",
+          "lastSyncedAt": "2026-12-11T13:44:37.098Z"
         }
       ]
     },
