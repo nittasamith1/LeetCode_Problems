@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T10:12:27.450Z",
+  "updatedAt": "2026-12-11T10:14:51.203Z",
   "problems": [
+    {
+      "frontendId": "766",
+      "title": "Toeplitz Matrix",
+      "slug": "toeplitz-matrix",
+      "problemName": "0766-toeplitz-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toeplitz-matrix/",
+      "folderPath": "Easy/0766-toeplitz-matrix/",
+      "readmePath": "Easy/0766-toeplitz-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0766-toeplitz-matrix.py",
+          "path": "Easy/0766-toeplitz-matrix/0766-toeplitz-matrix.py",
+          "sha": "20a4be9aead1da0e560c5e656bdeee021fa418e3",
+          "lastSyncedAt": "2026-12-11T10:14:51.203Z"
+        }
+      ]
+    },
     {
       "frontendId": "867",
       "title": "Transpose Matrix",
