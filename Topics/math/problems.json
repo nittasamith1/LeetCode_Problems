@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T05:29:30.007Z",
+  "updatedAt": "2026-12-11T05:29:49.630Z",
   "problems": [
     {
       "frontendId": "168",
@@ -204,6 +204,26 @@
           "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.py",
           "sha": "b14956ab6c49dceebd37b5e7a3801daefe2631f7",
           "lastSyncedAt": "2026-12-11T05:23:28.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2652",
+      "title": "Sum Multiples",
+      "slug": "sum-multiples",
+      "problemName": "2652-sum-multiples",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-multiples/",
+      "folderPath": "2652-sum-multiples/",
+      "readmePath": "2652-sum-multiples/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2652-sum-multiples.py",
+          "path": "2652-sum-multiples/2652-sum-multiples.py",
+          "sha": "ff806074afb52fa2badb15a2bc650495381789f0",
+          "lastSyncedAt": "2026-12-11T05:29:49.630Z"
         }
       ]
     }
