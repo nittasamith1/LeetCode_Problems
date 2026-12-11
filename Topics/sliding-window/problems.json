@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-11T13:41:16.652Z",
+  "updatedAt": "2026-12-11T13:51:29.438Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.py",
           "sha": "3db2dc87c8aa9143e1411cd6bab6be6259750912",
           "lastSyncedAt": "2026-12-11T13:34:19.157Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4044",
+      "title": "Count Good Cyclic Rotations",
+      "slug": "count-good-cyclic-rotations",
+      "problemName": "4044-count-good-cyclic-rotations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-cyclic-rotations/",
+      "folderPath": "Medium/4044-count-good-cyclic-rotations/",
+      "readmePath": "Medium/4044-count-good-cyclic-rotations/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4044-count-good-cyclic-rotations.py",
+          "path": "Medium/4044-count-good-cyclic-rotations/4044-count-good-cyclic-rotations.py",
+          "sha": "0cabe3f3175d18ea5ffa2b72ba6baa6f3a95965d",
+          "lastSyncedAt": "2026-12-11T13:51:29.438Z"
         }
       ]
     }
