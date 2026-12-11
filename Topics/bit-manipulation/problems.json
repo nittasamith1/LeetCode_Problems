@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T05:25:21.869Z",
+  "updatedAt": "2026-12-11T05:26:08.657Z",
   "problems": [
     {
       "frontendId": "342",
@@ -24,6 +24,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "9e31ef46d9121fcb29ee3488bf19a7f1c8863efe",
           "lastSyncedAt": "2026-12-11T05:21:25.112Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "0389-find-the-difference/",
+      "readmePath": "0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0389-find-the-difference.py",
+          "path": "0389-find-the-difference/0389-find-the-difference.py",
+          "sha": "f75acabbc8f3c39fa83b0e47921602ac84b64774",
+          "lastSyncedAt": "2026-12-11T05:26:08.657Z"
         }
       ]
     },
