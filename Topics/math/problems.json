@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:59:50.672Z",
+  "updatedAt": "2026-12-11T13:59:56.101Z",
   "problems": [
     {
       "frontendId": "9",
@@ -403,7 +403,7 @@
           "filename": "0738-monotone-increasing-digits.py",
           "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "6c37dbba7a050c2de584c702ff5a72e71ad49f09",
-          "lastSyncedAt": "2026-12-11T13:32:02.355Z"
+          "lastSyncedAt": "2026-12-11T13:59:56.101Z"
         }
       ]
     },
