@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-11T13:37:28.302Z",
+  "updatedAt": "2026-12-11T13:41:16.652Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "1c9aa9fca1d4dd27f238c8cfd291920bcfff9fcb",
           "lastSyncedAt": "2026-12-11T13:34:05.023Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "Easy/0219-contains-duplicate-ii/",
+      "readmePath": "Easy/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0219-contains-duplicate-ii.py",
+          "path": "Easy/0219-contains-duplicate-ii/0219-contains-duplicate-ii.py",
+          "sha": "6794776fd1142870172b6ca71850dee8f2aede79",
+          "lastSyncedAt": "2026-12-11T13:41:16.652Z"
         }
       ]
     },
