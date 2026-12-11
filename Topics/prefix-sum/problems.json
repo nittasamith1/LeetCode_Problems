@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T13:51:53.044Z",
+  "updatedAt": "2026-12-11T13:52:10.808Z",
   "problems": [
     {
       "frontendId": "724",
@@ -104,6 +104,26 @@
           "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
           "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
           "lastSyncedAt": "2026-12-11T13:36:45.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "problemName": "3903-smallest-stable-index-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-i/",
+      "folderPath": "Easy/3903-smallest-stable-index-i/",
+      "readmePath": "Easy/3903-smallest-stable-index-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3903-smallest-stable-index-i.py",
+          "path": "Easy/3903-smallest-stable-index-i/3903-smallest-stable-index-i.py",
+          "sha": "012af9307dca20ce43bd4c6d32a4819149875bd3",
+          "lastSyncedAt": "2026-12-11T13:52:10.808Z"
         }
       ]
     },
