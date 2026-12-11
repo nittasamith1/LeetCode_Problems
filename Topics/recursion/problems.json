@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T13:47:30.625Z",
+  "updatedAt": "2026-12-11T13:49:06.908Z",
   "problems": [
     {
       "frontendId": "231",
@@ -84,6 +84,26 @@
           "path": "Easy/0509-fibonacci-number/0509-fibonacci-number.py",
           "sha": "232eea2b70745587b9dab66cfc1d510682c4b51e",
           "lastSyncedAt": "2026-12-11T13:47:30.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "Easy/3483-unique-3-digit-even-numbers/",
+      "readmePath": "Easy/3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3483-unique-3-digit-even-numbers.py",
+          "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
+          "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
+          "lastSyncedAt": "2026-12-11T13:49:06.908Z"
         }
       ]
     }
