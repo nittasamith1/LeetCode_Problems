@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:52:28.711Z",
+  "updatedAt": "2026-12-11T13:57:57.059Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1124,6 +1124,26 @@
           "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
           "lastSyncedAt": "2026-12-11T13:49:06.908Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3875",
+      "title": "Construct Uniform Parity Array I",
+      "slug": "construct-uniform-parity-array-i",
+      "problemName": "3875-construct-uniform-parity-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-i/",
+      "folderPath": "Easy/3875-construct-uniform-parity-array-i/",
+      "readmePath": "Easy/3875-construct-uniform-parity-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3875-construct-uniform-parity-array-i.py",
+          "path": "Easy/3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.py",
+          "sha": "eeea478d4b35dcf3edb38722919f37f37a69fb10",
+          "lastSyncedAt": "2026-12-11T13:57:57.059Z"
         }
       ]
     },
