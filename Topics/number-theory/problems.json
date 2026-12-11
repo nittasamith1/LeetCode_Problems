@@ -5,8 +5,28 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-11T13:41:59.736Z",
+  "updatedAt": "2026-12-11T13:48:10.352Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "Easy/0258-add-digits/",
+      "readmePath": "Easy/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0258-add-digits.py",
+          "path": "Easy/0258-add-digits/0258-add-digits.py",
+          "sha": "fa2d5aa16b667400502e1cb140d7394ff92cbc98",
+          "lastSyncedAt": "2026-12-11T13:48:10.352Z"
+        }
+      ]
+    },
     {
       "frontendId": "1952",
       "title": "Three Divisors",
