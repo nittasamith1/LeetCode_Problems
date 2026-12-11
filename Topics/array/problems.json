@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:48:21.059Z",
+  "updatedAt": "2026-12-11T13:48:44.405Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1064,6 +1064,26 @@
           "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
           "lastSyncedAt": "2026-12-11T13:43:14.745Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4049",
+      "title": "Count Values With Equally Spaced Occurrences II",
+      "slug": "count-values-with-equally-spaced-occurrences-ii",
+      "problemName": "4049-count-values-with-equally-spaced-occurrences-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-ii/",
+      "folderPath": "Medium/4049-count-values-with-equally-spaced-occurrences-ii/",
+      "readmePath": "Medium/4049-count-values-with-equally-spaced-occurrences-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4049-count-values-with-equally-spaced-occurrences-ii.py",
+          "path": "Medium/4049-count-values-with-equally-spaced-occurrences-ii/4049-count-values-with-equally-spaced-occurrences-ii.py",
+          "sha": "8255bbee9a27455fea5d78e6e4263b745d68c8fb",
+          "lastSyncedAt": "2026-12-11T13:48:44.405Z"
         }
       ]
     },
