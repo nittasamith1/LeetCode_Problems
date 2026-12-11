@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-11T13:37:09.274Z",
+  "updatedAt": "2026-12-11T13:50:14.274Z",
   "problems": [
     {
       "frontendId": "182",
@@ -24,6 +24,26 @@
           "path": "0182-duplicate-emails/0182-duplicate-emails.sql",
           "sha": "b05815bb9fb651036f4c5535919d7f2178cce415",
           "lastSyncedAt": "2026-12-11T13:37:09.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1484",
+      "title": "Group Sold Products By The Date",
+      "slug": "group-sold-products-by-the-date",
+      "problemName": "1484-group-sold-products-by-the-date",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/group-sold-products-by-the-date/",
+      "folderPath": "Easy/1484-group-sold-products-by-the-date/",
+      "readmePath": "Easy/1484-group-sold-products-by-the-date/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1484-group-sold-products-by-the-date.sql",
+          "path": "Easy/1484-group-sold-products-by-the-date/1484-group-sold-products-by-the-date.sql",
+          "sha": "75b70d4c976faa516adec35a0d3990fa05985369",
+          "lastSyncedAt": "2026-12-11T13:50:14.274Z"
         }
       ]
     }
