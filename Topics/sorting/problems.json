@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T10:13:26.238Z",
+  "updatedAt": "2026-12-11T10:13:39.926Z",
   "problems": [
     {
       "frontendId": "49",
@@ -14,8 +14,8 @@
       "problemName": "0049-group-anagrams",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
-      "folderPath": "0049-group-anagrams/",
-      "readmePath": "0049-group-anagrams/README.md",
+      "folderPath": "Medium/0049-group-anagrams/",
+      "readmePath": "Medium/0049-group-anagrams/README.md",
       "solutions": [
         {
           "language": "Java",
@@ -23,7 +23,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "875da13899a75335a86b00e27473637b532b3d57",
-          "lastSyncedAt": "2026-12-11T10:10:12.857Z"
+          "lastSyncedAt": "2026-12-11T10:13:39.926Z"
         }
       ]
     },
