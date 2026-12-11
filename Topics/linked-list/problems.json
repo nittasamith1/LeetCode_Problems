@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T13:50:53.477Z",
+  "updatedAt": "2026-12-11T13:51:04.363Z",
   "problems": [
     {
       "frontendId": "61",
@@ -24,6 +24,26 @@
           "path": "Medium/0061-rotate-list/0061-rotate-list.py",
           "sha": "2162b01a0cd8c3705b7f1c22d4de3fda11a0a900",
           "lastSyncedAt": "2026-12-11T13:50:53.477Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "725",
+      "title": "Split Linked List in Parts",
+      "slug": "split-linked-list-in-parts",
+      "problemName": "0725-split-linked-list-in-parts",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/split-linked-list-in-parts/",
+      "folderPath": "Medium/0725-split-linked-list-in-parts/",
+      "readmePath": "Medium/0725-split-linked-list-in-parts/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0725-split-linked-list-in-parts.py",
+          "path": "Medium/0725-split-linked-list-in-parts/0725-split-linked-list-in-parts.py",
+          "sha": "4578341c07c1fdc433d8b36a46b96b4a63071f57",
+          "lastSyncedAt": "2026-12-11T13:51:04.363Z"
         }
       ]
     }
