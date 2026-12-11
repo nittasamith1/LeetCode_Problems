@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:31:46.222Z",
+  "updatedAt": "2026-12-11T13:32:36.111Z",
   "problems": [
     {
       "frontendId": "3",
@@ -614,8 +614,8 @@
       "problemName": "2042-check-if-numbers-are-ascending-in-a-sentence",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/check-if-numbers-are-ascending-in-a-sentence/",
-      "folderPath": "2042-check-if-numbers-are-ascending-in-a-sentence/",
-      "readmePath": "2042-check-if-numbers-are-ascending-in-a-sentence/README.md",
+      "folderPath": "Easy/2042-check-if-numbers-are-ascending-in-a-sentence/",
+      "readmePath": "Easy/2042-check-if-numbers-are-ascending-in-a-sentence/README.md",
       "solutions": [
         {
           "language": "Python3",
@@ -623,7 +623,7 @@
           "filename": "2042-check-if-numbers-are-ascending-in-a-sentence.py",
           "path": "2042-check-if-numbers-are-ascending-in-a-sentence/2042-check-if-numbers-are-ascending-in-a-sentence.py",
           "sha": "f90b71becf79f022bd4828ef1b438db241561242",
-          "lastSyncedAt": "2026-12-11T10:03:25.603Z"
+          "lastSyncedAt": "2026-12-11T13:32:36.111Z"
         }
       ]
     },
