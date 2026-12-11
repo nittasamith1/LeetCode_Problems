@@ -5,8 +5,28 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-11T13:39:40.174Z",
+  "updatedAt": "2026-12-11T13:58:06.948Z",
   "problems": [
+    {
+      "frontendId": "402",
+      "title": "Remove K Digits",
+      "slug": "remove-k-digits",
+      "problemName": "0402-remove-k-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+      "folderPath": "Medium/0402-remove-k-digits/",
+      "readmePath": "Medium/0402-remove-k-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0402-remove-k-digits.java",
+          "path": "Medium/0402-remove-k-digits/0402-remove-k-digits.java",
+          "sha": "12b27ba5d5279ba8dd9146aaaae9db5b29ff073f",
+          "lastSyncedAt": "2026-12-11T13:58:06.948Z"
+        }
+      ]
+    },
     {
       "frontendId": "769",
       "title": "Max Chunks To Make Sorted",
