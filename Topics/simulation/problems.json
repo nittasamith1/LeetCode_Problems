@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-11T13:44:37.098Z",
+  "updatedAt": "2026-12-11T13:44:46.616Z",
   "problems": [
     {
       "frontendId": "54",
@@ -124,6 +124,26 @@
           "path": "Easy/1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.py",
           "sha": "e88647e8f9ea6cae109dfeb7a20d49fd839ca313",
           "lastSyncedAt": "2026-12-11T13:44:37.098Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "Easy/1929-concatenation-of-array/",
+      "readmePath": "Easy/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1929-concatenation-of-array.py",
+          "path": "Easy/1929-concatenation-of-array/1929-concatenation-of-array.py",
+          "sha": "cb820e4eb1b7454dfa3a76bf7171a78a706f40d6",
+          "lastSyncedAt": "2026-12-11T13:44:46.616Z"
         }
       ]
     },
