@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-11T05:19:53.853Z",
+  "updatedAt": "2026-12-11T05:20:12.553Z",
   "problems": [
     {
       "frontendId": "950",
@@ -24,6 +24,26 @@
           "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.py",
           "sha": "f0b187249d3633d2a9ac0bc547a86d178c81f2ae",
           "lastSyncedAt": "2026-12-11T05:19:53.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2073-time-needed-to-buy-tickets.py",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.py",
+          "sha": "a32f7653a1158e0ab6bd1ba7686a7893af525bbe",
+          "lastSyncedAt": "2026-12-11T05:20:12.553Z"
         }
       ]
     }
