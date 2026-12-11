@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T13:45:33.746Z",
+  "updatedAt": "2026-12-11T13:49:42.405Z",
   "problems": [
     {
       "frontendId": "74",
@@ -64,6 +64,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "4981488554d736f2608b935f19fc30878ee63497",
           "lastSyncedAt": "2026-12-11T13:37:17.606Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "Hard/0493-reverse-pairs/",
+      "readmePath": "Hard/0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0493-reverse-pairs.py",
+          "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
+          "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
+          "lastSyncedAt": "2026-12-11T13:49:42.405Z"
         }
       ]
     },
