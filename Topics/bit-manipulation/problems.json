@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T13:43:59.617Z",
+  "updatedAt": "2026-12-11T13:46:34.607Z",
   "problems": [
     {
       "frontendId": "231",
@@ -144,6 +144,26 @@
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
           "lastSyncedAt": "2026-12-11T13:32:42.292Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1486",
+      "title": "XOR Operation in an Array",
+      "slug": "xor-operation-in-an-array",
+      "problemName": "1486-xor-operation-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-operation-in-an-array/",
+      "folderPath": "Easy/1486-xor-operation-in-an-array/",
+      "readmePath": "Easy/1486-xor-operation-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1486-xor-operation-in-an-array.py",
+          "path": "Easy/1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.py",
+          "sha": "d522af54ef82ebd672a9d1b6ff5d59fe2da022b7",
+          "lastSyncedAt": "2026-12-11T13:46:34.607Z"
         }
       ]
     },
