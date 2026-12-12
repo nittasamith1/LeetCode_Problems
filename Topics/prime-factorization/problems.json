@@ -5,7 +5,7 @@
     "name": "Prime Factorization",
     "tagId": "79701"
   },
-  "updatedAt": "2026-12-12T05:54:45.359Z",
+  "updatedAt": "2026-12-12T05:54:56.015Z",
   "problems": [
     {
       "frontendId": "1390",
@@ -43,7 +43,7 @@
           "filename": "1952-three-divisors.py",
           "path": "Easy/1952-three-divisors/1952-three-divisors.py",
           "sha": "c284ec2ce78b2f6a5285fcb642bcd59a6a4b9029",
-          "lastSyncedAt": "2026-12-12T05:24:36.268Z"
+          "lastSyncedAt": "2026-12-12T05:54:56.015Z"
         }
       ]
     }
