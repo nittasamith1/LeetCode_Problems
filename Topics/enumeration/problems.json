@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-12T06:42:21.470Z",
+  "updatedAt": "2026-12-12T06:48:27.142Z",
   "problems": [
     {
       "frontendId": "1952",
@@ -44,6 +44,26 @@
           "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
           "lastSyncedAt": "2026-12-12T05:59:23.544Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4024",
+      "title": "Nearest Available Drone",
+      "slug": "nearest-available-drone",
+      "problemName": "4024-nearest-available-drone",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/nearest-available-drone/",
+      "folderPath": "Easy/4024-nearest-available-drone/",
+      "readmePath": "Easy/4024-nearest-available-drone/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4024-nearest-available-drone.java",
+          "path": "Easy/4024-nearest-available-drone/4024-nearest-available-drone.java",
+          "sha": "236342146e2821c8cf9330132f0e98aec8dca1f0",
+          "lastSyncedAt": "2026-12-12T06:48:27.142Z"
         }
       ]
     },
