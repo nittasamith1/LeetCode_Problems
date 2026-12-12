@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-12T06:59:29.732Z",
+  "updatedAt": "2026-12-12T06:59:38.419Z",
   "problems": [
     {
       "frontendId": "34",
@@ -24,6 +24,26 @@
           "path": "Medium/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java",
           "sha": "274fe711f710fbe7652881ad53d636525bfe805d",
           "lastSyncedAt": "2026-12-12T06:59:29.732Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "Easy/0069-sqrtx/",
+      "readmePath": "Easy/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0069-sqrtx.java",
+          "path": "Easy/0069-sqrtx/0069-sqrtx.java",
+          "sha": "b68f84462863dc5cdda71217cbf37fa9fe3793ca",
+          "lastSyncedAt": "2026-12-12T06:59:38.419Z"
         }
       ]
     },
