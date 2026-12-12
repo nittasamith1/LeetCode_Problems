@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T05:54:37.269Z",
+  "updatedAt": "2026-12-12T05:56:02.059Z",
   "problems": [
     {
       "frontendId": "1",
@@ -343,7 +343,7 @@
           "filename": "0442-find-all-duplicates-in-an-array.py",
           "path": "Medium/0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.py",
           "sha": "985ddf84f09c0035df0ca5c52060835179be7094",
-          "lastSyncedAt": "2026-12-12T05:25:39.227Z"
+          "lastSyncedAt": "2026-12-12T05:56:02.059Z"
         }
       ]
     },
