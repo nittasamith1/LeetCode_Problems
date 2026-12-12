@@ -5,8 +5,28 @@
     "name": "Floyd's Cycle Finding Algorithm",
     "tagId": "122033"
   },
-  "updatedAt": "2026-12-12T06:48:55.121Z",
+  "updatedAt": "2026-12-12T06:50:25.823Z",
   "problems": [
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "Easy/0141-linked-list-cycle/",
+      "readmePath": "Easy/0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0141-linked-list-cycle.java",
+          "path": "Easy/0141-linked-list-cycle/0141-linked-list-cycle.java",
+          "sha": "a82f12d079b103860e4cc71c93b21294e0252c88",
+          "lastSyncedAt": "2026-12-12T06:50:25.823Z"
+        }
+      ]
+    },
     {
       "frontendId": "142",
       "title": "Linked List Cycle II",
