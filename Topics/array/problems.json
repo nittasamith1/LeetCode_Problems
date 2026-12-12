@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:46:12.304Z",
+  "updatedAt": "2026-12-12T06:48:05.829Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1392,6 +1392,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4025",
+      "title": "Minimize the Maximum Waiting Time at Synchronized Traffic Lights",
+      "slug": "minimize-the-maximum-waiting-time-at-synchronized-traffic-lights",
+      "problemName": "4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/",
+      "folderPath": "Medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/",
+      "readmePath": "Medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.java",
+          "path": "Medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.java",
+          "sha": "94714367daeba924d5b81c4b99eebc9eeb43b62c",
+          "lastSyncedAt": "2026-12-12T06:48:05.829Z"
         }
       ]
     },
