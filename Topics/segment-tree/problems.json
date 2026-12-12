@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-12T06:41:08.997Z",
+  "updatedAt": "2026-12-12T06:56:00.803Z",
   "problems": [
     {
       "frontendId": "493",
@@ -24,6 +24,26 @@
           "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
           "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
           "lastSyncedAt": "2026-12-12T06:41:08.997Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4011",
+      "title": "Count Subarrays With Even Odd Ratio I",
+      "slug": "count-subarrays-with-even-odd-ratio-i",
+      "problemName": "4011-count-subarrays-with-even-odd-ratio-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/",
+      "folderPath": "Medium/4011-count-subarrays-with-even-odd-ratio-i/",
+      "readmePath": "Medium/4011-count-subarrays-with-even-odd-ratio-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4011-count-subarrays-with-even-odd-ratio-i.java",
+          "path": "Medium/4011-count-subarrays-with-even-odd-ratio-i/4011-count-subarrays-with-even-odd-ratio-i.java",
+          "sha": "3295901f5486aa2621db4756def005b55336be9d",
+          "lastSyncedAt": "2026-12-12T06:56:00.803Z"
         }
       ]
     }
