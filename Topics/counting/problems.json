@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-12T06:43:21.720Z",
+  "updatedAt": "2026-12-12T06:56:37.675Z",
   "problems": [
     {
       "frontendId": "169",
@@ -164,6 +164,26 @@
           "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
           "lastSyncedAt": "2026-12-12T05:55:37.897Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3016",
+      "title": "Minimum Number of Pushes to Type Word II",
+      "slug": "minimum-number-of-pushes-to-type-word-ii",
+      "problemName": "3016-minimum-number-of-pushes-to-type-word-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/",
+      "folderPath": "Medium/3016-minimum-number-of-pushes-to-type-word-ii/",
+      "readmePath": "Medium/3016-minimum-number-of-pushes-to-type-word-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3016-minimum-number-of-pushes-to-type-word-ii.java",
+          "path": "Medium/3016-minimum-number-of-pushes-to-type-word-ii/3016-minimum-number-of-pushes-to-type-word-ii.java",
+          "sha": "80270d13e9984e367a846eb5ab88f4f0060e3c5e",
+          "lastSyncedAt": "2026-12-12T06:56:37.675Z"
         }
       ]
     },
