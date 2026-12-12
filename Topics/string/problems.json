@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:57:22.630Z",
+  "updatedAt": "2026-12-12T06:57:47.507Z",
   "problems": [
     {
       "frontendId": "3",
@@ -924,6 +924,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
           "sha": "f48334a302f26cdbdecb160e9ad3598a5bc08b79",
           "lastSyncedAt": "2026-12-12T05:46:18.455Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2269",
+      "title": "Find the K-Beauty of a Number",
+      "slug": "find-the-k-beauty-of-a-number",
+      "problemName": "2269-find-the-k-beauty-of-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-beauty-of-a-number/",
+      "folderPath": "Easy/2269-find-the-k-beauty-of-a-number/",
+      "readmePath": "Easy/2269-find-the-k-beauty-of-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2269-find-the-k-beauty-of-a-number.java",
+          "path": "Easy/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
+          "sha": "f205fa81195b8e54a71bce4e05ade681f3b29d42",
+          "lastSyncedAt": "2026-12-12T06:57:47.507Z"
         }
       ]
     },
