@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:54:16.661Z",
+  "updatedAt": "2026-12-12T06:54:52.706Z",
   "problems": [
     {
       "frontendId": "182",
@@ -164,6 +164,26 @@
           "path": "Easy/0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
           "sha": "3fcd0d142796698bbfd1e5cf6d12f6df1818f93f",
           "lastSyncedAt": "2026-12-12T06:51:44.973Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1050",
+      "title": "Actors and Directors Who Cooperated At Least Three Times",
+      "slug": "actors-and-directors-who-cooperated-at-least-three-times",
+      "problemName": "1050-actors-and-directors-who-cooperated-at-least-three-times",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/",
+      "folderPath": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/",
+      "readmePath": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
+          "path": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
+          "sha": "f04af79149a290101d17737a738d5edd290195ff",
+          "lastSyncedAt": "2026-12-12T06:54:52.706Z"
         }
       ]
     },
