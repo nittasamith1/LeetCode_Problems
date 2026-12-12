@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-12T06:42:54.271Z",
+  "updatedAt": "2026-12-12T06:43:49.666Z",
   "problems": [
     {
       "frontendId": "402",
@@ -44,6 +44,26 @@
           "path": "Medium/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
           "sha": "ffd5262e465483eb5558905fca93070d61cd823c",
           "lastSyncedAt": "2026-12-12T05:53:18.828Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "Medium/2104-sum-of-subarray-ranges/",
+      "readmePath": "Medium/2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2104-sum-of-subarray-ranges.java",
+          "path": "Medium/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
+          "sha": "56ecdbf4c32a0012e59dd4b9419fa380c60c13eb",
+          "lastSyncedAt": "2026-12-12T06:43:49.666Z"
         }
       ]
     }
