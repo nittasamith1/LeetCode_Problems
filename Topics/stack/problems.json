@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:44:07.667Z",
+  "updatedAt": "2026-12-12T06:44:25.586Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "Medium/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
           "sha": "ffd5262e465483eb5558905fca93070d61cd823c",
           "lastSyncedAt": "2026-12-12T05:53:18.828Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "907",
+      "title": "Sum of Subarray Minimums",
+      "slug": "sum-of-subarray-minimums",
+      "problemName": "0907-sum-of-subarray-minimums",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+      "folderPath": "Medium/0907-sum-of-subarray-minimums/",
+      "readmePath": "Medium/0907-sum-of-subarray-minimums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0907-sum-of-subarray-minimums.java",
+          "path": "Medium/0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
+          "sha": "9f367079f8429bc6510b69c324a0acac55e4cbaa",
+          "lastSyncedAt": "2026-12-12T06:44:25.586Z"
         }
       ]
     },
