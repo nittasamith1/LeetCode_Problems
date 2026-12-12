@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T06:42:49.435Z",
+  "updatedAt": "2026-12-12T06:43:10.726Z",
   "problems": [
     {
       "frontendId": "9",
@@ -764,6 +764,26 @@
           "path": "Medium/3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.java",
           "sha": "03936a4a63c8adb137f54449de090df53c7cee3f",
           "lastSyncedAt": "2026-12-12T06:42:41.199Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4039",
+      "title": "Sum of Decoded Numbers",
+      "slug": "sum-of-decoded-numbers",
+      "problemName": "4039-sum-of-decoded-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-decoded-numbers/",
+      "folderPath": "Medium/4039-sum-of-decoded-numbers/",
+      "readmePath": "Medium/4039-sum-of-decoded-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4039-sum-of-decoded-numbers.py",
+          "path": "Medium/4039-sum-of-decoded-numbers/4039-sum-of-decoded-numbers.py",
+          "sha": "bfb89ed2c5b2afa8dd3c4a342e1b759b1c97d175",
+          "lastSyncedAt": "2026-12-12T06:43:10.726Z"
         }
       ]
     },
