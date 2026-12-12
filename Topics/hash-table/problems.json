@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T05:59:23.544Z",
+  "updatedAt": "2026-12-12T06:43:21.720Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
           "lastSyncedAt": "2026-12-12T05:59:23.544Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4038",
+      "title": "Count Integers Appearing in a Single Block",
+      "slug": "count-integers-appearing-in-a-single-block",
+      "problemName": "4038-count-integers-appearing-in-a-single-block",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-integers-appearing-in-a-single-block/",
+      "folderPath": "Easy/4038-count-integers-appearing-in-a-single-block/",
+      "readmePath": "Easy/4038-count-integers-appearing-in-a-single-block/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4038-count-integers-appearing-in-a-single-block.java",
+          "path": "Easy/4038-count-integers-appearing-in-a-single-block/4038-count-integers-appearing-in-a-single-block.java",
+          "sha": "03a9f280444fe725f1d11396e578958e79d69962",
+          "lastSyncedAt": "2026-12-12T06:43:21.720Z"
         }
       ]
     },
