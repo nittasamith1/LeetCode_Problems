@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:45:26.631Z",
+  "updatedAt": "2026-12-12T06:45:38.436Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "Hard/0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "e3724ae8663fd60752692ba7f79a588d716ce3a4",
           "lastSyncedAt": "2026-12-12T06:44:40.462Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "225",
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "problemName": "0225-implement-stack-using-queues",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "folderPath": "Easy/0225-implement-stack-using-queues/",
+      "readmePath": "Easy/0225-implement-stack-using-queues/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0225-implement-stack-using-queues.java",
+          "path": "Easy/0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
+          "sha": "766c9b904f402133a06bbf03b55163ecd3fa8b99",
+          "lastSyncedAt": "2026-12-12T06:45:38.436Z"
         }
       ]
     },
