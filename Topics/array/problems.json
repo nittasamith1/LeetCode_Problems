@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:48:36.906Z",
+  "updatedAt": "2026-12-12T06:48:45.889Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1312,6 +1312,26 @@
           "path": "Easy/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "6bf63b85d896542596bee242f4b4e18dec4cff1c",
           "lastSyncedAt": "2026-12-12T05:59:23.544Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3702",
+      "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+      "problemName": "3702-longest-subsequence-with-non-zero-bitwise-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/",
+      "folderPath": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/",
+      "readmePath": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "path": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "sha": "84e925eb93fe4107d1885824a76364a15e47967a",
+          "lastSyncedAt": "2026-12-12T06:48:45.889Z"
         }
       ]
     },
