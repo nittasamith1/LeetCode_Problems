@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:03:38.342Z",
+  "updatedAt": "2026-12-12T07:03:57.684Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1312,6 +1312,26 @@
           "path": "Medium/0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
           "sha": "9f367079f8429bc6510b69c324a0acac55e4cbaa",
           "lastSyncedAt": "2026-12-12T06:44:25.586Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "922",
+      "title": "Sort Array By Parity II",
+      "slug": "sort-array-by-parity-ii",
+      "problemName": "0922-sort-array-by-parity-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity-ii/",
+      "folderPath": "Easy/0922-sort-array-by-parity-ii/",
+      "readmePath": "Easy/0922-sort-array-by-parity-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0922-sort-array-by-parity-ii.java",
+          "path": "Easy/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
+          "sha": "20ec339da1342a29f37d86123b3ca4885aa7c84b",
+          "lastSyncedAt": "2026-12-12T07:03:57.684Z"
         }
       ]
     },
