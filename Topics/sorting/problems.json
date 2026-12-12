@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T05:49:08.517Z",
+  "updatedAt": "2026-12-12T05:50:27.573Z",
   "problems": [
     {
       "frontendId": "49",
@@ -383,7 +383,7 @@
           "filename": "2406-divide-intervals-into-minimum-number-of-groups.py",
           "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
           "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
-          "lastSyncedAt": "2026-12-12T05:20:02.363Z"
+          "lastSyncedAt": "2026-12-12T05:50:27.573Z"
         }
       ]
     },
