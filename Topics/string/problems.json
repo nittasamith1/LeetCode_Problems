@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T17:47:24.979Z",
+  "updatedAt": "2026-12-12T17:47:35.465Z",
   "problems": [
     {
       "frontendId": "3",
@@ -563,7 +563,7 @@
           "filename": "0557-reverse-words-in-a-string-iii.java",
           "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "bc16acf631c5191dc0ae361ee766f5c31b6cfaaa",
-          "lastSyncedAt": "2026-12-12T05:49:17.547Z"
+          "lastSyncedAt": "2026-12-12T17:47:35.465Z"
         }
       ]
     },
