@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-12T06:53:07.061Z",
+  "updatedAt": "2026-12-12T06:53:18.231Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.py",
           "sha": "d79637901bb98cd6200bf2ea1a30d50d1719c2eb",
           "lastSyncedAt": "2026-12-12T05:46:38.309Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "Medium/0046-permutations/",
+      "readmePath": "Medium/0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0046-permutations.java",
+          "path": "Medium/0046-permutations/0046-permutations.java",
+          "sha": "441e5678e9ad6344a7cb4c98f38e1136fb5dc5d0",
+          "lastSyncedAt": "2026-12-12T06:53:18.231Z"
         }
       ]
     },
