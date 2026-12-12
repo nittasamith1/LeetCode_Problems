@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:41:52.738Z",
+  "updatedAt": "2026-12-12T06:44:40.462Z",
   "problems": [
     {
       "frontendId": "5",
@@ -72,6 +72,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
           "lastSyncedAt": "2026-12-12T05:47:16.117Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "Hard/0042-trapping-rain-water/",
+      "readmePath": "Hard/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0042-trapping-rain-water.java",
+          "path": "Hard/0042-trapping-rain-water/0042-trapping-rain-water.java",
+          "sha": "e3724ae8663fd60752692ba7f79a588d716ce3a4",
+          "lastSyncedAt": "2026-12-12T06:44:40.462Z"
         }
       ]
     },
