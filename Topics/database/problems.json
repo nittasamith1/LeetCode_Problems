@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:56:56.664Z",
+  "updatedAt": "2026-12-12T06:57:04.208Z",
   "problems": [
     {
       "frontendId": "177",
@@ -224,6 +224,26 @@
           "path": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
           "sha": "f04af79149a290101d17737a738d5edd290195ff",
           "lastSyncedAt": "2026-12-12T06:54:52.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1075",
+      "title": "Project Employees I",
+      "slug": "project-employees-i",
+      "problemName": "1075-project-employees-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/project-employees-i/",
+      "folderPath": "Easy/1075-project-employees-i/",
+      "readmePath": "Easy/1075-project-employees-i/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1075-project-employees-i.sql",
+          "path": "Easy/1075-project-employees-i/1075-project-employees-i.sql",
+          "sha": "2af91e615891e933a87429ac867ebc5d030278fe",
+          "lastSyncedAt": "2026-12-12T06:57:04.208Z"
         }
       ]
     },
