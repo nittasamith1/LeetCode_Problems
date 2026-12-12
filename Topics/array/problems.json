@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:03:19.874Z",
+  "updatedAt": "2026-12-12T07:03:28.434Z",
   "problems": [
     {
       "frontendId": "1",
@@ -432,6 +432,26 @@
           "path": "Medium/0080-remove-duplicates-from-sorted-array-ii/0080-remove-duplicates-from-sorted-array-ii.java",
           "sha": "061e52edfc4d60965473232357fab13233def841",
           "lastSyncedAt": "2026-12-12T06:58:28.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "problemName": "0118-pascals-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+      "folderPath": "Easy/0118-pascals-triangle/",
+      "readmePath": "Easy/0118-pascals-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0118-pascals-triangle.java",
+          "path": "Easy/0118-pascals-triangle/0118-pascals-triangle.java",
+          "sha": "58f3bdae5c896be1eaf36139dfc3beb763e160d3",
+          "lastSyncedAt": "2026-12-12T07:03:28.434Z"
         }
       ]
     },
