@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:43:21.720Z",
+  "updatedAt": "2026-12-12T06:43:34.269Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1252,6 +1252,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4034",
+      "title": "Minimum Bishop Moves to Reach Target",
+      "slug": "minimum-bishop-moves-to-reach-target",
+      "problemName": "4034-minimum-bishop-moves-to-reach-target",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-bishop-moves-to-reach-target/",
+      "folderPath": "Medium/4034-minimum-bishop-moves-to-reach-target/",
+      "readmePath": "Medium/4034-minimum-bishop-moves-to-reach-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4034-minimum-bishop-moves-to-reach-target.java",
+          "path": "Medium/4034-minimum-bishop-moves-to-reach-target/4034-minimum-bishop-moves-to-reach-target.java",
+          "sha": "5aa2577d612baf3bc61e4d22f8a1a57123217645",
+          "lastSyncedAt": "2026-12-12T06:43:34.269Z"
         }
       ]
     },
