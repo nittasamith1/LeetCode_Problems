@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-12T06:42:35.930Z",
+  "updatedAt": "2026-12-12T06:54:22.518Z",
   "problems": [
+    {
+      "frontendId": "523",
+      "title": "Continuous Subarray Sum",
+      "slug": "continuous-subarray-sum",
+      "problemName": "0523-continuous-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/continuous-subarray-sum/",
+      "folderPath": "Medium/0523-continuous-subarray-sum/",
+      "readmePath": "Medium/0523-continuous-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0523-continuous-subarray-sum.java",
+          "path": "Medium/0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
+          "sha": "24b0d648fe9e2a1aaa93463405ad0ea0555ccfed",
+          "lastSyncedAt": "2026-12-12T06:54:22.518Z"
+        }
+      ]
+    },
     {
       "frontendId": "724",
       "title": "Find Pivot Index",
