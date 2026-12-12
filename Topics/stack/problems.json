@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:42:54.271Z",
+  "updatedAt": "2026-12-12T06:43:49.666Z",
   "problems": [
     {
       "frontendId": "20",
@@ -124,6 +124,26 @@
           "path": "1544-make-the-string-great/1544-make-the-string-great.py",
           "sha": "cb56f159f9cacc3fdbb7b63d8b49086227e1aa36",
           "lastSyncedAt": "2026-12-12T05:47:50.130Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "Medium/2104-sum-of-subarray-ranges/",
+      "readmePath": "Medium/2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2104-sum-of-subarray-ranges.java",
+          "path": "Medium/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
+          "sha": "56ecdbf4c32a0012e59dd4b9419fa380c60c13eb",
+          "lastSyncedAt": "2026-12-12T06:43:49.666Z"
         }
       ]
     }
