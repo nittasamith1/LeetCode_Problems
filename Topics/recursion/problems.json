@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-12T05:19:35.239Z",
+  "updatedAt": "2026-12-12T05:19:40.773Z",
   "problems": [
     {
       "frontendId": "231",
@@ -23,7 +23,7 @@
           "filename": "0231-power-of-two.java",
           "path": "0231-power-of-two/0231-power-of-two.java",
           "sha": "5d9f3895d92c6bbb1df0e8f3e5e9b89065e23638",
-          "lastSyncedAt": "2026-12-11T14:04:52.401Z"
+          "lastSyncedAt": "2026-12-12T05:19:40.773Z"
         }
       ]
     },
