@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:58:28.977Z",
+  "updatedAt": "2026-12-12T06:58:37.134Z",
   "problems": [
     {
       "frontendId": "5",
@@ -292,6 +292,26 @@
           "path": "Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "e66ba253e99197909c709a40bd7bf49e4541b94a",
           "lastSyncedAt": "2026-12-12T06:49:43.532Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "Medium/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "Medium/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.java",
+          "path": "Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+          "sha": "f7a3f4db18fddfef6ffc0ef72c8a2e39fc7114d4",
+          "lastSyncedAt": "2026-12-12T06:58:37.134Z"
         }
       ]
     },
