@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:56:37.675Z",
+  "updatedAt": "2026-12-12T06:57:11.194Z",
   "problems": [
     {
       "frontendId": "3",
@@ -724,6 +724,26 @@
           "path": "Easy/1047-remove-all-adjacent-duplicates-in-string/1047-remove-all-adjacent-duplicates-in-string.java",
           "sha": "b462005f6ad58b79c72e03a5991347a88f4aa1c0",
           "lastSyncedAt": "2026-12-12T06:52:12.628Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1358",
+      "title": "Number of Substrings Containing All Three Characters",
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "problemName": "1358-number-of-substrings-containing-all-three-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+      "folderPath": "Medium/1358-number-of-substrings-containing-all-three-characters/",
+      "readmePath": "Medium/1358-number-of-substrings-containing-all-three-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1358-number-of-substrings-containing-all-three-characters.java",
+          "path": "Medium/1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.java",
+          "sha": "7e03e05d8d62c64de486f4d067451eb8a5b2ad14",
+          "lastSyncedAt": "2026-12-12T06:57:11.194Z"
         }
       ]
     },
