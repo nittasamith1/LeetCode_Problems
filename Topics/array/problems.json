@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:55:16.904Z",
+  "updatedAt": "2026-12-12T06:55:48.225Z",
   "problems": [
     {
       "frontendId": "1",
@@ -532,6 +532,26 @@
           "path": "Medium/0287-find-the-duplicate-number/0287-find-the-duplicate-number.py",
           "sha": "4e9edc7748cd54d489d8fd820cef59f0341656fd",
           "lastSyncedAt": "2026-12-12T05:55:46.601Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "Easy/0303-range-sum-query-immutable/",
+      "readmePath": "Easy/0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0303-range-sum-query-immutable.java",
+          "path": "Easy/0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
+          "sha": "358972ec5267128801c21d1ffb245bed4b59d839",
+          "lastSyncedAt": "2026-12-12T06:55:48.225Z"
         }
       ]
     },
