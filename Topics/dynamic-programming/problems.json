@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-12T17:46:33.391Z",
+  "updatedAt": "2026-12-12T17:47:51.078Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "0392-is-subsequence.java",
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "2d297c6390fee540f717bd1867b115d6ca9b166e",
-          "lastSyncedAt": "2026-12-12T05:49:34.671Z"
+          "lastSyncedAt": "2026-12-12T17:47:51.078Z"
         }
       ]
     },
