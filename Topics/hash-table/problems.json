@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T05:51:02.847Z",
+  "updatedAt": "2026-12-12T05:51:14.928Z",
   "problems": [
     {
       "frontendId": "1",
@@ -323,7 +323,7 @@
           "filename": "0438-find-all-anagrams-in-a-string.py",
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
           "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
-          "lastSyncedAt": "2026-12-12T05:20:47.710Z"
+          "lastSyncedAt": "2026-12-12T05:51:14.928Z"
         }
       ]
     },
