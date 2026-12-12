@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T05:56:59.506Z",
+  "updatedAt": "2026-12-12T05:57:06.479Z",
   "problems": [
     {
       "frontendId": "49",
@@ -403,7 +403,7 @@
           "filename": "4056-number-of-intersecting-interval-pairs-i.py",
           "path": "Easy/4056-number-of-intersecting-interval-pairs-i/4056-number-of-intersecting-interval-pairs-i.py",
           "sha": "03ac3dddb770d7c0dad0157122805c7e69f22964",
-          "lastSyncedAt": "2026-12-12T05:26:43.736Z"
+          "lastSyncedAt": "2026-12-12T05:57:06.479Z"
         }
       ]
     },
