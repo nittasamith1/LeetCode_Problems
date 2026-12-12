@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:58:08.877Z",
+  "updatedAt": "2026-12-12T07:01:21.878Z",
   "problems": [
     {
       "frontendId": "3",
@@ -784,6 +784,26 @@
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
           "lastSyncedAt": "2026-12-12T05:46:22.162Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "problemName": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "folderPath": "Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "readmePath": "Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.java",
+          "path": "Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.java",
+          "sha": "8b45e721bb10eaa168005e6c3d0905d23d880cc7",
+          "lastSyncedAt": "2026-12-12T07:01:21.878Z"
         }
       ]
     },
