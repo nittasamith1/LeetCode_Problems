@@ -5,8 +5,28 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-12T05:51:39.343Z",
+  "updatedAt": "2026-12-12T06:45:26.631Z",
   "problems": [
+    {
+      "frontendId": "232",
+      "title": "Implement Queue using Stacks",
+      "slug": "implement-queue-using-stacks",
+      "problemName": "0232-implement-queue-using-stacks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-queue-using-stacks/",
+      "folderPath": "Easy/0232-implement-queue-using-stacks/",
+      "readmePath": "Easy/0232-implement-queue-using-stacks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0232-implement-queue-using-stacks.java",
+          "path": "Easy/0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
+          "sha": "9e7ef057e425e69b4211e1cf395bb2035a806098",
+          "lastSyncedAt": "2026-12-12T06:45:26.631Z"
+        }
+      ]
+    },
     {
       "frontendId": "387",
       "title": "First Unique Character in a String",
