@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T17:43:56.582Z",
+  "updatedAt": "2026-12-12T17:47:24.979Z",
   "problems": [
     {
       "frontendId": "1",
@@ -251,7 +251,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "875da13899a75335a86b00e27473637b532b3d57",
-          "lastSyncedAt": "2026-12-12T05:49:08.517Z"
+          "lastSyncedAt": "2026-12-12T17:47:24.979Z"
         }
       ]
     },
