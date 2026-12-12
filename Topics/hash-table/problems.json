@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T05:28:52.619Z",
+  "updatedAt": "2026-12-12T05:31:26.271Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "Easy/0242-valid-anagram/0242-valid-anagram.java",
           "sha": "6c17a2add3b7986a222ed47c1e69e6f3bb3198b6",
           "lastSyncedAt": "2026-12-12T05:21:20.794Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "Easy/0268-missing-number/",
+      "readmePath": "Easy/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0268-missing-number.py",
+          "path": "Easy/0268-missing-number/0268-missing-number.py",
+          "sha": "edda8a77cfec626f6cc27ada44b0edb2421ac634",
+          "lastSyncedAt": "2026-12-12T05:31:26.271Z"
         }
       ]
     },
