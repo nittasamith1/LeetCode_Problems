@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-12T06:41:08.997Z",
+  "updatedAt": "2026-12-12T06:47:25.391Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "Medium/0053-maximum-subarray/0053-maximum-subarray.py",
           "sha": "65051067d82e4d1e23f6e1472f908dbd1a8e7b00",
           "lastSyncedAt": "2026-12-12T05:52:36.231Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "Medium/0148-sort-list/",
+      "readmePath": "Medium/0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0148-sort-list.java",
+          "path": "Medium/0148-sort-list/0148-sort-list.java",
+          "sha": "b435100c9d46034f2da33019c560140ddcff4744",
+          "lastSyncedAt": "2026-12-12T06:47:25.391Z"
         }
       ]
     },
