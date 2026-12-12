@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-12T06:46:12.304Z",
+  "updatedAt": "2026-12-12T06:56:21.640Z",
   "problems": [
     {
       "frontendId": "258",
@@ -64,6 +64,26 @@
           "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.py",
           "sha": "af1fb85bffebea6a7d099ab49680efa2a0172ffd",
           "lastSyncedAt": "2026-12-12T05:50:17.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4010",
+      "title": "Maximize Pair Strength Using GCD",
+      "slug": "maximize-pair-strength-using-gcd",
+      "problemName": "4010-maximize-pair-strength-using-gcd",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-pair-strength-using-gcd/",
+      "folderPath": "Easy/4010-maximize-pair-strength-using-gcd/",
+      "readmePath": "Easy/4010-maximize-pair-strength-using-gcd/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4010-maximize-pair-strength-using-gcd.java",
+          "path": "Easy/4010-maximize-pair-strength-using-gcd/4010-maximize-pair-strength-using-gcd.java",
+          "sha": "8ee0c93472337b092269c1c833b8472d8f091e9b",
+          "lastSyncedAt": "2026-12-12T06:56:21.640Z"
         }
       ]
     },
