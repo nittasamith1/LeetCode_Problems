@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:46:49.785Z",
+  "updatedAt": "2026-12-12T06:47:25.391Z",
   "problems": [
     {
       "frontendId": "5",
@@ -132,6 +132,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.java",
           "sha": "88a9768cdb07bd92908871ca80a1eff304cd5e93",
           "lastSyncedAt": "2026-12-12T05:45:26.099Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "Medium/0148-sort-list/",
+      "readmePath": "Medium/0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0148-sort-list.java",
+          "path": "Medium/0148-sort-list/0148-sort-list.java",
+          "sha": "b435100c9d46034f2da33019c560140ddcff4744",
+          "lastSyncedAt": "2026-12-12T06:47:25.391Z"
         }
       ]
     },
