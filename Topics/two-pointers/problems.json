@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:47:25.391Z",
+  "updatedAt": "2026-12-12T06:47:49.496Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
           "sha": "5ea54d3ebde52a67f8b64fb5eb5821e322635b54",
           "lastSyncedAt": "2026-12-12T05:48:12.757Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "problemName": "0019-remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "folderPath": "Medium/0019-remove-nth-node-from-end-of-list/",
+      "readmePath": "Medium/0019-remove-nth-node-from-end-of-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0019-remove-nth-node-from-end-of-list.java",
+          "path": "Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
+          "sha": "9c5b57728620bd02ff88ce8880c7621cdbef07b9",
+          "lastSyncedAt": "2026-12-12T06:47:49.496Z"
         }
       ]
     },
