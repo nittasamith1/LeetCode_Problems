@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T06:53:54.000Z",
+  "updatedAt": "2026-12-12T06:54:04.785Z",
   "problems": [
     {
       "frontendId": "2",
@@ -484,6 +484,26 @@
           "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "6c37dbba7a050c2de584c702ff5a72e71ad49f09",
           "lastSyncedAt": "2026-12-12T05:45:41.111Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1137",
+      "title": "N-th Tribonacci Number",
+      "slug": "n-th-tribonacci-number",
+      "problemName": "1137-n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-th-tribonacci-number/",
+      "folderPath": "Easy/1137-n-th-tribonacci-number/",
+      "readmePath": "Easy/1137-n-th-tribonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1137-n-th-tribonacci-number.cpp",
+          "path": "Easy/1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.cpp",
+          "sha": "bca4292a85854d8e1f039637aa9becfd48bdf24d",
+          "lastSyncedAt": "2026-12-12T06:54:04.785Z"
         }
       ]
     },
