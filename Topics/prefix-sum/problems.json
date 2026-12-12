@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-12T05:26:31.580Z",
+  "updatedAt": "2026-12-12T05:32:54.840Z",
   "problems": [
     {
       "frontendId": "724",
@@ -43,7 +43,7 @@
           "filename": "1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "path": "1371-find-the-longest-substring-containing-vowels-in-even-counts/1371-find-the-longest-substring-containing-vowels-in-even-counts.py",
           "sha": "aee96b33c1ada49dd97205e0fa1731d0ce402cb7",
-          "lastSyncedAt": "2026-12-12T05:16:02.441Z"
+          "lastSyncedAt": "2026-12-12T05:32:54.840Z"
         }
       ]
     },
