@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:59:00.246Z",
+  "updatedAt": "2026-12-12T07:01:44.839Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
           "sha": "5ea54d3ebde52a67f8b64fb5eb5821e322635b54",
           "lastSyncedAt": "2026-12-12T05:48:12.757Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "problemName": "0011-container-with-most-water",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+      "folderPath": "Medium/0011-container-with-most-water/",
+      "readmePath": "Medium/0011-container-with-most-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0011-container-with-most-water.java",
+          "path": "Medium/0011-container-with-most-water/0011-container-with-most-water.java",
+          "sha": "0714f3a226bd0cde6509e8fe8370f75b7d71ec0f",
+          "lastSyncedAt": "2026-12-12T07:01:44.839Z"
         }
       ]
     },
