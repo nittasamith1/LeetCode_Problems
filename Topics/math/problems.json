@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T06:42:41.199Z",
+  "updatedAt": "2026-12-12T06:42:49.435Z",
   "problems": [
     {
       "frontendId": "9",
@@ -743,7 +743,7 @@
           "filename": "3875-construct-uniform-parity-array-i.py",
           "path": "Easy/3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.py",
           "sha": "eeea478d4b35dcf3edb38722919f37f37a69fb10",
-          "lastSyncedAt": "2026-12-11T13:57:57.059Z"
+          "lastSyncedAt": "2026-12-12T06:42:49.435Z"
         }
       ]
     },
