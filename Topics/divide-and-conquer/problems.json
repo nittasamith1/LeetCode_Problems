@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-12T05:29:09.396Z",
+  "updatedAt": "2026-12-12T05:48:28.280Z",
   "problems": [
     {
       "frontendId": "53",
@@ -83,7 +83,7 @@
           "filename": "1763-longest-nice-substring.py",
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.py",
           "sha": "011d45c82d695a6e0800384b40e1465a2dd647f1",
-          "lastSyncedAt": "2026-12-12T05:18:07.713Z"
+          "lastSyncedAt": "2026-12-12T05:48:28.280Z"
         }
       ]
     }
