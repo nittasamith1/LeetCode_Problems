@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:49:30.348Z",
+  "updatedAt": "2026-12-12T06:51:05.917Z",
   "problems": [
     {
       "frontendId": "1",
@@ -292,6 +292,26 @@
           "path": "Easy/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "24255e59c3a91a9ce35262b37f6f21bfc1cd6116",
           "lastSyncedAt": "2026-12-12T05:54:04.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "problemName": "0150-evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "folderPath": "Medium/0150-evaluate-reverse-polish-notation/",
+      "readmePath": "Medium/0150-evaluate-reverse-polish-notation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0150-evaluate-reverse-polish-notation.java",
+          "path": "Medium/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
+          "sha": "e77b4135dcb12175cb3f3e5974ba50d56cf375d1",
+          "lastSyncedAt": "2026-12-12T06:51:05.917Z"
         }
       ]
     },
