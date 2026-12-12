@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T05:21:34.104Z",
+  "updatedAt": "2026-12-12T05:22:30.721Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0073-set-matrix-zeroes.py",
           "path": "Medium/0073-set-matrix-zeroes/0073-set-matrix-zeroes.py",
           "sha": "28d714a2d3ffd86de473f56210e4a23d478ab2a9",
-          "lastSyncedAt": "2026-12-11T13:39:18.230Z"
+          "lastSyncedAt": "2026-12-12T05:22:30.721Z"
         }
       ]
     },
