@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-12T05:58:06.379Z",
+  "updatedAt": "2026-12-12T06:46:31.273Z",
   "problems": [
     {
       "frontendId": "231",
@@ -224,6 +224,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.py",
           "sha": "011d45c82d695a6e0800384b40e1465a2dd647f1",
           "lastSyncedAt": "2026-12-12T05:48:28.280Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4030",
+      "title": "Check ASCII Palindromic",
+      "slug": "check-ascii-palindromic",
+      "problemName": "4030-check-ascii-palindromic",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-ascii-palindromic/",
+      "folderPath": "Easy/4030-check-ascii-palindromic/",
+      "readmePath": "Easy/4030-check-ascii-palindromic/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4030-check-ascii-palindromic.java",
+          "path": "Easy/4030-check-ascii-palindromic/4030-check-ascii-palindromic.java",
+          "sha": "3ff16c0bd3cb4dfc8ba1e461099a7c765c459cf5",
+          "lastSyncedAt": "2026-12-12T06:46:31.273Z"
         }
       ]
     }
