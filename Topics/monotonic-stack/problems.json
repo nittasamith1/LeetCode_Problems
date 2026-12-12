@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-12T05:22:52.832Z",
+  "updatedAt": "2026-12-12T05:53:18.828Z",
   "problems": [
     {
       "frontendId": "402",
@@ -43,7 +43,7 @@
           "filename": "0769-max-chunks-to-make-sorted.py",
           "path": "Medium/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
           "sha": "ffd5262e465483eb5558905fca93070d61cd823c",
-          "lastSyncedAt": "2026-12-12T05:22:52.832Z"
+          "lastSyncedAt": "2026-12-12T05:53:18.828Z"
         }
       ]
     }
