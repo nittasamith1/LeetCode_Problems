@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-12T06:50:11.014Z",
+  "updatedAt": "2026-12-12T06:50:46.804Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
           "sha": "81110897d88ae050e92ff8f6f997640e4b217668",
           "lastSyncedAt": "2026-12-12T06:47:07.393Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "Easy/0206-reverse-linked-list/",
+      "readmePath": "Easy/0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0206-reverse-linked-list.java",
+          "path": "Easy/0206-reverse-linked-list/0206-reverse-linked-list.java",
+          "sha": "f15ae71082d04ea0a00806e0a19deea46c7b02c7",
+          "lastSyncedAt": "2026-12-12T06:50:46.804Z"
         }
       ]
     },
