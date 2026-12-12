@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T06:46:12.304Z",
+  "updatedAt": "2026-12-12T06:46:43.096Z",
   "problems": [
     {
       "frontendId": "9",
@@ -684,6 +684,26 @@
           "path": "2652-sum-multiples/2652-sum-multiples.py",
           "sha": "ff806074afb52fa2badb15a2bc650495381789f0",
           "lastSyncedAt": "2026-12-12T05:50:22.719Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3622",
+      "title": "Check Divisibility by Digit Sum and Product",
+      "slug": "check-divisibility-by-digit-sum-and-product",
+      "problemName": "3622-check-divisibility-by-digit-sum-and-product",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/",
+      "folderPath": "Easy/3622-check-divisibility-by-digit-sum-and-product/",
+      "readmePath": "Easy/3622-check-divisibility-by-digit-sum-and-product/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3622-check-divisibility-by-digit-sum-and-product.java",
+          "path": "Easy/3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.java",
+          "sha": "e544ae117840dc349d9f173e7628f6adfbbd06b5",
+          "lastSyncedAt": "2026-12-12T06:46:43.096Z"
         }
       ]
     },
