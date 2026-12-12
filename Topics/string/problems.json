@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:57:47.507Z",
+  "updatedAt": "2026-12-12T06:58:08.877Z",
   "problems": [
     {
       "frontendId": "3",
@@ -564,6 +564,26 @@
           "path": "Easy/0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "54c5628ad8191f6689030144463ca3ed0c7eb68a",
           "lastSyncedAt": "2026-12-12T06:49:30.348Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "problemName": "0680-valid-palindrome-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "folderPath": "Easy/0680-valid-palindrome-ii/",
+      "readmePath": "Easy/0680-valid-palindrome-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0680-valid-palindrome-ii.java",
+          "path": "Easy/0680-valid-palindrome-ii/0680-valid-palindrome-ii.java",
+          "sha": "6844cc5642853ccc7f7c4c123e9dc23acb715403",
+          "lastSyncedAt": "2026-12-12T06:58:08.877Z"
         }
       ]
     },
