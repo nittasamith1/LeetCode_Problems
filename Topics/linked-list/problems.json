@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-12T06:43:04.292Z",
+  "updatedAt": "2026-12-12T06:45:48.528Z",
   "problems": [
     {
       "frontendId": "61",
@@ -24,6 +24,26 @@
           "path": "Medium/0061-rotate-list/0061-rotate-list.py",
           "sha": "2162b01a0cd8c3705b7f1c22d4de3fda11a0a900",
           "lastSyncedAt": "2026-12-12T06:41:52.738Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "Medium/0138-copy-list-with-random-pointer/",
+      "readmePath": "Medium/0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0138-copy-list-with-random-pointer.java",
+          "path": "Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+          "sha": "8e37fc88e02219db0cddf87698675f85a16eccca",
+          "lastSyncedAt": "2026-12-12T06:45:48.528Z"
         }
       ]
     },
