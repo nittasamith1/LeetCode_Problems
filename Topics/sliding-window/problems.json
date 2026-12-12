@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-12T06:42:12.171Z",
+  "updatedAt": "2026-12-12T06:42:21.470Z",
   "problems": [
     {
       "frontendId": "3",
@@ -123,7 +123,7 @@
           "filename": "4043-count-rotations-with-exactly-k-equal-adjacent-pairs.py",
           "path": "Easy/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/4043-count-rotations-with-exactly-k-equal-adjacent-pairs.py",
           "sha": "4f5ccc7916bf2c319703f7660d08e1b147b78bfa",
-          "lastSyncedAt": "2026-12-11T13:51:41.717Z"
+          "lastSyncedAt": "2026-12-12T06:42:21.470Z"
         }
       ]
     },
