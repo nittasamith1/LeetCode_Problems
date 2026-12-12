@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:51:05.917Z",
+  "updatedAt": "2026-12-12T06:51:22.881Z",
   "problems": [
     {
       "frontendId": "1",
@@ -792,6 +792,26 @@
           "path": "Medium/0735-asteroid-collision/0735-asteroid-collision.java",
           "sha": "5b71b7f386025dd7032223f031bb74808bc42d18",
           "lastSyncedAt": "2026-12-12T06:44:07.667Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "Medium/0739-daily-temperatures/",
+      "readmePath": "Medium/0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0739-daily-temperatures.java",
+          "path": "Medium/0739-daily-temperatures/0739-daily-temperatures.java",
+          "sha": "9219c8ccc624d7f7d04327d647d964a51b1f4da9",
+          "lastSyncedAt": "2026-12-12T06:51:22.881Z"
         }
       ]
     },
