@@ -5,7 +5,7 @@
     "name": "Knuth–Morris–Pratt Algorithm",
     "tagId": "122018"
   },
-  "updatedAt": "2026-12-12T05:17:46.976Z",
+  "updatedAt": "2026-12-12T05:47:16.117Z",
   "problems": [
     {
       "frontendId": "28",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
-          "lastSyncedAt": "2026-12-12T05:16:59.432Z"
+          "lastSyncedAt": "2026-12-12T05:47:16.117Z"
         }
       ]
     },
