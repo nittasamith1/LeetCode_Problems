@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T07:53:36.506Z",
+  "updatedAt": "2026-12-12T07:53:42.411Z",
   "problems": [
     {
       "frontendId": "5",
@@ -431,7 +431,7 @@
           "filename": "0283-move-zeroes.py",
           "path": "Easy/0283-move-zeroes/0283-move-zeroes.py",
           "sha": "a5c25eb5365b6e46e7e1382ce7bf49bad3627e6f",
-          "lastSyncedAt": "2026-12-12T07:27:11.945Z"
+          "lastSyncedAt": "2026-12-12T07:53:42.411Z"
         }
       ]
     },
