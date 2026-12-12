@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T06:59:00.246Z",
+  "updatedAt": "2026-12-12T07:01:56.177Z",
   "problems": [
     {
       "frontendId": "47",
@@ -384,6 +384,26 @@
           "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.py",
           "sha": "f0b187249d3633d2a9ac0bc547a86d178c81f2ae",
           "lastSyncedAt": "2026-12-12T05:45:52.028Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "Easy/0977-squares-of-a-sorted-array/",
+      "readmePath": "Easy/0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0977-squares-of-a-sorted-array.java",
+          "path": "Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+          "sha": "49a87ec855f1c4dae73e4e2f01c322a8c5e94e03",
+          "lastSyncedAt": "2026-12-12T07:01:56.177Z"
         }
       ]
     },
