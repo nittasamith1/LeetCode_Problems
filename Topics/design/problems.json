@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-12T06:51:52.040Z",
+  "updatedAt": "2026-12-12T06:55:48.225Z",
   "problems": [
     {
       "frontendId": "155",
@@ -64,6 +64,26 @@
           "path": "Easy/0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9e7ef057e425e69b4211e1cf395bb2035a806098",
           "lastSyncedAt": "2026-12-12T06:45:26.631Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "Easy/0303-range-sum-query-immutable/",
+      "readmePath": "Easy/0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0303-range-sum-query-immutable.java",
+          "path": "Easy/0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
+          "sha": "358972ec5267128801c21d1ffb245bed4b59d839",
+          "lastSyncedAt": "2026-12-12T06:55:48.225Z"
         }
       ]
     },
