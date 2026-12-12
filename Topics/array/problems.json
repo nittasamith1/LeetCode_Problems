@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:43:10.726Z",
+  "updatedAt": "2026-12-12T06:43:21.720Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1252,6 +1252,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4038",
+      "title": "Count Integers Appearing in a Single Block",
+      "slug": "count-integers-appearing-in-a-single-block",
+      "problemName": "4038-count-integers-appearing-in-a-single-block",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-integers-appearing-in-a-single-block/",
+      "folderPath": "Easy/4038-count-integers-appearing-in-a-single-block/",
+      "readmePath": "Easy/4038-count-integers-appearing-in-a-single-block/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4038-count-integers-appearing-in-a-single-block.java",
+          "path": "Easy/4038-count-integers-appearing-in-a-single-block/4038-count-integers-appearing-in-a-single-block.java",
+          "sha": "03a9f280444fe725f1d11396e578958e79d69962",
+          "lastSyncedAt": "2026-12-12T06:43:21.720Z"
         }
       ]
     },
