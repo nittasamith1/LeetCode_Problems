@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-12T05:26:43.736Z",
+  "updatedAt": "2026-12-12T05:29:09.396Z",
   "problems": [
     {
       "frontendId": "74",
@@ -83,7 +83,7 @@
           "filename": "0493-reverse-pairs.py",
           "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
           "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
-          "lastSyncedAt": "2026-12-11T13:49:42.405Z"
+          "lastSyncedAt": "2026-12-12T05:29:09.396Z"
         }
       ]
     },
