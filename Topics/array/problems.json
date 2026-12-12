@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T05:36:55.860Z",
+  "updatedAt": "2026-12-12T05:37:13.971Z",
   "problems": [
     {
       "frontendId": "1",
@@ -511,7 +511,7 @@
           "filename": "0453-minimum-moves-to-equal-array-elements.py",
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "37308f86cdc9e719707a4ebf64def54fa468073d",
-          "lastSyncedAt": "2026-12-12T05:35:34.211Z"
+          "lastSyncedAt": "2026-12-12T05:37:13.971Z"
         }
       ]
     },
