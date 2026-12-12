@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T07:01:56.177Z",
+  "updatedAt": "2026-12-12T07:03:57.684Z",
   "problems": [
     {
       "frontendId": "47",
@@ -364,6 +364,26 @@
           "path": "Medium/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
           "sha": "ffd5262e465483eb5558905fca93070d61cd823c",
           "lastSyncedAt": "2026-12-12T05:53:18.828Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "922",
+      "title": "Sort Array By Parity II",
+      "slug": "sort-array-by-parity-ii",
+      "problemName": "0922-sort-array-by-parity-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity-ii/",
+      "folderPath": "Easy/0922-sort-array-by-parity-ii/",
+      "readmePath": "Easy/0922-sort-array-by-parity-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0922-sort-array-by-parity-ii.java",
+          "path": "Easy/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
+          "sha": "20ec339da1342a29f37d86123b3ca4885aa7c84b",
+          "lastSyncedAt": "2026-12-12T07:03:57.684Z"
         }
       ]
     },
