@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-12T06:45:48.528Z",
+  "updatedAt": "2026-12-12T06:46:49.785Z",
   "problems": [
     {
       "frontendId": "61",
@@ -64,6 +64,26 @@
           "path": "Medium/0725-split-linked-list-in-parts/0725-split-linked-list-in-parts.py",
           "sha": "4578341c07c1fdc433d8b36a46b96b4a63071f57",
           "lastSyncedAt": "2026-12-12T06:41:58.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1721",
+      "title": "Swapping Nodes in a Linked List",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "problemName": "1721-swapping-nodes-in-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+      "folderPath": "Medium/1721-swapping-nodes-in-a-linked-list/",
+      "readmePath": "Medium/1721-swapping-nodes-in-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1721-swapping-nodes-in-a-linked-list.java",
+          "path": "Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
+          "sha": "82baa3ed11a95f797a01604aa9790db0613d8de9",
+          "lastSyncedAt": "2026-12-12T06:46:49.785Z"
         }
       ]
     },
