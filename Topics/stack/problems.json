@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:51:22.881Z",
+  "updatedAt": "2026-12-12T06:51:33.116Z",
   "problems": [
     {
       "frontendId": "20",
@@ -184,6 +184,26 @@
           "path": "Medium/0503-next-greater-element-ii/0503-next-greater-element-ii.java",
           "sha": "82b7bb892f73ae3177cb49e93bebd6eb5cda224c",
           "lastSyncedAt": "2026-12-12T06:44:54.153Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "problemName": "0682-baseball-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/baseball-game/",
+      "folderPath": "Easy/0682-baseball-game/",
+      "readmePath": "Easy/0682-baseball-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0682-baseball-game.java",
+          "path": "Easy/0682-baseball-game/0682-baseball-game.java",
+          "sha": "85feecd466344d090b61098db093b32a1dd83c73",
+          "lastSyncedAt": "2026-12-12T06:51:33.116Z"
         }
       ]
     },
