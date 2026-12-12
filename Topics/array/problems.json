@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:04:14.014Z",
+  "updatedAt": "2026-12-12T07:16:28.889Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1212,6 +1212,26 @@
           "path": "0819-most-common-word/0819-most-common-word.py",
           "sha": "dc286f6c347e3752d1f9ae30dad09b90bc26f064",
           "lastSyncedAt": "2026-12-12T05:47:07.387Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "821",
+      "title": "Shortest Distance to a Character",
+      "slug": "shortest-distance-to-a-character",
+      "problemName": "0821-shortest-distance-to-a-character",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-distance-to-a-character/",
+      "folderPath": "Easy/0821-shortest-distance-to-a-character/",
+      "readmePath": "Easy/0821-shortest-distance-to-a-character/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0821-shortest-distance-to-a-character.java",
+          "path": "Easy/0821-shortest-distance-to-a-character/0821-shortest-distance-to-a-character.java",
+          "sha": "5ac1cf0d9bf38b9f9a9ffe6f2d130a326a74b069",
+          "lastSyncedAt": "2026-12-12T07:16:28.889Z"
         }
       ]
     },
