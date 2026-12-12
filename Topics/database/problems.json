@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:44:20.224Z",
+  "updatedAt": "2026-12-12T06:45:18.851Z",
   "problems": [
     {
       "frontendId": "182",
@@ -64,6 +64,26 @@
           "path": "Easy/1179-reformat-department-table/1179-reformat-department-table.sql",
           "sha": "c9c8381bbf4990ca9c006555d6c4ae3decd887b1",
           "lastSyncedAt": "2026-12-12T06:44:20.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1327",
+      "title": "List the Products Ordered in a Period",
+      "slug": "list-the-products-ordered-in-a-period",
+      "problemName": "1327-list-the-products-ordered-in-a-period",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/list-the-products-ordered-in-a-period/",
+      "folderPath": "Easy/1327-list-the-products-ordered-in-a-period/",
+      "readmePath": "Easy/1327-list-the-products-ordered-in-a-period/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1327-list-the-products-ordered-in-a-period.sql",
+          "path": "Easy/1327-list-the-products-ordered-in-a-period/1327-list-the-products-ordered-in-a-period.sql",
+          "sha": "7b0c4caf3d7a2a33feaa906522665b9c47781a8a",
+          "lastSyncedAt": "2026-12-12T06:45:18.851Z"
         }
       ]
     },
