@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-12T06:46:31.273Z",
+  "updatedAt": "2026-12-12T06:48:45.889Z",
   "problems": [
     {
       "frontendId": "231",
@@ -224,6 +224,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.py",
           "sha": "011d45c82d695a6e0800384b40e1465a2dd647f1",
           "lastSyncedAt": "2026-12-12T05:48:28.280Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3702",
+      "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+      "problemName": "3702-longest-subsequence-with-non-zero-bitwise-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/",
+      "folderPath": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/",
+      "readmePath": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "path": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "sha": "84e925eb93fe4107d1885824a76364a15e47967a",
+          "lastSyncedAt": "2026-12-12T06:48:45.889Z"
         }
       ]
     },
