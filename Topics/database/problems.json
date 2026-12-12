@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T07:00:07.843Z",
+  "updatedAt": "2026-12-12T07:00:45.180Z",
   "problems": [
     {
       "frontendId": "177",
@@ -64,6 +64,26 @@
           "path": "Medium/0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "ee79e9d642b5ab47b1d5602418409e3e6f1eaf87",
           "lastSyncedAt": "2026-12-12T06:54:16.661Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "197",
+      "title": "Rising Temperature",
+      "slug": "rising-temperature",
+      "problemName": "0197-rising-temperature",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rising-temperature/",
+      "folderPath": "Easy/0197-rising-temperature/",
+      "readmePath": "Easy/0197-rising-temperature/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0197-rising-temperature.sql",
+          "path": "Easy/0197-rising-temperature/0197-rising-temperature.sql",
+          "sha": "8ce7a3a816a4ba5a71da1cd2f8ed0dcb0d7190d1",
+          "lastSyncedAt": "2026-12-12T07:00:45.180Z"
         }
       ]
     },
