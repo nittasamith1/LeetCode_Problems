@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:50:53.978Z",
+  "updatedAt": "2026-12-12T06:52:00.039Z",
   "problems": [
     {
       "frontendId": "5",
@@ -472,6 +472,26 @@
           "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "bc16acf631c5191dc0ae361ee766f5c31b6cfaaa",
           "lastSyncedAt": "2026-12-12T05:49:17.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "problemName": "0844-backspace-string-compare",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+      "folderPath": "Easy/0844-backspace-string-compare/",
+      "readmePath": "Easy/0844-backspace-string-compare/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0844-backspace-string-compare.java",
+          "path": "Easy/0844-backspace-string-compare/0844-backspace-string-compare.java",
+          "sha": "f332846205f17caff8ac8f4de3e82cef6224a892",
+          "lastSyncedAt": "2026-12-12T06:52:00.039Z"
         }
       ]
     },
