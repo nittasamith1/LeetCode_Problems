@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-12T06:41:00.464Z",
+  "updatedAt": "2026-12-12T06:52:22.019Z",
   "problems": [
     {
       "frontendId": "2265",
@@ -24,6 +24,26 @@
           "path": "Medium/2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.py",
           "sha": "7ccd51ab9add7481278f347ec980a0c07bbaab81",
           "lastSyncedAt": "2026-12-12T06:41:00.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4015",
+      "title": "Weighted Sum of a Tree",
+      "slug": "weighted-sum-of-a-tree",
+      "problemName": "4015-weighted-sum-of-a-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/weighted-sum-of-a-tree/",
+      "folderPath": "Medium/4015-weighted-sum-of-a-tree/",
+      "readmePath": "Medium/4015-weighted-sum-of-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4015-weighted-sum-of-a-tree.java",
+          "path": "Medium/4015-weighted-sum-of-a-tree/4015-weighted-sum-of-a-tree.java",
+          "sha": "faf350f8540990fa368e8fe6cfca219e5453238a",
+          "lastSyncedAt": "2026-12-12T06:52:22.019Z"
         }
       ]
     }
