@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:48:27.142Z",
+  "updatedAt": "2026-12-12T06:48:36.906Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1392,6 +1392,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4020",
+      "title": "Elevator Requests I",
+      "slug": "elevator-requests-i",
+      "problemName": "4020-elevator-requests-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/elevator-requests-i/",
+      "folderPath": "Easy/4020-elevator-requests-i/",
+      "readmePath": "Easy/4020-elevator-requests-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4020-elevator-requests-i.java",
+          "path": "Easy/4020-elevator-requests-i/4020-elevator-requests-i.java",
+          "sha": "9e8f25a4cc5af25734dfe0c2036f95fe34e35008",
+          "lastSyncedAt": "2026-12-12T06:48:36.906Z"
         }
       ]
     },
