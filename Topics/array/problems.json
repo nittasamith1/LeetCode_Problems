@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T07:00:14.625Z",
+  "updatedAt": "2026-12-12T07:00:24.261Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1112,6 +1112,26 @@
           "path": "0819-most-common-word/0819-most-common-word.py",
           "sha": "dc286f6c347e3752d1f9ae30dad09b90bc26f064",
           "lastSyncedAt": "2026-12-12T05:47:07.387Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "852",
+      "title": "Peak Index in a Mountain Array",
+      "slug": "peak-index-in-a-mountain-array",
+      "problemName": "0852-peak-index-in-a-mountain-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+      "folderPath": "Medium/0852-peak-index-in-a-mountain-array/",
+      "readmePath": "Medium/0852-peak-index-in-a-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0852-peak-index-in-a-mountain-array.java",
+          "path": "Medium/0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.java",
+          "sha": "df1000495459a4667781a0386090460c4a78aaeb",
+          "lastSyncedAt": "2026-12-12T07:00:24.261Z"
         }
       ]
     },
