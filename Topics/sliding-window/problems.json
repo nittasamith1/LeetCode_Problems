@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-12T06:57:11.194Z",
+  "updatedAt": "2026-12-12T06:57:47.507Z",
   "problems": [
     {
       "frontendId": "3",
@@ -124,6 +124,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.py",
           "sha": "3db2dc87c8aa9143e1411cd6bab6be6259750912",
           "lastSyncedAt": "2026-12-12T05:47:55.221Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2269",
+      "title": "Find the K-Beauty of a Number",
+      "slug": "find-the-k-beauty-of-a-number",
+      "problemName": "2269-find-the-k-beauty-of-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-beauty-of-a-number/",
+      "folderPath": "Easy/2269-find-the-k-beauty-of-a-number/",
+      "readmePath": "Easy/2269-find-the-k-beauty-of-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2269-find-the-k-beauty-of-a-number.java",
+          "path": "Easy/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
+          "sha": "f205fa81195b8e54a71bce4e05ade681f3b29d42",
+          "lastSyncedAt": "2026-12-12T06:57:47.507Z"
         }
       ]
     },
