@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:56:21.640Z",
+  "updatedAt": "2026-12-12T06:57:59.398Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1532,6 +1532,26 @@
           "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
           "lastSyncedAt": "2026-12-12T05:55:37.897Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3206",
+      "title": "Alternating Groups I",
+      "slug": "alternating-groups-i",
+      "problemName": "3206-alternating-groups-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/alternating-groups-i/",
+      "folderPath": "Easy/3206-alternating-groups-i/",
+      "readmePath": "Easy/3206-alternating-groups-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3206-alternating-groups-i.java",
+          "path": "Easy/3206-alternating-groups-i/3206-alternating-groups-i.java",
+          "sha": "5b0eb6f368f327c1f097cda97b7922eedbff775d",
+          "lastSyncedAt": "2026-12-12T06:57:59.398Z"
         }
       ]
     },
