@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-12T07:01:21.878Z",
+  "updatedAt": "2026-12-12T07:01:30.699Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
           "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
           "lastSyncedAt": "2026-12-12T05:51:14.928Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "Easy/0643-maximum-average-subarray-i/",
+      "readmePath": "Easy/0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0643-maximum-average-subarray-i.java",
+          "path": "Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+          "sha": "181f59ed2e37fe0ff83c032a84cae19143f0e629",
+          "lastSyncedAt": "2026-12-12T07:01:30.699Z"
         }
       ]
     },
