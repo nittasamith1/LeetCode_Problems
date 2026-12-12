@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-12T06:44:40.462Z",
+  "updatedAt": "2026-12-12T06:54:04.785Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "Hard/0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.py",
           "sha": "0000c2998b3291ce028d4fb14f2b7edaa68da078",
           "lastSyncedAt": "2026-12-12T06:42:00.822Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1137",
+      "title": "N-th Tribonacci Number",
+      "slug": "n-th-tribonacci-number",
+      "problemName": "1137-n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-th-tribonacci-number/",
+      "folderPath": "Easy/1137-n-th-tribonacci-number/",
+      "readmePath": "Easy/1137-n-th-tribonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1137-n-th-tribonacci-number.cpp",
+          "path": "Easy/1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.cpp",
+          "sha": "bca4292a85854d8e1f039637aa9becfd48bdf24d",
+          "lastSyncedAt": "2026-12-12T06:54:04.785Z"
         }
       ]
     },
