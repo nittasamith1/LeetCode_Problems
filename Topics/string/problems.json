@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:49:30.348Z",
+  "updatedAt": "2026-12-12T06:50:53.978Z",
   "problems": [
     {
       "frontendId": "3",
@@ -504,6 +504,26 @@
           "path": "0459-repeated-substring-pattern/0459-repeated-substring-pattern.py",
           "sha": "00588e92c616933821de561132b5d6d05e859862",
           "lastSyncedAt": "2026-12-12T05:48:04.177Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "556",
+      "title": "Next Greater Element III",
+      "slug": "next-greater-element-iii",
+      "problemName": "0556-next-greater-element-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-iii/",
+      "folderPath": "Medium/0556-next-greater-element-iii/",
+      "readmePath": "Medium/0556-next-greater-element-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0556-next-greater-element-iii.java",
+          "path": "Medium/0556-next-greater-element-iii/0556-next-greater-element-iii.java",
+          "sha": "95927145e59f7b73143b32a52cce1a511791e1b3",
+          "lastSyncedAt": "2026-12-12T06:50:53.978Z"
         }
       ]
     },
