@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:42:32.135Z",
+  "updatedAt": "2026-12-12T06:43:43.145Z",
   "problems": [
     {
       "frontendId": "182",
@@ -64,6 +64,26 @@
           "path": "Easy/1484-group-sold-products-by-the-date/1484-group-sold-products-by-the-date.sql",
           "sha": "75b70d4c976faa516adec35a0d3990fa05985369",
           "lastSyncedAt": "2026-12-12T06:41:32.003Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1587",
+      "title": "Bank Account Summary II",
+      "slug": "bank-account-summary-ii",
+      "problemName": "1587-bank-account-summary-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/bank-account-summary-ii/",
+      "folderPath": "Easy/1587-bank-account-summary-ii/",
+      "readmePath": "Easy/1587-bank-account-summary-ii/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1587-bank-account-summary-ii.sql",
+          "path": "Easy/1587-bank-account-summary-ii/1587-bank-account-summary-ii.sql",
+          "sha": "1bd51b5bb77b7e4b8ab7c8f1077264090b64482f",
+          "lastSyncedAt": "2026-12-12T06:43:43.145Z"
         }
       ]
     }
