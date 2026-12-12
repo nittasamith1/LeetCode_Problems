@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-12T06:48:36.906Z",
+  "updatedAt": "2026-12-12T06:51:33.116Z",
   "problems": [
     {
       "frontendId": "54",
@@ -84,6 +84,26 @@
           "path": "Easy/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "2fedbf51bfd81625c73807cb8d0655aca6465f5c",
           "lastSyncedAt": "2026-12-12T05:55:30.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "problemName": "0682-baseball-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/baseball-game/",
+      "folderPath": "Easy/0682-baseball-game/",
+      "readmePath": "Easy/0682-baseball-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0682-baseball-game.java",
+          "path": "Easy/0682-baseball-game/0682-baseball-game.java",
+          "sha": "85feecd466344d090b61098db093b32a1dd83c73",
+          "lastSyncedAt": "2026-12-12T06:51:33.116Z"
         }
       ]
     },
