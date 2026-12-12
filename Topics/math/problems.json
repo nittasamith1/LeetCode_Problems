@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T05:58:49.786Z",
+  "updatedAt": "2026-12-12T05:59:06.378Z",
   "problems": [
     {
       "frontendId": "9",
@@ -783,7 +783,7 @@
           "filename": "4050-minimum-days-to-score-exactly-n-points.py",
           "path": "Medium/4050-minimum-days-to-score-exactly-n-points/4050-minimum-days-to-score-exactly-n-points.py",
           "sha": "dc203cc7a80e9d872bf697dbbd43f1eb2b18e98d",
-          "lastSyncedAt": "2026-12-12T05:28:37.889Z"
+          "lastSyncedAt": "2026-12-12T05:59:06.378Z"
         }
       ]
     }
