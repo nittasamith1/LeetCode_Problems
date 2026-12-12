@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-12T06:47:15.606Z",
+  "updatedAt": "2026-12-12T06:47:25.391Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "8e37fc88e02219db0cddf87698675f85a16eccca",
           "lastSyncedAt": "2026-12-12T06:45:48.528Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "Medium/0148-sort-list/",
+      "readmePath": "Medium/0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0148-sort-list.java",
+          "path": "Medium/0148-sort-list/0148-sort-list.java",
+          "sha": "b435100c9d46034f2da33019c560140ddcff4744",
+          "lastSyncedAt": "2026-12-12T06:47:25.391Z"
         }
       ]
     },
