@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-12T06:53:18.231Z",
+  "updatedAt": "2026-12-12T06:53:33.230Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "Medium/0047-permutations-ii/0047-permutations-ii.java",
           "sha": "791a64b21e331da3f76874208bf38d8dc8536c1f",
           "lastSyncedAt": "2026-12-12T06:53:07.061Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "77",
+      "title": "Combinations",
+      "slug": "combinations",
+      "problemName": "0077-combinations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combinations/",
+      "folderPath": "Medium/0077-combinations/",
+      "readmePath": "Medium/0077-combinations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0077-combinations.java",
+          "path": "Medium/0077-combinations/0077-combinations.java",
+          "sha": "c39e0e8fc1cc51a4021152ddb182bfc89fb83f05",
+          "lastSyncedAt": "2026-12-12T06:53:33.230Z"
         }
       ]
     }
