@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:55:35.112Z",
+  "updatedAt": "2026-12-12T06:55:41.663Z",
   "problems": [
     {
       "frontendId": "177",
@@ -224,6 +224,26 @@
           "path": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/1050-actors-and-directors-who-cooperated-at-least-three-times.sql",
           "sha": "f04af79149a290101d17737a738d5edd290195ff",
           "lastSyncedAt": "2026-12-12T06:54:52.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1148",
+      "title": "Article Views I",
+      "slug": "article-views-i",
+      "problemName": "1148-article-views-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/article-views-i/",
+      "folderPath": "Easy/1148-article-views-i/",
+      "readmePath": "Easy/1148-article-views-i/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1148-article-views-i.sql",
+          "path": "Easy/1148-article-views-i/1148-article-views-i.sql",
+          "sha": "3716209a8d8c57e126e0c425a7aa0ad66f3b502a",
+          "lastSyncedAt": "2026-12-12T06:55:41.663Z"
         }
       ]
     },
