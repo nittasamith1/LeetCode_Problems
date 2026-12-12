@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:46:31.273Z",
+  "updatedAt": "2026-12-12T06:48:17.024Z",
   "problems": [
     {
       "frontendId": "3",
@@ -824,6 +824,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
           "sha": "f48334a302f26cdbdecb160e9ad3598a5bc08b79",
           "lastSyncedAt": "2026-12-12T05:46:18.455Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4026",
+      "title": "Maximum Gap Between Stations",
+      "slug": "maximum-gap-between-stations",
+      "problemName": "4026-maximum-gap-between-stations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-gap-between-stations/",
+      "folderPath": "Medium/4026-maximum-gap-between-stations/",
+      "readmePath": "Medium/4026-maximum-gap-between-stations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4026-maximum-gap-between-stations.java",
+          "path": "Medium/4026-maximum-gap-between-stations/4026-maximum-gap-between-stations.java",
+          "sha": "46f98a44d73966e1ad4a9202007247e9fdb0464a",
+          "lastSyncedAt": "2026-12-12T06:48:17.024Z"
         }
       ]
     },
