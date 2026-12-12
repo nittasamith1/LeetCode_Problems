@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:52:00.039Z",
+  "updatedAt": "2026-12-12T06:52:12.628Z",
   "problems": [
     {
       "frontendId": "20",
@@ -364,6 +364,26 @@
           "path": "Easy/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.py",
           "sha": "7c202fd0405eec97409b600a0f6442e8080c5a47",
           "lastSyncedAt": "2026-12-12T05:57:29.470Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1047",
+      "title": "Remove All Adjacent Duplicates In String",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "problemName": "1047-remove-all-adjacent-duplicates-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+      "folderPath": "Easy/1047-remove-all-adjacent-duplicates-in-string/",
+      "readmePath": "Easy/1047-remove-all-adjacent-duplicates-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1047-remove-all-adjacent-duplicates-in-string.java",
+          "path": "Easy/1047-remove-all-adjacent-duplicates-in-string/1047-remove-all-adjacent-duplicates-in-string.java",
+          "sha": "b462005f6ad58b79c72e03a5991347a88f4aa1c0",
+          "lastSyncedAt": "2026-12-12T06:52:12.628Z"
         }
       ]
     },
