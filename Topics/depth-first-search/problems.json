@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-11T13:49:25.921Z",
+  "updatedAt": "2026-12-12T05:29:01.435Z",
   "problems": [
     {
       "frontendId": "2265",
@@ -23,7 +23,7 @@
           "filename": "2265-count-nodes-equal-to-average-of-subtree.py",
           "path": "Medium/2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.py",
           "sha": "7ccd51ab9add7481278f347ec980a0c07bbaab81",
-          "lastSyncedAt": "2026-12-11T13:49:25.921Z"
+          "lastSyncedAt": "2026-12-12T05:29:01.435Z"
         }
       ]
     }
