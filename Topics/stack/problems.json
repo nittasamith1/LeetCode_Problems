@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:43:49.666Z",
+  "updatedAt": "2026-12-12T06:44:07.667Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "Medium/0402-remove-k-digits/0402-remove-k-digits.java",
           "sha": "12b27ba5d5279ba8dd9146aaaae9db5b29ff073f",
           "lastSyncedAt": "2026-12-12T06:42:54.271Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "735",
+      "title": "Asteroid Collision",
+      "slug": "asteroid-collision",
+      "problemName": "0735-asteroid-collision",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/asteroid-collision/",
+      "folderPath": "Medium/0735-asteroid-collision/",
+      "readmePath": "Medium/0735-asteroid-collision/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0735-asteroid-collision.java",
+          "path": "Medium/0735-asteroid-collision/0735-asteroid-collision.java",
+          "sha": "5b71b7f386025dd7032223f031bb74808bc42d18",
+          "lastSyncedAt": "2026-12-12T06:44:07.667Z"
         }
       ]
     },
