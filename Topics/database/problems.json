@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:50:19.036Z",
+  "updatedAt": "2026-12-12T06:51:16.926Z",
   "problems": [
     {
       "frontendId": "182",
@@ -164,6 +164,26 @@
           "path": "Easy/1587-bank-account-summary-ii/1587-bank-account-summary-ii.sql",
           "sha": "1bd51b5bb77b7e4b8ab7c8f1077264090b64482f",
           "lastSyncedAt": "2026-12-12T06:43:43.145Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1795",
+      "title": "Rearrange Products Table",
+      "slug": "rearrange-products-table",
+      "problemName": "1795-rearrange-products-table",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-products-table/",
+      "folderPath": "Easy/1795-rearrange-products-table/",
+      "readmePath": "Easy/1795-rearrange-products-table/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1795-rearrange-products-table.sql",
+          "path": "Easy/1795-rearrange-products-table/1795-rearrange-products-table.sql",
+          "sha": "bc0d6ff94f57a3251034b327df31c1b0d7b017d4",
+          "lastSyncedAt": "2026-12-12T06:51:16.926Z"
         }
       ]
     }
