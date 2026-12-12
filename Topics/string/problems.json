@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T06:42:54.271Z",
+  "updatedAt": "2026-12-12T06:46:31.273Z",
   "problems": [
     {
       "frontendId": "3",
@@ -824,6 +824,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
           "sha": "f48334a302f26cdbdecb160e9ad3598a5bc08b79",
           "lastSyncedAt": "2026-12-12T05:46:18.455Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4030",
+      "title": "Check ASCII Palindromic",
+      "slug": "check-ascii-palindromic",
+      "problemName": "4030-check-ascii-palindromic",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-ascii-palindromic/",
+      "folderPath": "Easy/4030-check-ascii-palindromic/",
+      "readmePath": "Easy/4030-check-ascii-palindromic/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4030-check-ascii-palindromic.java",
+          "path": "Easy/4030-check-ascii-palindromic/4030-check-ascii-palindromic.java",
+          "sha": "3ff16c0bd3cb4dfc8ba1e461099a7c765c459cf5",
+          "lastSyncedAt": "2026-12-12T06:46:31.273Z"
         }
       ]
     },
