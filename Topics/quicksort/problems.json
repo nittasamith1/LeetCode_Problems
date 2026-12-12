@@ -5,8 +5,28 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-12-12T05:57:17.017Z",
+  "updatedAt": "2026-12-12T06:59:00.246Z",
   "problems": [
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "Medium/0075-sort-colors/",
+      "readmePath": "Medium/0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0075-sort-colors.java",
+          "path": "Medium/0075-sort-colors/0075-sort-colors.java",
+          "sha": "357df544dd1d06ceb6d3cfcc642d46bf21f123da",
+          "lastSyncedAt": "2026-12-12T06:59:00.246Z"
+        }
+      ]
+    },
     {
       "frontendId": "455",
       "title": "Assign Cookies",
