@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:52:33.576Z",
+  "updatedAt": "2026-12-12T06:52:58.702Z",
   "problems": [
     {
       "frontendId": "5",
@@ -92,6 +92,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
           "lastSyncedAt": "2026-12-12T05:47:16.117Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "31",
+      "title": "Next Permutation",
+      "slug": "next-permutation",
+      "problemName": "0031-next-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
+      "folderPath": "Medium/0031-next-permutation/",
+      "readmePath": "Medium/0031-next-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0031-next-permutation.java",
+          "path": "Medium/0031-next-permutation/0031-next-permutation.java",
+          "sha": "8130712f5e908a0debdc95a35dcb8ab330e9ce13",
+          "lastSyncedAt": "2026-12-12T06:52:58.702Z"
         }
       ]
     },
