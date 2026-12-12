@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-12T05:56:18.129Z",
+  "updatedAt": "2026-12-12T06:43:21.720Z",
   "problems": [
     {
       "frontendId": "169",
@@ -164,6 +164,26 @@
           "path": "Easy/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "7f5dd7b582f046ece39513d783931f4fe5954364",
           "lastSyncedAt": "2026-12-12T05:55:37.897Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4038",
+      "title": "Count Integers Appearing in a Single Block",
+      "slug": "count-integers-appearing-in-a-single-block",
+      "problemName": "4038-count-integers-appearing-in-a-single-block",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-integers-appearing-in-a-single-block/",
+      "folderPath": "Easy/4038-count-integers-appearing-in-a-single-block/",
+      "readmePath": "Easy/4038-count-integers-appearing-in-a-single-block/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4038-count-integers-appearing-in-a-single-block.java",
+          "path": "Easy/4038-count-integers-appearing-in-a-single-block/4038-count-integers-appearing-in-a-single-block.java",
+          "sha": "03a9f280444fe725f1d11396e578958e79d69962",
+          "lastSyncedAt": "2026-12-12T06:43:21.720Z"
         }
       ]
     },
