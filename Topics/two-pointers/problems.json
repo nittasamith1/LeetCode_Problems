@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T06:48:55.121Z",
+  "updatedAt": "2026-12-12T06:49:43.532Z",
   "problems": [
     {
       "frontendId": "5",
@@ -212,6 +212,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
           "sha": "db71bfe8e8ab96b2502b4db63e1f33d211b2591a",
           "lastSyncedAt": "2026-12-12T05:49:41.742Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "problemName": "0160-intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "folderPath": "Easy/0160-intersection-of-two-linked-lists/",
+      "readmePath": "Easy/0160-intersection-of-two-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0160-intersection-of-two-linked-lists.java",
+          "path": "Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
+          "sha": "e66ba253e99197909c709a40bd7bf49e4541b94a",
+          "lastSyncedAt": "2026-12-12T06:49:43.532Z"
         }
       ]
     },
