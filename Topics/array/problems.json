@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:52:22.019Z",
+  "updatedAt": "2026-12-12T06:52:33.576Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1492,6 +1492,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4014",
+      "title": "Minimum Total Price After Applying Discounts",
+      "slug": "minimum-total-price-after-applying-discounts",
+      "problemName": "4014-minimum-total-price-after-applying-discounts",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-total-price-after-applying-discounts/",
+      "folderPath": "Medium/4014-minimum-total-price-after-applying-discounts/",
+      "readmePath": "Medium/4014-minimum-total-price-after-applying-discounts/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4014-minimum-total-price-after-applying-discounts.java",
+          "path": "Medium/4014-minimum-total-price-after-applying-discounts/4014-minimum-total-price-after-applying-discounts.java",
+          "sha": "d29f7c9eaf0b9339d535af297d8a9600b1982af8",
+          "lastSyncedAt": "2026-12-12T06:52:33.576Z"
         }
       ]
     },
