@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:44:07.667Z",
+  "updatedAt": "2026-12-12T06:44:25.586Z",
   "problems": [
     {
       "frontendId": "1",
@@ -792,6 +792,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.py",
           "sha": "3f3a4f4452e4769cc60338dcea71a629b90e114d",
           "lastSyncedAt": "2026-12-12T05:50:44.833Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "907",
+      "title": "Sum of Subarray Minimums",
+      "slug": "sum-of-subarray-minimums",
+      "problemName": "0907-sum-of-subarray-minimums",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+      "folderPath": "Medium/0907-sum-of-subarray-minimums/",
+      "readmePath": "Medium/0907-sum-of-subarray-minimums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0907-sum-of-subarray-minimums.java",
+          "path": "Medium/0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
+          "sha": "9f367079f8429bc6510b69c324a0acac55e4cbaa",
+          "lastSyncedAt": "2026-12-12T06:44:25.586Z"
         }
       ]
     },
