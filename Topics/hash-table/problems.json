@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T06:43:21.720Z",
+  "updatedAt": "2026-12-12T06:45:04.295Z",
   "problems": [
     {
       "frontendId": "1",
@@ -384,6 +384,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
           "sha": "fc95200b0f7e1ec795e1cb4fd7763996880a3acd",
           "lastSyncedAt": "2026-12-12T05:46:52.991Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "Easy/0496-next-greater-element-i/",
+      "readmePath": "Easy/0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0496-next-greater-element-i.java",
+          "path": "Easy/0496-next-greater-element-i/0496-next-greater-element-i.java",
+          "sha": "890a73969b40c2e415ec04c28767512e60f7fb2c",
+          "lastSyncedAt": "2026-12-12T06:45:04.295Z"
         }
       ]
     },
