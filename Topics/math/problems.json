@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T05:59:06.378Z",
+  "updatedAt": "2026-12-12T06:41:36.343Z",
   "problems": [
     {
       "frontendId": "9",
@@ -723,7 +723,7 @@
           "filename": "3871-count-commas-in-range-ii.py",
           "path": "Medium/3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.py",
           "sha": "317a97b8e72d182fa6257388beb80843de0689d2",
-          "lastSyncedAt": "2026-12-12T05:29:33.482Z"
+          "lastSyncedAt": "2026-12-12T06:41:36.343Z"
         }
       ]
     },
