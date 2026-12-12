@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T05:24:59.920Z",
+  "updatedAt": "2026-12-12T05:25:03.489Z",
   "problems": [
     {
       "frontendId": "9",
@@ -463,7 +463,7 @@
           "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.py",
           "path": "Easy/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.py",
           "sha": "2c624bad99859a2cdbd669402ffabae6e67d3882",
-          "lastSyncedAt": "2026-12-11T13:42:53.798Z"
+          "lastSyncedAt": "2026-12-12T05:25:03.489Z"
         }
       ]
     },
