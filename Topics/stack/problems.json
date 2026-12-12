@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T06:44:54.153Z",
+  "updatedAt": "2026-12-12T06:45:04.295Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,26 @@
           "path": "Medium/0402-remove-k-digits/0402-remove-k-digits.java",
           "sha": "12b27ba5d5279ba8dd9146aaaae9db5b29ff073f",
           "lastSyncedAt": "2026-12-12T06:42:54.271Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "Easy/0496-next-greater-element-i/",
+      "readmePath": "Easy/0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0496-next-greater-element-i.java",
+          "path": "Easy/0496-next-greater-element-i/0496-next-greater-element-i.java",
+          "sha": "890a73969b40c2e415ec04c28767512e60f7fb2c",
+          "lastSyncedAt": "2026-12-12T06:45:04.295Z"
         }
       ]
     },
