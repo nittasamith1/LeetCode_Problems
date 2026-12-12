@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T05:27:28.391Z",
+  "updatedAt": "2026-12-12T05:27:33.896Z",
   "problems": [
     {
       "frontendId": "9",
@@ -423,7 +423,7 @@
           "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.py",
           "path": "Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.py",
           "sha": "2acb13ec8822a3fe82d7f23407f9ef1d6bf1e7e8",
-          "lastSyncedAt": "2026-12-11T13:46:53.348Z"
+          "lastSyncedAt": "2026-12-12T05:27:33.896Z"
         }
       ]
     },
