@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T05:15:30.028Z",
+  "updatedAt": "2026-12-12T05:16:11.810Z",
   "problems": [
     {
       "frontendId": "9",
@@ -243,7 +243,7 @@
           "filename": "0342-power-of-four.cpp",
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "9e31ef46d9121fcb29ee3488bf19a7f1c8863efe",
-          "lastSyncedAt": "2026-12-11T14:00:52.919Z"
+          "lastSyncedAt": "2026-12-12T05:16:11.810Z"
         }
       ]
     },
