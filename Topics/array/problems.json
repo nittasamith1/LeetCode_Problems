@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:54:22.518Z",
+  "updatedAt": "2026-12-12T06:54:41.141Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1072,6 +1072,26 @@
           "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.py",
           "sha": "f0b187249d3633d2a9ac0bc547a86d178c81f2ae",
           "lastSyncedAt": "2026-12-12T05:45:52.028Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "961",
+      "title": "N-Repeated Element in Size 2N Array",
+      "slug": "n-repeated-element-in-size-2n-array",
+      "problemName": "0961-n-repeated-element-in-size-2n-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-repeated-element-in-size-2n-array/",
+      "folderPath": "Easy/0961-n-repeated-element-in-size-2n-array/",
+      "readmePath": "Easy/0961-n-repeated-element-in-size-2n-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0961-n-repeated-element-in-size-2n-array.java",
+          "path": "Easy/0961-n-repeated-element-in-size-2n-array/0961-n-repeated-element-in-size-2n-array.java",
+          "sha": "b23dd0bd5f02f451a398effd0eb7f0702af00faf",
+          "lastSyncedAt": "2026-12-12T06:54:41.141Z"
         }
       ]
     },
