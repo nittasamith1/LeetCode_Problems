@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-12T05:47:50.130Z",
+  "updatedAt": "2026-12-12T05:48:50.862Z",
   "problems": [
     {
       "frontendId": "20",
@@ -23,7 +23,7 @@
           "filename": "0020-valid-parentheses.cpp",
           "path": "0020-valid-parentheses/0020-valid-parentheses.cpp",
           "sha": "519c7c4c298f4d14f3c359a892eeeb7ae4de955a",
-          "lastSyncedAt": "2026-12-12T05:18:25.535Z"
+          "lastSyncedAt": "2026-12-12T05:48:50.862Z"
         }
       ]
     },
