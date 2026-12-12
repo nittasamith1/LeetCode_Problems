@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:44:40.462Z",
+  "updatedAt": "2026-12-12T06:44:54.153Z",
   "problems": [
     {
       "frontendId": "1",
@@ -592,6 +592,26 @@
           "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
           "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
           "lastSyncedAt": "2026-12-12T06:41:08.997Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "503",
+      "title": "Next Greater Element II",
+      "slug": "next-greater-element-ii",
+      "problemName": "0503-next-greater-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
+      "folderPath": "Medium/0503-next-greater-element-ii/",
+      "readmePath": "Medium/0503-next-greater-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0503-next-greater-element-ii.java",
+          "path": "Medium/0503-next-greater-element-ii/0503-next-greater-element-ii.java",
+          "sha": "82b7bb892f73ae3177cb49e93bebd6eb5cda224c",
+          "lastSyncedAt": "2026-12-12T06:44:54.153Z"
         }
       ]
     },
