@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-12T05:55:16.759Z",
+  "updatedAt": "2026-12-12T05:56:53.771Z",
   "problems": [
     {
       "frontendId": "724",
@@ -83,7 +83,7 @@
           "filename": "1732-find-the-highest-altitude.py",
           "path": "Easy/1732-find-the-highest-altitude/1732-find-the-highest-altitude.py",
           "sha": "258f2fde8479d6e6d6d43432f2e08c7d53391a2b",
-          "lastSyncedAt": "2026-12-12T05:26:31.580Z"
+          "lastSyncedAt": "2026-12-12T05:56:53.771Z"
         }
       ]
     },
