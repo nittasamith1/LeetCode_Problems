@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:53:26.406Z",
+  "updatedAt": "2026-12-12T06:53:47.693Z",
   "problems": [
     {
       "frontendId": "182",
@@ -264,6 +264,26 @@
           "path": "Easy/1795-rearrange-products-table/1795-rearrange-products-table.sql",
           "sha": "bc0d6ff94f57a3251034b327df31c1b0d7b017d4",
           "lastSyncedAt": "2026-12-12T06:51:16.926Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2356",
+      "title": "Number of Unique Subjects Taught by Each Teacher",
+      "slug": "number-of-unique-subjects-taught-by-each-teacher",
+      "problemName": "2356-number-of-unique-subjects-taught-by-each-teacher",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/",
+      "folderPath": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher/",
+      "readmePath": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+          "path": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher/2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+          "sha": "b188098c1c9de309589929dd6efa73f431ebfaa8",
+          "lastSyncedAt": "2026-12-12T06:53:47.693Z"
         }
       ]
     }
