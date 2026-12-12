@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-12T05:56:10.453Z",
+  "updatedAt": "2026-12-12T05:57:47.838Z",
   "problems": [
     {
       "frontendId": "231",
@@ -203,7 +203,7 @@
           "filename": "1486-xor-operation-in-an-array.py",
           "path": "Easy/1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.py",
           "sha": "d522af54ef82ebd672a9d1b6ff5d59fe2da022b7",
-          "lastSyncedAt": "2026-12-12T05:27:22.810Z"
+          "lastSyncedAt": "2026-12-12T05:57:47.838Z"
         }
       ]
     },
