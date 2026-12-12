@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T07:02:47.301Z",
+  "updatedAt": "2026-12-12T07:02:54.411Z",
   "problems": [
+    {
+      "frontendId": "175",
+      "title": "Combine Two Tables",
+      "slug": "combine-two-tables",
+      "problemName": "0175-combine-two-tables",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/combine-two-tables/",
+      "folderPath": "Easy/0175-combine-two-tables/",
+      "readmePath": "Easy/0175-combine-two-tables/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0175-combine-two-tables.sql",
+          "path": "Easy/0175-combine-two-tables/0175-combine-two-tables.sql",
+          "sha": "a5992b561ff6c2ea45e65fbef8a3cf12ed14e424",
+          "lastSyncedAt": "2026-12-12T07:02:54.411Z"
+        }
+      ]
+    },
     {
       "frontendId": "176",
       "title": "Second Highest Salary",
