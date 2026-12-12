@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:52:52.738Z",
+  "updatedAt": "2026-12-12T06:53:26.406Z",
   "problems": [
     {
       "frontendId": "182",
@@ -164,6 +164,26 @@
           "path": "Easy/1179-reformat-department-table/1179-reformat-department-table.sql",
           "sha": "c9c8381bbf4990ca9c006555d6c4ae3decd887b1",
           "lastSyncedAt": "2026-12-12T06:44:20.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1193",
+      "title": "Monthly Transactions I",
+      "slug": "monthly-transactions-i",
+      "problemName": "1193-monthly-transactions-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monthly-transactions-i/",
+      "folderPath": "Medium/1193-monthly-transactions-i/",
+      "readmePath": "Medium/1193-monthly-transactions-i/README.md",
+      "solutions": [
+        {
+          "language": "PostgreSQL",
+          "extension": ".sql",
+          "filename": "1193-monthly-transactions-i.sql",
+          "path": "Medium/1193-monthly-transactions-i/1193-monthly-transactions-i.sql",
+          "sha": "b49866fbaacaa94afc04177750cd779401296818",
+          "lastSyncedAt": "2026-12-12T06:53:26.406Z"
         }
       ]
     },
