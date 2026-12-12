@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-12T06:55:16.904Z",
+  "updatedAt": "2026-12-12T06:55:48.225Z",
   "problems": [
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "Easy/0303-range-sum-query-immutable/",
+      "readmePath": "Easy/0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0303-range-sum-query-immutable.java",
+          "path": "Easy/0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
+          "sha": "358972ec5267128801c21d1ffb245bed4b59d839",
+          "lastSyncedAt": "2026-12-12T06:55:48.225Z"
+        }
+      ]
+    },
     {
       "frontendId": "523",
       "title": "Continuous Subarray Sum",
