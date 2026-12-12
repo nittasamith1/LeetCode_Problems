@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:45:04.295Z",
+  "updatedAt": "2026-12-12T06:45:58.459Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1392,6 +1392,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4031",
+      "title": "Find All Numbers Disappeared in an Array II",
+      "slug": "find-all-numbers-disappeared-in-an-array-ii",
+      "problemName": "4031-find-all-numbers-disappeared-in-an-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-ii/",
+      "folderPath": "Medium/4031-find-all-numbers-disappeared-in-an-array-ii/",
+      "readmePath": "Medium/4031-find-all-numbers-disappeared-in-an-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4031-find-all-numbers-disappeared-in-an-array-ii.java",
+          "path": "Medium/4031-find-all-numbers-disappeared-in-an-array-ii/4031-find-all-numbers-disappeared-in-an-array-ii.java",
+          "sha": "983ef7e8da2ee5d80bb31fa705355777d609015d",
+          "lastSyncedAt": "2026-12-12T06:45:58.459Z"
         }
       ]
     },
