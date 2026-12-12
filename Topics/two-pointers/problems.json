@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T05:31:56.406Z",
+  "updatedAt": "2026-12-12T05:33:57.255Z",
   "problems": [
     {
       "frontendId": "5",
@@ -71,7 +71,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "1a17bf7a15aa40840cdbb805c5f085220f0f07ab",
-          "lastSyncedAt": "2026-12-12T05:16:59.432Z"
+          "lastSyncedAt": "2026-12-12T05:33:57.255Z"
         }
       ]
     },
