@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-12T06:48:05.829Z",
+  "updatedAt": "2026-12-12T06:48:17.024Z",
   "problems": [
     {
       "frontendId": "55",
@@ -244,6 +244,26 @@
           "path": "Medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.java",
           "sha": "94714367daeba924d5b81c4b99eebc9eeb43b62c",
           "lastSyncedAt": "2026-12-12T06:48:05.829Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4026",
+      "title": "Maximum Gap Between Stations",
+      "slug": "maximum-gap-between-stations",
+      "problemName": "4026-maximum-gap-between-stations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-gap-between-stations/",
+      "folderPath": "Medium/4026-maximum-gap-between-stations/",
+      "readmePath": "Medium/4026-maximum-gap-between-stations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4026-maximum-gap-between-stations.java",
+          "path": "Medium/4026-maximum-gap-between-stations/4026-maximum-gap-between-stations.java",
+          "sha": "46f98a44d73966e1ad4a9202007247e9fdb0464a",
+          "lastSyncedAt": "2026-12-12T06:48:17.024Z"
         }
       ]
     }
