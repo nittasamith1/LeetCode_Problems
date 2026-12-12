@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T06:47:42.442Z",
+  "updatedAt": "2026-12-12T06:50:19.036Z",
   "problems": [
     {
       "frontendId": "182",
@@ -44,6 +44,26 @@
           "path": "Easy/0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
           "sha": "fee0eaea254f098b9c09512e9e9df2e7f3a71367",
           "lastSyncedAt": "2026-12-12T06:47:42.442Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "607",
+      "title": "Sales Person",
+      "slug": "sales-person",
+      "problemName": "0607-sales-person",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sales-person/",
+      "folderPath": "Easy/0607-sales-person/",
+      "readmePath": "Easy/0607-sales-person/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0607-sales-person.sql",
+          "path": "Easy/0607-sales-person/0607-sales-person.sql",
+          "sha": "08bc7ccfdc7c5ce43acb92b8db120cbe5fe6c916",
+          "lastSyncedAt": "2026-12-12T06:50:19.036Z"
         }
       ]
     },
