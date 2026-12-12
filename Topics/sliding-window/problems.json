@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-12T06:57:47.507Z",
+  "updatedAt": "2026-12-12T06:57:59.398Z",
   "problems": [
     {
       "frontendId": "3",
@@ -164,6 +164,26 @@
           "path": "Easy/3090-maximum-length-substring-with-two-occurrences/3090-maximum-length-substring-with-two-occurrences.java",
           "sha": "826f906f92d421da66b301e42f75060843b3ee7a",
           "lastSyncedAt": "2026-12-12T06:49:16.978Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3206",
+      "title": "Alternating Groups I",
+      "slug": "alternating-groups-i",
+      "problemName": "3206-alternating-groups-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/alternating-groups-i/",
+      "folderPath": "Easy/3206-alternating-groups-i/",
+      "readmePath": "Easy/3206-alternating-groups-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3206-alternating-groups-i.java",
+          "path": "Easy/3206-alternating-groups-i/3206-alternating-groups-i.java",
+          "sha": "5b0eb6f368f327c1f097cda97b7922eedbff775d",
+          "lastSyncedAt": "2026-12-12T06:57:59.398Z"
         }
       ]
     },
