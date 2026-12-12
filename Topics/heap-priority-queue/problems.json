@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-12T05:16:35.843Z",
+  "updatedAt": "2026-12-12T05:20:02.363Z",
   "problems": [
     {
       "frontendId": "451",
@@ -43,7 +43,7 @@
           "filename": "2406-divide-intervals-into-minimum-number-of-groups.py",
           "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
           "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
-          "lastSyncedAt": "2026-12-11T14:05:16.896Z"
+          "lastSyncedAt": "2026-12-12T05:20:02.363Z"
         }
       ]
     },
