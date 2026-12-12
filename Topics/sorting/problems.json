@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T06:56:37.675Z",
+  "updatedAt": "2026-12-12T06:58:48.194Z",
   "problems": [
     {
       "frontendId": "47",
@@ -384,6 +384,26 @@
           "path": "Easy/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.py",
           "sha": "8a3d329d3fd4f818c93930f573fbc38316f93759",
           "lastSyncedAt": "2026-12-12T05:56:43.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1464",
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "problemName": "1464-maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/",
+      "folderPath": "Easy/1464-maximum-product-of-two-elements-in-an-array/",
+      "readmePath": "Easy/1464-maximum-product-of-two-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1464-maximum-product-of-two-elements-in-an-array.java",
+          "path": "Easy/1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
+          "sha": "ea6805ea41ed6a83359b57f1c6767876c7bdd6df",
+          "lastSyncedAt": "2026-12-12T06:58:48.194Z"
         }
       ]
     },
