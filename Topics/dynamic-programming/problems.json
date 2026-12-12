@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-12T07:03:19.874Z",
+  "updatedAt": "2026-12-12T07:03:28.434Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "Hard/0115-distinct-subsequences/0115-distinct-subsequences.py",
           "sha": "8bc464442cfb8d9963be1fb749302a41d460996f",
           "lastSyncedAt": "2026-12-12T06:42:07.364Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "problemName": "0118-pascals-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+      "folderPath": "Easy/0118-pascals-triangle/",
+      "readmePath": "Easy/0118-pascals-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0118-pascals-triangle.java",
+          "path": "Easy/0118-pascals-triangle/0118-pascals-triangle.java",
+          "sha": "58f3bdae5c896be1eaf36139dfc3beb763e160d3",
+          "lastSyncedAt": "2026-12-12T07:03:28.434Z"
         }
       ]
     },
