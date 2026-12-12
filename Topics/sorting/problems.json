@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T06:52:33.576Z",
+  "updatedAt": "2026-12-12T06:53:07.061Z",
   "problems": [
+    {
+      "frontendId": "47",
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "problemName": "0047-permutations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations-ii/",
+      "folderPath": "Medium/0047-permutations-ii/",
+      "readmePath": "Medium/0047-permutations-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0047-permutations-ii.java",
+          "path": "Medium/0047-permutations-ii/0047-permutations-ii.java",
+          "sha": "791a64b21e331da3f76874208bf38d8dc8536c1f",
+          "lastSyncedAt": "2026-12-12T06:53:07.061Z"
+        }
+      ]
+    },
     {
       "frontendId": "49",
       "title": "Group Anagrams",
