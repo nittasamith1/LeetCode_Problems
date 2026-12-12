@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T06:53:07.061Z",
+  "updatedAt": "2026-12-12T06:55:05.198Z",
   "problems": [
     {
       "frontendId": "47",
@@ -424,6 +424,26 @@
           "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.py",
           "sha": "2b3a33dc6602b985d20e38002e885851759dbc8d",
           "lastSyncedAt": "2026-12-12T05:50:27.573Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "Easy/3731-find-missing-elements/",
+      "readmePath": "Easy/3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3731-find-missing-elements.java",
+          "path": "Easy/3731-find-missing-elements/3731-find-missing-elements.java",
+          "sha": "e08798e7e6f14a7d570b255b3213170577a4d678",
+          "lastSyncedAt": "2026-12-12T06:55:05.198Z"
         }
       ]
     },
