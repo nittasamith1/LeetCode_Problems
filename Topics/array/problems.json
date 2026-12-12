@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T06:56:00.803Z",
+  "updatedAt": "2026-12-12T06:56:21.640Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1672,6 +1672,26 @@
           "path": "Medium/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "81a3965a5829c5ac7d731754ce194a776a927c64",
           "lastSyncedAt": "2026-12-12T06:42:27.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4010",
+      "title": "Maximize Pair Strength Using GCD",
+      "slug": "maximize-pair-strength-using-gcd",
+      "problemName": "4010-maximize-pair-strength-using-gcd",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-pair-strength-using-gcd/",
+      "folderPath": "Easy/4010-maximize-pair-strength-using-gcd/",
+      "readmePath": "Easy/4010-maximize-pair-strength-using-gcd/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4010-maximize-pair-strength-using-gcd.java",
+          "path": "Easy/4010-maximize-pair-strength-using-gcd/4010-maximize-pair-strength-using-gcd.java",
+          "sha": "8ee0c93472337b092269c1c833b8472d8f091e9b",
+          "lastSyncedAt": "2026-12-12T06:56:21.640Z"
         }
       ]
     },
