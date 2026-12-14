@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T17:55:50.166Z",
+  "updatedAt": "2026-12-14T09:06:48.556Z",
   "problems": [
     {
       "frontendId": "5",
@@ -752,6 +752,26 @@
           "path": "Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
           "sha": "82baa3ed11a95f797a01604aa9790db0613d8de9",
           "lastSyncedAt": "2026-12-12T06:46:49.785Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "Medium/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "Medium/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2149-rearrange-array-elements-by-sign.py",
+          "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
+          "sha": "f4965b39b9ebb95f83b0f00058d7551c8946a0c2",
+          "lastSyncedAt": "2026-12-14T09:06:48.556Z"
         }
       ]
     },
