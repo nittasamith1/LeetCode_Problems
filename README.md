@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 145 | 99 | 43 | 3 |
+| 272 | 173 | 94 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 25 days | 75 |
+| 0 days | 46 days | 102 |
 
 | Date | Problems |
 | --- | ---: |
@@ -34,72 +34,78 @@ Contains topicwise list of solved problems.
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 47% |
-| String | 41 | 28% |
-| Math | 38 | 26% |
-| Hash Table | 34 | 23% |
-| Sorting | 22 | 15% |
-| Two Pointers | 16 | 11% |
-| Bit Manipulation | 11 | 8% |
-| Simulation | 11 | 8% |
-| Dynamic Programming | 10 | 7% |
-| Greedy | 10 | 7% |
+| Array | 120 | 44% |
+| String | 55 | 20% |
+| Math | 53 | 19% |
+| Hash Table | 49 | 18% |
+| Database | 40 | 15% |
+| Two Pointers | 40 | 15% |
+| Sorting | 33 | 12% |
+| Stack | 21 | 8% |
+| Greedy | 18 | 7% |
+| Linked List | 18 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 69 |
-| [Backtracking](Topics/backtracking/) | 1 |
-| [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
-| [Binary Search](Topics/binary-search/) | 8 |
+| [Array](Topics/array/) | 123 |
+| [Backtracking](Topics/backtracking/) | 5 |
+| [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
+| [Binary Search](Topics/binary-search/) | 16 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 11 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
-| [Counting](Topics/counting/) | 10 |
+| [Counting](Topics/counting/) | 12 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 3 |
-| [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [Design](Topics/design/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 10 |
-| [Enumeration](Topics/enumeration/) | 4 |
-| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
-| [Greedy](Topics/greedy/) | 10 |
-| [Hash Table](Topics/hash-table/) | 35 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
+| [Database](Topics/database/) | 40 |
+| [Depth-First Search](Topics/depth-first-search/) | 2 |
+| [Design](Topics/design/) | 5 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 15 |
+| [Enumeration](Topics/enumeration/) | 7 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
+| [Greedy](Topics/greedy/) | 18 |
+| [Hash Table](Topics/hash-table/) | 50 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 39 |
-| [Matrix](Topics/matrix/) | 10 |
-| [Memoization](Topics/memoization/) | 1 |
-| [Merge Sort](Topics/merge-sort/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
-| [Number Theory](Topics/number-theory/) | 3 |
+| [Math](Topics/math/) | 54 |
+| [Matrix](Topics/matrix/) | 11 |
+| [Memoization](Topics/memoization/) | 2 |
+| [Merge Sort](Topics/merge-sort/) | 3 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 8 |
+| [Newton's Method](Topics/newtons-method/) | 1 |
+| [Number Theory](Topics/number-theory/) | 6 |
 | [Ordered Set](Topics/ordered-set/) | 2 |
-| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 8 |
+| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
+| [Prefix Sum](Topics/prefix-sum/) | 12 |
 | [Prime Factorization](Topics/prime-factorization/) | 2 |
-| [Queue](Topics/queue/) | 4 |
-| [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 5 |
-| [Segment Tree](Topics/segment-tree/) | 1 |
+| [Queue](Topics/queue/) | 6 |
+| [Quicksort](Topics/quicksort/) | 2 |
+| [Recursion](Topics/recursion/) | 11 |
+| [Segment Tree](Topics/segment-tree/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 11 |
-| [Sliding Window](Topics/sliding-window/) | 7 |
-| [Sorting](Topics/sorting/) | 22 |
-| [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 42 |
+| [Simulation](Topics/simulation/) | 17 |
+| [Sliding Window](Topics/sliding-window/) | 15 |
+| [Sorting](Topics/sorting/) | 33 |
+| [Stack](Topics/stack/) | 21 |
+| [String](Topics/string/) | 56 |
 | [String Matching](Topics/string-matching/) | 3 |
+| [Ternary Search](Topics/ternary-search/) | 1 |
 | [Treap](Topics/treap/) | 1 |
-| [Tree](Topics/tree/) | 1 |
+| [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 17 |
+| [Two Pointers](Topics/two-pointers/) | 41 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
