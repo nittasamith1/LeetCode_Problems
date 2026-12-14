@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:06:48.556Z",
+  "updatedAt": "2026-12-14T09:52:41.673Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1899,7 +1899,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.py",
           "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "f4965b39b9ebb95f83b0f00058d7551c8946a0c2",
-          "lastSyncedAt": "2026-12-14T09:06:48.556Z"
+          "lastSyncedAt": "2026-12-14T09:52:41.673Z"
         }
       ]
     },
