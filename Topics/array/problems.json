@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:52:41.673Z",
+  "updatedAt": "2026-12-14T10:51:02.256Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1560,6 +1560,26 @@
           "path": "Easy/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.py",
           "sha": "8a3d329d3fd4f818c93930f573fbc38316f93759",
           "lastSyncedAt": "2026-12-12T17:55:16.417Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1380",
+      "title": "Lucky Numbers in a Matrix",
+      "slug": "lucky-numbers-in-a-matrix",
+      "problemName": "1380-lucky-numbers-in-a-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/",
+      "folderPath": "Easy/1380-lucky-numbers-in-a-matrix/",
+      "readmePath": "Easy/1380-lucky-numbers-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1380-lucky-numbers-in-a-matrix.py",
+          "path": "Easy/1380-lucky-numbers-in-a-matrix/1380-lucky-numbers-in-a-matrix.py",
+          "sha": "08c42f983f3e200248589f9843450b51a876f60d",
+          "lastSyncedAt": "2026-12-14T10:51:02.256Z"
         }
       ]
     },
