@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T10:40:38.667Z",
+  "updatedAt": "2026-12-15T13:20:03.492Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1940,6 +1940,26 @@
           "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "f4965b39b9ebb95f83b0f00058d7551c8946a0c2",
           "lastSyncedAt": "2026-12-14T09:52:41.673Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2342",
+      "title": "Max Sum of a Pair With Equal Sum of Digits",
+      "slug": "max-sum-of-a-pair-with-equal-sum-of-digits",
+      "problemName": "2342-max-sum-of-a-pair-with-equal-sum-of-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/",
+      "folderPath": "Medium/2342-max-sum-of-a-pair-with-equal-sum-of-digits/",
+      "readmePath": "Medium/2342-max-sum-of-a-pair-with-equal-sum-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2342-max-sum-of-a-pair-with-equal-sum-of-digits.py",
+          "path": "Medium/2342-max-sum-of-a-pair-with-equal-sum-of-digits/2342-max-sum-of-a-pair-with-equal-sum-of-digits.py",
+          "sha": "22862dae780f15b408f8fb7c7c1719684b5f582b",
+          "lastSyncedAt": "2026-12-15T13:20:03.492Z"
         }
       ]
     },
