@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 275 | 174 | 96 | 5 |
+| 276 | 174 | 97 | 5 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 1 |
 | 2026-12-12 | 2 |
 | 2026-12-14 | 2 |
-| 2026-12-15 | 1 |
+| 2026-12-15 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 123 | 45% |
+| Array | 124 | 45% |
 | String | 55 | 20% |
 | Math | 53 | 19% |
-| Hash Table | 49 | 18% |
+| Hash Table | 50 | 18% |
 | Two Pointers | 41 | 15% |
-| Database | 40 | 15% |
-| Sorting | 33 | 12% |
+| Database | 40 | 14% |
+| Sorting | 34 | 12% |
 | Stack | 21 | 8% |
 | Simulation | 19 | 7% |
 | Greedy | 18 | 7% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 126 |
+| [Array](Topics/array/) | 127 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 16 |
@@ -74,8 +74,8 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 18 |
-| [Hash Table](Topics/hash-table/) | 50 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
+| [Hash Table](Topics/hash-table/) | 51 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Linked List](Topics/linked-list/) | 19 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 19 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
-| [Sorting](Topics/sorting/) | 33 |
+| [Sorting](Topics/sorting/) | 34 |
 | [Stack](Topics/stack/) | 21 |
 | [String](Topics/string/) | 56 |
 | [String Matching](Topics/string-matching/) | 3 |
