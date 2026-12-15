@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T17:54:49.211Z",
+  "updatedAt": "2026-12-15T10:27:12.343Z",
   "problems": [
     {
       "frontendId": "2",
@@ -484,6 +484,26 @@
           "path": "Easy/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "e4965b6b2bb5f9524f24f56f17be3284cff16121",
           "lastSyncedAt": "2026-12-12T17:51:59.437Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "Medium/0633-sum-of-square-numbers/",
+      "readmePath": "Medium/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0633-sum-of-square-numbers.py",
+          "path": "Medium/0633-sum-of-square-numbers/0633-sum-of-square-numbers.py",
+          "sha": "8075a8a0645df371fa1542fd868c01155f4a265b",
+          "lastSyncedAt": "2026-12-15T10:27:12.343Z"
         }
       ]
     },
