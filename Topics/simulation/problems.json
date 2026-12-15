@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-14T09:06:48.556Z",
+  "updatedAt": "2026-12-15T10:40:38.667Z",
   "problems": [
     {
       "frontendId": "54",
@@ -84,6 +84,26 @@
           "path": "Easy/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "2fedbf51bfd81625c73807cb8d0655aca6465f5c",
           "lastSyncedAt": "2026-12-12T17:53:58.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "498",
+      "title": "Diagonal Traverse",
+      "slug": "diagonal-traverse",
+      "problemName": "0498-diagonal-traverse",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/diagonal-traverse/",
+      "folderPath": "Medium/0498-diagonal-traverse/",
+      "readmePath": "Medium/0498-diagonal-traverse/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0498-diagonal-traverse.py",
+          "path": "Medium/0498-diagonal-traverse/0498-diagonal-traverse.py",
+          "sha": "2037b1c70e77f419905717c614419705400ad0d6",
+          "lastSyncedAt": "2026-12-15T10:40:38.667Z"
         }
       ]
     },
