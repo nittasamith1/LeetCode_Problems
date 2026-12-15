@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 273 | 173 | 95 | 5 |
+| 275 | 174 | 96 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 46 days | 103 |
+| 2 days | 46 days | 104 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-11 | 2 |
 | 2026-10-16 | 1 |
 | 2026-10-18 | 2 |
 | 2026-10-19 | 1 |
@@ -28,13 +27,14 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 3 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 2 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 121 | 44% |
+| Array | 123 | 45% |
 | String | 55 | 20% |
 | Math | 53 | 19% |
 | Hash Table | 49 | 18% |
@@ -42,14 +42,14 @@ Contains topicwise list of solved problems.
 | Database | 40 | 15% |
 | Sorting | 33 | 12% |
 | Stack | 21 | 8% |
+| Simulation | 19 | 7% |
 | Greedy | 18 | 7% |
-| Linked List | 18 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 124 |
+| [Array](Topics/array/) | 126 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 16 |
@@ -80,8 +80,8 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 54 |
-| [Matrix](Topics/matrix/) | 11 |
+| [Math](Topics/math/) | 55 |
+| [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 8 |
@@ -96,7 +96,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 11 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 18 |
+| [Simulation](Topics/simulation/) | 19 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 33 |
 | [Stack](Topics/stack/) | 21 |
