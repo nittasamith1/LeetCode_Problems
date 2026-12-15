@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T10:51:02.256Z",
+  "updatedAt": "2026-12-15T10:40:38.667Z",
   "problems": [
     {
       "frontendId": "1",
@@ -880,6 +880,26 @@
           "path": "Easy/0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "890a73969b40c2e415ec04c28767512e60f7fb2c",
           "lastSyncedAt": "2026-12-12T06:45:04.295Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "498",
+      "title": "Diagonal Traverse",
+      "slug": "diagonal-traverse",
+      "problemName": "0498-diagonal-traverse",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/diagonal-traverse/",
+      "folderPath": "Medium/0498-diagonal-traverse/",
+      "readmePath": "Medium/0498-diagonal-traverse/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0498-diagonal-traverse.py",
+          "path": "Medium/0498-diagonal-traverse/0498-diagonal-traverse.py",
+          "sha": "2037b1c70e77f419905717c614419705400ad0d6",
+          "lastSyncedAt": "2026-12-15T10:40:38.667Z"
         }
       ]
     },
