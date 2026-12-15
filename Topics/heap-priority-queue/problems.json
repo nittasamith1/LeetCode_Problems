@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-12T17:50:23.400Z",
+  "updatedAt": "2026-12-15T13:20:03.492Z",
   "problems": [
     {
       "frontendId": "451",
@@ -44,6 +44,26 @@
           "path": "Easy/1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
           "sha": "ea6805ea41ed6a83359b57f1c6767876c7bdd6df",
           "lastSyncedAt": "2026-12-12T06:58:48.194Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2342",
+      "title": "Max Sum of a Pair With Equal Sum of Digits",
+      "slug": "max-sum-of-a-pair-with-equal-sum-of-digits",
+      "problemName": "2342-max-sum-of-a-pair-with-equal-sum-of-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/",
+      "folderPath": "Medium/2342-max-sum-of-a-pair-with-equal-sum-of-digits/",
+      "readmePath": "Medium/2342-max-sum-of-a-pair-with-equal-sum-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2342-max-sum-of-a-pair-with-equal-sum-of-digits.py",
+          "path": "Medium/2342-max-sum-of-a-pair-with-equal-sum-of-digits/2342-max-sum-of-a-pair-with-equal-sum-of-digits.py",
+          "sha": "22862dae780f15b408f8fb7c7c1719684b5f582b",
+          "lastSyncedAt": "2026-12-15T13:20:03.492Z"
         }
       ]
     },
