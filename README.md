@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 277 | 175 | 97 | 5 |
+| 295 | 188 | 102 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 46 days | 105 |
+| 4 days | 80 days | 109 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,36 +25,36 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 1 |
 | 2026-12-10 | 3 |
 | 2026-12-11 | 1 |
-| 2026-12-12 | 2 |
+| 2026-12-13 | 2 |
 | 2026-12-14 | 2 |
-| 2026-12-15 | 2 |
+| 2026-12-15 | 3 |
 | 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 125 | 45% |
-| String | 55 | 20% |
-| Math | 53 | 19% |
-| Hash Table | 50 | 18% |
-| Two Pointers | 41 | 15% |
+| Array | 134 | 45% |
+| Math | 57 | 19% |
+| String | 57 | 19% |
+| Hash Table | 51 | 17% |
+| Two Pointers | 47 | 16% |
 | Database | 40 | 14% |
-| Sorting | 34 | 12% |
-| Stack | 21 | 8% |
-| Simulation | 20 | 7% |
-| Greedy | 18 | 6% |
+| Sorting | 36 | 12% |
+| Simulation | 21 | 7% |
+| Stack | 21 | 7% |
+| Binary Search | 19 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 128 |
+| [Array](Topics/array/) | 134 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
-| [Binary Search](Topics/binary-search/) | 16 |
+| [Binary Search](Topics/binary-search/) | 19 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 16 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Database](Topics/database/) | 40 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 5 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 15 |
 | [Enumeration](Topics/enumeration/) | 7 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
@@ -80,13 +80,13 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 55 |
+| [Math](Topics/math/) | 57 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 8 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
-| [Number Theory](Topics/number-theory/) | 6 |
+| [Number Theory](Topics/number-theory/) | 8 |
 | [Ordered Set](Topics/ordered-set/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 12 |
@@ -96,16 +96,16 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 11 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 20 |
+| [Simulation](Topics/simulation/) | 21 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
-| [Sorting](Topics/sorting/) | 34 |
+| [Sorting](Topics/sorting/) | 36 |
 | [Stack](Topics/stack/) | 21 |
-| [String](Topics/string/) | 56 |
+| [String](Topics/string/) | 57 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 42 |
+| [Two Pointers](Topics/two-pointers/) | 47 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
