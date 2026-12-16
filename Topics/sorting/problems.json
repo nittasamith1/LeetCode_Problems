@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T16:35:52.265Z",
+  "updatedAt": "2026-12-16T16:36:01.616Z",
   "problems": [
     {
       "frontendId": "47",
@@ -231,7 +231,7 @@
           "filename": "0414-third-maximum-number.py",
           "path": "Easy/0414-third-maximum-number/0414-third-maximum-number.py",
           "sha": "f850bb1f3c265342cd4f0142632f58ddd2c77c3c",
-          "lastSyncedAt": "2026-12-12T17:52:06.883Z"
+          "lastSyncedAt": "2026-12-16T16:36:01.616Z"
         }
       ]
     },
