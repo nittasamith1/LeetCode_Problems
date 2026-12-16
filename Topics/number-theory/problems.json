@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-16T16:51:44.077Z",
+  "updatedAt": "2026-12-16T17:02:02.612Z",
   "problems": [
     {
       "frontendId": "258",
@@ -103,7 +103,7 @@
           "filename": "4010-maximize-pair-strength-using-gcd.java",
           "path": "Easy/4010-maximize-pair-strength-using-gcd/4010-maximize-pair-strength-using-gcd.java",
           "sha": "8ee0c93472337b092269c1c833b8472d8f091e9b",
-          "lastSyncedAt": "2026-12-12T06:56:21.640Z"
+          "lastSyncedAt": "2026-12-16T17:02:02.612Z"
         }
       ]
     },
