@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T17:02:47.397Z",
+  "updatedAt": "2026-12-16T17:03:02.722Z",
   "problems": [
     {
       "frontendId": "2",
@@ -783,7 +783,7 @@
           "filename": "2269-find-the-k-beauty-of-a-number.java",
           "path": "Easy/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
           "sha": "f205fa81195b8e54a71bce4e05ade681f3b29d42",
-          "lastSyncedAt": "2026-12-12T06:57:47.507Z"
+          "lastSyncedAt": "2026-12-16T17:03:02.722Z"
         }
       ]
     },
