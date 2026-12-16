@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T17:03:31.766Z",
+  "updatedAt": "2026-12-16T17:03:37.564Z",
   "problems": [
     {
       "frontendId": "1",
@@ -539,7 +539,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.java",
           "path": "Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "f7a3f4db18fddfef6ffc0ef72c8a2e39fc7114d4",
-          "lastSyncedAt": "2026-12-12T06:58:37.134Z"
+          "lastSyncedAt": "2026-12-16T17:03:37.564Z"
         }
       ]
     },
