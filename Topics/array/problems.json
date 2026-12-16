@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:53:33.952Z",
+  "updatedAt": "2026-12-16T16:53:40.400Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2095,7 +2095,7 @@
           "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.java",
           "path": "Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.java",
           "sha": "84e925eb93fe4107d1885824a76364a15e47967a",
-          "lastSyncedAt": "2026-12-12T06:48:45.889Z"
+          "lastSyncedAt": "2026-12-16T16:53:40.400Z"
         }
       ]
     },
