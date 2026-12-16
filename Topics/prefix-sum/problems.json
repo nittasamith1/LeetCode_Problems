@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-16T16:44:24.821Z",
+  "updatedAt": "2026-12-16T16:44:34.442Z",
   "problems": [
     {
       "frontendId": "303",
@@ -191,7 +191,7 @@
           "filename": "3903-smallest-stable-index-i.py",
           "path": "Easy/3903-smallest-stable-index-i/3903-smallest-stable-index-i.py",
           "sha": "012af9307dca20ce43bd4c6d32a4819149875bd3",
-          "lastSyncedAt": "2026-12-12T06:42:35.930Z"
+          "lastSyncedAt": "2026-12-16T16:44:34.442Z"
         }
       ]
     },
