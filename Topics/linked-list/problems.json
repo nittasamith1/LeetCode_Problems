@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T16:54:18.289Z",
+  "updatedAt": "2026-12-16T16:54:27.091Z",
   "problems": [
     {
       "frontendId": "2",
@@ -263,7 +263,7 @@
           "filename": "0234-palindrome-linked-list.java",
           "path": "Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "6a1fc4669795e0d118508dab3e4f3a6d10d74e95",
-          "lastSyncedAt": "2026-12-12T06:49:56.447Z"
+          "lastSyncedAt": "2026-12-16T16:54:27.091Z"
         }
       ]
     },
