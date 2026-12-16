@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T17:02:16.283Z",
+  "updatedAt": "2026-12-16T17:02:37.561Z",
   "problems": [
     {
       "frontendId": "1",
@@ -651,7 +651,7 @@
           "filename": "1358-number-of-substrings-containing-all-three-characters.java",
           "path": "Medium/1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.java",
           "sha": "7e03e05d8d62c64de486f4d067451eb8a5b2ad14",
-          "lastSyncedAt": "2026-12-12T06:57:11.194Z"
+          "lastSyncedAt": "2026-12-16T17:02:37.561Z"
         }
       ]
     },
