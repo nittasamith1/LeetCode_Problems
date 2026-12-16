@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T16:53:18.494Z",
+  "updatedAt": "2026-12-16T16:56:29.257Z",
   "problems": [
     {
       "frontendId": "11",
@@ -323,7 +323,7 @@
           "filename": "4014-minimum-total-price-after-applying-discounts.java",
           "path": "Medium/4014-minimum-total-price-after-applying-discounts/4014-minimum-total-price-after-applying-discounts.java",
           "sha": "d29f7c9eaf0b9339d535af297d8a9600b1982af8",
-          "lastSyncedAt": "2026-12-12T06:52:33.576Z"
+          "lastSyncedAt": "2026-12-16T16:56:29.257Z"
         }
       ]
     },
