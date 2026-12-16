@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:56:47.579Z",
+  "updatedAt": "2026-12-16T16:56:53.215Z",
   "problems": [
     {
       "frontendId": "1",
@@ -211,7 +211,7 @@
           "filename": "0047-permutations-ii.java",
           "path": "Medium/0047-permutations-ii/0047-permutations-ii.java",
           "sha": "791a64b21e331da3f76874208bf38d8dc8536c1f",
-          "lastSyncedAt": "2026-12-12T06:53:07.061Z"
+          "lastSyncedAt": "2026-12-16T16:56:53.215Z"
         }
       ]
     },
