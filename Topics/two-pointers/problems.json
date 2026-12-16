@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T16:19:10.492Z",
+  "updatedAt": "2026-12-16T16:19:38.339Z",
   "problems": [
     {
       "frontendId": "5",
@@ -791,7 +791,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.py",
           "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "f4965b39b9ebb95f83b0f00058d7551c8946a0c2",
-          "lastSyncedAt": "2026-12-14T09:06:48.556Z"
+          "lastSyncedAt": "2026-12-16T16:19:38.339Z"
         }
       ]
     },
