@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:45:31.564Z",
+  "updatedAt": "2026-12-16T16:45:42.850Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1955,7 +1955,7 @@
           "filename": "2104-sum-of-subarray-ranges.java",
           "path": "Medium/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
           "sha": "56ecdbf4c32a0012e59dd4b9419fa380c60c13eb",
-          "lastSyncedAt": "2026-12-12T06:43:49.666Z"
+          "lastSyncedAt": "2026-12-16T16:45:42.850Z"
         }
       ]
     },
