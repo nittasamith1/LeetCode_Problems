@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T16:51:58.549Z",
+  "updatedAt": "2026-12-16T16:52:13.984Z",
   "problems": [
     {
       "frontendId": "5",
@@ -771,7 +771,7 @@
           "filename": "1721-swapping-nodes-in-a-linked-list.java",
           "path": "Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
           "sha": "82baa3ed11a95f797a01604aa9790db0613d8de9",
-          "lastSyncedAt": "2026-12-12T06:46:49.785Z"
+          "lastSyncedAt": "2026-12-16T16:52:13.984Z"
         }
       ]
     },
