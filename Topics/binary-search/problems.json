@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-12T17:55:39.222Z",
+  "updatedAt": "2026-12-16T16:19:10.492Z",
   "problems": [
     {
       "frontendId": "34",
@@ -184,6 +184,26 @@
           "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
           "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
           "lastSyncedAt": "2026-12-12T06:41:08.997Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "Medium/0633-sum-of-square-numbers/",
+      "readmePath": "Medium/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0633-sum-of-square-numbers.py",
+          "path": "Medium/0633-sum-of-square-numbers/0633-sum-of-square-numbers.py",
+          "sha": "8075a8a0645df371fa1542fd868c01155f4a265b",
+          "lastSyncedAt": "2026-12-16T16:19:10.492Z"
         }
       ]
     },
