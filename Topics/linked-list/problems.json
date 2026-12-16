@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T16:43:44.019Z",
+  "updatedAt": "2026-12-16T16:43:50.602Z",
   "problems": [
     {
       "frontendId": "2",
@@ -323,7 +323,7 @@
           "filename": "0725-split-linked-list-in-parts.py",
           "path": "Medium/0725-split-linked-list-in-parts/0725-split-linked-list-in-parts.py",
           "sha": "4578341c07c1fdc433d8b36a46b96b4a63071f57",
-          "lastSyncedAt": "2026-12-12T06:41:58.234Z"
+          "lastSyncedAt": "2026-12-16T16:43:50.602Z"
         }
       ]
     },
