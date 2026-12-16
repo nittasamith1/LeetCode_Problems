@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T16:43:50.602Z",
+  "updatedAt": "2026-12-16T16:45:08.642Z",
   "problems": [
     {
       "frontendId": "2",
@@ -383,7 +383,7 @@
           "filename": "2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points.java",
           "path": "Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points.java",
           "sha": "5b676b15ab3747294d098bbf6d7c4396fce50bda",
-          "lastSyncedAt": "2026-12-12T06:43:04.292Z"
+          "lastSyncedAt": "2026-12-16T16:45:08.642Z"
         }
       ]
     }
