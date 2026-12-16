@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T16:53:07.532Z",
+  "updatedAt": "2026-12-16T16:53:46.649Z",
   "problems": [
     {
       "frontendId": "2",
@@ -183,7 +183,7 @@
           "filename": "0142-linked-list-cycle-ii.java",
           "path": "Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java",
           "sha": "b364a0221d98d4de77862c822488003314f6ad78",
-          "lastSyncedAt": "2026-12-12T06:48:55.121Z"
+          "lastSyncedAt": "2026-12-16T16:53:46.649Z"
         }
       ]
     },
