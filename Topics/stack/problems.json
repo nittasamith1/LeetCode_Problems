@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-16T16:43:26.665Z",
+  "updatedAt": "2026-12-16T16:44:55.008Z",
   "problems": [
     {
       "frontendId": "20",
@@ -163,7 +163,7 @@
           "filename": "0402-remove-k-digits.java",
           "path": "Medium/0402-remove-k-digits/0402-remove-k-digits.java",
           "sha": "12b27ba5d5279ba8dd9146aaaae9db5b29ff073f",
-          "lastSyncedAt": "2026-12-12T06:42:54.271Z"
+          "lastSyncedAt": "2026-12-16T16:44:55.008Z"
         }
       ]
     },
