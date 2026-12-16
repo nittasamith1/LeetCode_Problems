@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:45:42.850Z",
+  "updatedAt": "2026-12-16T16:45:50.482Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1027,7 +1027,7 @@
           "filename": "0605-can-place-flowers.java",
           "path": "Easy/0605-can-place-flowers/0605-can-place-flowers.java",
           "sha": "5b0310010fdabe2c94a36b04b1eb74c1c3dc6d0c",
-          "lastSyncedAt": "2026-12-12T06:43:59.176Z"
+          "lastSyncedAt": "2026-12-16T16:45:50.482Z"
         }
       ]
     },
