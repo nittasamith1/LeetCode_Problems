@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T17:05:31.081Z",
+  "updatedAt": "2026-12-16T17:05:57.185Z",
   "problems": [
     {
       "frontendId": "175",
@@ -183,7 +183,7 @@
           "filename": "0196-delete-duplicate-emails.sql",
           "path": "Easy/0196-delete-duplicate-emails/0196-delete-duplicate-emails.sql",
           "sha": "d91ef0c95dba2abfdc5c3e8d4a6339cb3e9392b5",
-          "lastSyncedAt": "2026-12-12T07:02:17.130Z"
+          "lastSyncedAt": "2026-12-16T17:05:57.185Z"
         }
       ]
     },
