@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T16:53:40.400Z",
+  "updatedAt": "2026-12-16T17:07:21.669Z",
   "problems": [
     {
       "frontendId": "231",
@@ -144,6 +144,26 @@
           "path": "Easy/0645-set-mismatch/0645-set-mismatch.py",
           "sha": "055329a326f0bbd9892e2f819a0ee2ade15c944b",
           "lastSyncedAt": "2026-12-16T16:38:04.794Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "693",
+      "title": "Binary Number with Alternating Bits",
+      "slug": "binary-number-with-alternating-bits",
+      "problemName": "0693-binary-number-with-alternating-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-number-with-alternating-bits/",
+      "folderPath": "Easy/0693-binary-number-with-alternating-bits/",
+      "readmePath": "Easy/0693-binary-number-with-alternating-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0693-binary-number-with-alternating-bits.java",
+          "path": "Easy/0693-binary-number-with-alternating-bits/0693-binary-number-with-alternating-bits.java",
+          "sha": "1671b82abe92c0cd130b790dbb99c00dd0301e43",
+          "lastSyncedAt": "2026-12-16T17:07:21.669Z"
         }
       ]
     },
