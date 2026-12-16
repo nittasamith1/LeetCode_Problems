@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T17:08:43.099Z",
+  "updatedAt": "2026-12-16T17:08:57.243Z",
   "problems": [
     {
       "frontendId": "5",
@@ -92,6 +92,26 @@
           "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "1463f128dba6e185952bed1b96d9a9d1aa4a975a",
           "lastSyncedAt": "2026-12-16T16:25:02.050Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "Easy/0027-remove-element/",
+      "readmePath": "Easy/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0027-remove-element.cpp",
+          "path": "Easy/0027-remove-element/0027-remove-element.cpp",
+          "sha": "a9afe27b9d958b2e8390291afbe49bf1cc23acf4",
+          "lastSyncedAt": "2026-12-16T17:08:57.243Z"
         }
       ]
     },
