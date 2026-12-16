@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T17:02:55.664Z",
+  "updatedAt": "2026-12-16T17:02:59.284Z",
   "problems": [
     {
       "frontendId": "175",
@@ -663,7 +663,7 @@
           "filename": "1581-customer-who-visited-but-did-not-make-any-transactions.sql",
           "path": "Easy/1581-customer-who-visited-but-did-not-make-any-transactions/1581-customer-who-visited-but-did-not-make-any-transactions.sql",
           "sha": "1a713db8b672e2fd4cac9bb995ee15042c1bf534",
-          "lastSyncedAt": "2026-12-12T06:57:40.962Z"
+          "lastSyncedAt": "2026-12-16T17:02:59.284Z"
         }
       ]
     },
