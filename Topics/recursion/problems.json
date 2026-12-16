@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-16T16:52:21.760Z",
+  "updatedAt": "2026-12-16T16:52:28.016Z",
   "problems": [
     {
       "frontendId": "2",
@@ -83,7 +83,7 @@
           "filename": "0025-reverse-nodes-in-k-group.java",
           "path": "Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
           "sha": "81110897d88ae050e92ff8f6f997640e4b217668",
-          "lastSyncedAt": "2026-12-12T06:47:07.393Z"
+          "lastSyncedAt": "2026-12-16T16:52:28.016Z"
         }
       ]
     },
