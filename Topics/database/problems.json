@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T16:52:57.087Z",
+  "updatedAt": "2026-12-16T16:54:44.410Z",
   "problems": [
     {
       "frontendId": "175",
@@ -363,7 +363,7 @@
           "filename": "0607-sales-person.sql",
           "path": "Easy/0607-sales-person/0607-sales-person.sql",
           "sha": "08bc7ccfdc7c5ce43acb92b8db120cbe5fe6c916",
-          "lastSyncedAt": "2026-12-12T06:50:19.036Z"
+          "lastSyncedAt": "2026-12-16T16:54:44.410Z"
         }
       ]
     },
