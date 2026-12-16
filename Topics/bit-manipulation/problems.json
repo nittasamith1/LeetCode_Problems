@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T17:07:21.669Z",
+  "updatedAt": "2026-12-16T17:08:00.264Z",
   "problems": [
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "Easy/0190-reverse-bits/",
+      "readmePath": "Easy/0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0190-reverse-bits.java",
+          "path": "Easy/0190-reverse-bits/0190-reverse-bits.java",
+          "sha": "18f30e683e1ab7fbb72a521da15ae68e83c7eb5e",
+          "lastSyncedAt": "2026-12-16T17:08:00.264Z"
+        }
+      ]
+    },
     {
       "frontendId": "231",
       "title": "Power of Two",
