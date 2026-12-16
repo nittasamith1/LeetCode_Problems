@@ -5,7 +5,7 @@
     "name": "Pigeonhole Principle",
     "tagId": "87235"
   },
-  "updatedAt": "2026-12-16T17:00:37.123Z",
+  "updatedAt": "2026-12-16T17:00:51.198Z",
   "problems": [
     {
       "frontendId": "287",
@@ -63,7 +63,7 @@
           "filename": "0961-n-repeated-element-in-size-2n-array.java",
           "path": "Easy/0961-n-repeated-element-in-size-2n-array/0961-n-repeated-element-in-size-2n-array.java",
           "sha": "b23dd0bd5f02f451a398effd0eb7f0702af00faf",
-          "lastSyncedAt": "2026-12-12T06:54:41.141Z"
+          "lastSyncedAt": "2026-12-16T17:00:51.198Z"
         }
       ]
     }
