@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T16:54:10.386Z",
+  "updatedAt": "2026-12-16T16:55:12.502Z",
   "problems": [
     {
       "frontendId": "3",
@@ -543,7 +543,7 @@
           "filename": "0556-next-greater-element-iii.java",
           "path": "Medium/0556-next-greater-element-iii/0556-next-greater-element-iii.java",
           "sha": "95927145e59f7b73143b32a52cce1a511791e1b3",
-          "lastSyncedAt": "2026-12-12T06:50:53.978Z"
+          "lastSyncedAt": "2026-12-16T16:55:12.502Z"
         }
       ]
     },
