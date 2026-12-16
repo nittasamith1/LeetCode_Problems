@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T16:19:38.339Z",
+  "updatedAt": "2026-12-16T16:21:46.490Z",
   "problems": [
     {
       "frontendId": "54",
@@ -203,7 +203,7 @@
           "filename": "0950-reveal-cards-in-increasing-order.py",
           "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.py",
           "sha": "f0b187249d3633d2a9ac0bc547a86d178c81f2ae",
-          "lastSyncedAt": "2026-12-12T17:36:38.970Z"
+          "lastSyncedAt": "2026-12-16T16:21:46.490Z"
         }
       ]
     },
