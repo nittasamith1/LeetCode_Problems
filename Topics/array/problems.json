@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T17:08:20.158Z",
+  "updatedAt": "2026-12-16T17:08:31.093Z",
   "problems": [
     {
       "frontendId": "1",
@@ -540,6 +540,26 @@
           "path": "Easy/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py",
           "sha": "64a7af5452e660c384156f0d55a70b58d9d238b2",
           "lastSyncedAt": "2026-12-16T16:22:59.048Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "Easy/0136-single-number/",
+      "readmePath": "Easy/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0136-single-number.cpp",
+          "path": "Easy/0136-single-number/0136-single-number.cpp",
+          "sha": "232da6c14c08fa346674865893516745744d5f63",
+          "lastSyncedAt": "2026-12-16T17:08:31.093Z"
         }
       ]
     },
