@@ -5,7 +5,7 @@
     "name": "Newton's Method",
     "tagId": "95680"
   },
-  "updatedAt": "2026-12-12T06:59:38.419Z",
+  "updatedAt": "2026-12-16T17:04:19.618Z",
   "problems": [
     {
       "frontendId": "69",
@@ -23,7 +23,7 @@
           "filename": "0069-sqrtx.java",
           "path": "Easy/0069-sqrtx/0069-sqrtx.java",
           "sha": "b68f84462863dc5cdda71217cbf37fa9fe3793ca",
-          "lastSyncedAt": "2026-12-12T06:59:38.419Z"
+          "lastSyncedAt": "2026-12-16T17:04:19.618Z"
         }
       ]
     }
