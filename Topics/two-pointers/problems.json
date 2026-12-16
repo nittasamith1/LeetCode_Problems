@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T16:24:16.584Z",
+  "updatedAt": "2026-12-16T16:25:02.050Z",
   "problems": [
     {
       "frontendId": "5",
@@ -91,7 +91,7 @@
           "filename": "0026-remove-duplicates-from-sorted-array.py",
           "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "1463f128dba6e185952bed1b96d9a9d1aa4a975a",
-          "lastSyncedAt": "2026-12-16T16:20:41.010Z"
+          "lastSyncedAt": "2026-12-16T16:25:02.050Z"
         }
       ]
     },
