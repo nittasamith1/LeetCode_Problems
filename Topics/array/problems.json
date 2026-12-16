@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:45:21.573Z",
+  "updatedAt": "2026-12-16T16:45:31.564Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2395,7 +2395,7 @@
           "filename": "4034-minimum-bishop-moves-to-reach-target.java",
           "path": "Medium/4034-minimum-bishop-moves-to-reach-target/4034-minimum-bishop-moves-to-reach-target.java",
           "sha": "5aa2577d612baf3bc61e4d22f8a1a57123217645",
-          "lastSyncedAt": "2026-12-12T06:43:34.269Z"
+          "lastSyncedAt": "2026-12-16T16:45:31.564Z"
         }
       ]
     },
