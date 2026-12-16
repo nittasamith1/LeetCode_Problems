@@ -5,7 +5,7 @@
     "name": "Greatest Common Divisor",
     "tagId": "98781"
   },
-  "updatedAt": "2026-12-12T07:03:38.342Z",
+  "updatedAt": "2026-12-16T17:06:38.193Z",
   "problems": [
     {
       "frontendId": "1979",
@@ -23,7 +23,7 @@
           "filename": "1979-find-greatest-common-divisor-of-array.java",
           "path": "Easy/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.java",
           "sha": "114b7895dab2fb42b16488e0943aa307e55ec7a9",
-          "lastSyncedAt": "2026-12-12T07:03:38.342Z"
+          "lastSyncedAt": "2026-12-16T17:06:38.193Z"
         }
       ]
     }
