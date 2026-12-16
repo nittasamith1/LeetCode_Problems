@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T09:06:48.556Z",
+  "updatedAt": "2026-12-16T16:19:10.492Z",
   "problems": [
     {
       "frontendId": "5",
@@ -592,6 +592,26 @@
           "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "bc16acf631c5191dc0ae361ee766f5c31b6cfaaa",
           "lastSyncedAt": "2026-12-12T17:47:35.465Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "Medium/0633-sum-of-square-numbers/",
+      "readmePath": "Medium/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0633-sum-of-square-numbers.py",
+          "path": "Medium/0633-sum-of-square-numbers/0633-sum-of-square-numbers.py",
+          "sha": "8075a8a0645df371fa1542fd868c01155f4a265b",
+          "lastSyncedAt": "2026-12-16T16:19:10.492Z"
         }
       ]
     },
