@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-12T17:56:02.055Z",
+  "updatedAt": "2026-12-16T16:27:07.127Z",
   "problems": [
     {
       "frontendId": "20",
@@ -43,7 +43,7 @@
           "filename": "0022-generate-parentheses.py",
           "path": "0022-generate-parentheses/0022-generate-parentheses.py",
           "sha": "d79637901bb98cd6200bf2ea1a30d50d1719c2eb",
-          "lastSyncedAt": "2026-12-12T17:43:21.995Z"
+          "lastSyncedAt": "2026-12-16T16:27:07.127Z"
         }
       ]
     },
