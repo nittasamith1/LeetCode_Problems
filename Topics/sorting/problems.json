@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T16:32:05.270Z",
+  "updatedAt": "2026-12-16T16:32:48.228Z",
   "problems": [
     {
       "frontendId": "47",
@@ -191,7 +191,7 @@
           "filename": "0349-intersection-of-two-arrays.py",
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "4981488554d736f2608b935f19fc30878ee63497",
-          "lastSyncedAt": "2026-12-12T17:49:19.638Z"
+          "lastSyncedAt": "2026-12-16T16:32:48.228Z"
         }
       ]
     },
