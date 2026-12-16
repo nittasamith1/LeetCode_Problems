@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T17:05:57.185Z",
+  "updatedAt": "2026-12-16T17:06:00.188Z",
   "problems": [
     {
       "frontendId": "175",
@@ -103,7 +103,7 @@
           "filename": "0181-employees-earning-more-than-their-managers.sql",
           "path": "Easy/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
           "sha": "b021fa0735ddc3fd65b9695e5a3b6072d00e6803",
-          "lastSyncedAt": "2026-12-12T07:02:24.643Z"
+          "lastSyncedAt": "2026-12-16T17:06:00.188Z"
         }
       ]
     },
