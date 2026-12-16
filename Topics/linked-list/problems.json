@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T16:53:46.649Z",
+  "updatedAt": "2026-12-16T16:53:58.655Z",
   "problems": [
     {
       "frontendId": "2",
@@ -283,7 +283,7 @@
           "filename": "0237-delete-node-in-a-linked-list.java",
           "path": "Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java",
           "sha": "091e45c50a68167893dc13999b9684401874a0cf",
-          "lastSyncedAt": "2026-12-12T06:49:10.944Z"
+          "lastSyncedAt": "2026-12-16T16:53:58.655Z"
         }
       ]
     },
