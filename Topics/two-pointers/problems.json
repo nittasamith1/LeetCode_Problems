@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T17:07:01.053Z",
+  "updatedAt": "2026-12-16T17:07:08.368Z",
   "problems": [
     {
       "frontendId": "5",
@@ -632,6 +632,26 @@
           "path": "Easy/0680-valid-palindrome-ii/0680-valid-palindrome-ii.java",
           "sha": "6844cc5642853ccc7f7c4c123e9dc23acb715403",
           "lastSyncedAt": "2026-12-16T17:03:16.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "821",
+      "title": "Shortest Distance to a Character",
+      "slug": "shortest-distance-to-a-character",
+      "problemName": "0821-shortest-distance-to-a-character",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-distance-to-a-character/",
+      "folderPath": "Easy/0821-shortest-distance-to-a-character/",
+      "readmePath": "Easy/0821-shortest-distance-to-a-character/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0821-shortest-distance-to-a-character.java",
+          "path": "Easy/0821-shortest-distance-to-a-character/0821-shortest-distance-to-a-character.java",
+          "sha": "5ac1cf0d9bf38b9f9a9ffe6f2d130a326a74b069",
+          "lastSyncedAt": "2026-12-16T17:07:08.368Z"
         }
       ]
     },
