@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T16:31:45.620Z",
+  "updatedAt": "2026-12-16T16:33:03.963Z",
   "problems": [
     {
       "frontendId": "3",
@@ -483,7 +483,7 @@
           "filename": "0438-find-all-anagrams-in-a-string.py",
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
           "sha": "192b98eddc4bda1b059ffa00c05b8fa0d2253eda",
-          "lastSyncedAt": "2026-12-12T17:49:32.691Z"
+          "lastSyncedAt": "2026-12-16T16:33:03.963Z"
         }
       ]
     },
