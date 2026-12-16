@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T16:54:01.300Z",
+  "updatedAt": "2026-12-16T16:54:10.386Z",
   "problems": [
     {
       "frontendId": "1",
@@ -551,7 +551,7 @@
           "filename": "0599-minimum-index-sum-of-two-lists.java",
           "path": "Easy/0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "54c5628ad8191f6689030144463ca3ed0c7eb68a",
-          "lastSyncedAt": "2026-12-12T06:49:30.348Z"
+          "lastSyncedAt": "2026-12-16T16:54:10.386Z"
         }
       ]
     },
