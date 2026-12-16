@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T17:03:47.510Z",
+  "updatedAt": "2026-12-16T17:03:56.064Z",
   "problems": [
     {
       "frontendId": "47",
@@ -63,7 +63,7 @@
           "filename": "0075-sort-colors.java",
           "path": "Medium/0075-sort-colors/0075-sort-colors.java",
           "sha": "357df544dd1d06ceb6d3cfcc642d46bf21f123da",
-          "lastSyncedAt": "2026-12-12T06:59:00.246Z"
+          "lastSyncedAt": "2026-12-16T17:03:56.064Z"
         }
       ]
     },
