@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T16:35:26.189Z",
+  "updatedAt": "2026-12-16T16:35:42.355Z",
   "problems": [
     {
       "frontendId": "47",
@@ -311,7 +311,7 @@
           "filename": "0561-array-partition.py",
           "path": "Easy/0561-array-partition/0561-array-partition.py",
           "sha": "4a304b9e3d6abeae6721ef90a948a7fa5e0f91a3",
-          "lastSyncedAt": "2026-12-12T17:51:50.215Z"
+          "lastSyncedAt": "2026-12-16T16:35:42.355Z"
         }
       ]
     },
