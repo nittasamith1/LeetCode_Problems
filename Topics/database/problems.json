@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T16:57:10.318Z",
+  "updatedAt": "2026-12-16T16:57:24.679Z",
   "problems": [
     {
       "frontendId": "175",
@@ -803,7 +803,7 @@
           "filename": "2356-number-of-unique-subjects-taught-by-each-teacher.sql",
           "path": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher/2356-number-of-unique-subjects-taught-by-each-teacher.sql",
           "sha": "b188098c1c9de309589929dd6efa73f431ebfaa8",
-          "lastSyncedAt": "2026-12-12T06:53:47.693Z"
+          "lastSyncedAt": "2026-12-16T16:57:24.679Z"
         }
       ]
     }
