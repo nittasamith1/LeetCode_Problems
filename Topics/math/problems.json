@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T17:07:29.041Z",
+  "updatedAt": "2026-12-16T17:08:10.814Z",
   "problems": [
     {
       "frontendId": "2",
@@ -924,6 +924,26 @@
           "path": "Easy/3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.java",
           "sha": "e544ae117840dc349d9f173e7628f6adfbbd06b5",
           "lastSyncedAt": "2026-12-16T16:52:09.688Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "slug": "gcd-of-odd-and-even-sums",
+      "problemName": "3658-gcd-of-odd-and-even-sums",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/gcd-of-odd-and-even-sums/",
+      "folderPath": "Easy/3658-gcd-of-odd-and-even-sums/",
+      "readmePath": "Easy/3658-gcd-of-odd-and-even-sums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3658-gcd-of-odd-and-even-sums.java",
+          "path": "Easy/3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
+          "sha": "8292e356e140f8dcd16f9b867da68c41aa84ba1a",
+          "lastSyncedAt": "2026-12-16T17:08:10.814Z"
         }
       ]
     },
