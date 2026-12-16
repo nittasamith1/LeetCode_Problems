@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T16:35:42.355Z",
+  "updatedAt": "2026-12-16T16:35:52.265Z",
   "problems": [
     {
       "frontendId": "47",
@@ -331,7 +331,7 @@
           "filename": "0628-maximum-product-of-three-numbers.java",
           "path": "Easy/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "e4965b6b2bb5f9524f24f56f17be3284cff16121",
-          "lastSyncedAt": "2026-12-12T17:51:59.437Z"
+          "lastSyncedAt": "2026-12-16T16:35:52.265Z"
         }
       ]
     },
