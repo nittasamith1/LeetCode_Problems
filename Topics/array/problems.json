@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T17:07:01.053Z",
+  "updatedAt": "2026-12-16T17:07:08.368Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1267,7 +1267,7 @@
           "filename": "0821-shortest-distance-to-a-character.java",
           "path": "Easy/0821-shortest-distance-to-a-character/0821-shortest-distance-to-a-character.java",
           "sha": "5ac1cf0d9bf38b9f9a9ffe6f2d130a326a74b069",
-          "lastSyncedAt": "2026-12-12T07:16:28.889Z"
+          "lastSyncedAt": "2026-12-16T17:07:08.368Z"
         }
       ]
     },
