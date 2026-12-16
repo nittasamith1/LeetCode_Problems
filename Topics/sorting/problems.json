@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T17:01:05.030Z",
+  "updatedAt": "2026-12-16T17:02:16.283Z",
   "problems": [
     {
       "frontendId": "47",
@@ -571,7 +571,7 @@
           "filename": "3016-minimum-number-of-pushes-to-type-word-ii.java",
           "path": "Medium/3016-minimum-number-of-pushes-to-type-word-ii/3016-minimum-number-of-pushes-to-type-word-ii.java",
           "sha": "80270d13e9984e367a846eb5ab88f4f0060e3c5e",
-          "lastSyncedAt": "2026-12-12T06:56:37.675Z"
+          "lastSyncedAt": "2026-12-16T17:02:16.283Z"
         }
       ]
     },
