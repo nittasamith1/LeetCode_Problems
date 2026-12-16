@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-16T16:46:17.130Z",
+  "updatedAt": "2026-12-16T16:46:29.954Z",
   "problems": [
     {
       "frontendId": "20",
@@ -203,7 +203,7 @@
           "filename": "0503-next-greater-element-ii.java",
           "path": "Medium/0503-next-greater-element-ii/0503-next-greater-element-ii.java",
           "sha": "82b7bb892f73ae3177cb49e93bebd6eb5cda224c",
-          "lastSyncedAt": "2026-12-12T06:44:54.153Z"
+          "lastSyncedAt": "2026-12-16T16:46:29.954Z"
         }
       ]
     },
