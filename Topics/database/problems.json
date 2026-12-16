@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T17:06:00.188Z",
+  "updatedAt": "2026-12-16T17:06:03.430Z",
   "problems": [
     {
       "frontendId": "175",
@@ -83,7 +83,7 @@
           "filename": "0178-rank-scores.sql",
           "path": "Medium/0178-rank-scores/0178-rank-scores.sql",
           "sha": "0188fafdea4146bc291b2e67634bab060d820924",
-          "lastSyncedAt": "2026-12-12T07:02:32.922Z"
+          "lastSyncedAt": "2026-12-16T17:06:03.430Z"
         }
       ]
     },
