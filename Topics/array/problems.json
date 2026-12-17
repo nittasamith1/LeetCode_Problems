@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T13:43:04.157Z",
+  "updatedAt": "2026-12-17T13:43:15.783Z",
   "problems": [
     {
       "frontendId": "1",
@@ -560,6 +560,14 @@
           "path": "Easy/0119-pascals-triangle-ii/0119-pascals-triangle-ii.java",
           "sha": "66d0e77379757751719d3044b0f5401176330fdf",
           "lastSyncedAt": "2026-12-16T17:06:26.067Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0119-pascals-triangle-ii.py",
+          "path": "Easy/0119-pascals-triangle-ii/0119-pascals-triangle-ii.py",
+          "sha": "405bbfb7a21beba6764e40373adf94a38d52ba11",
+          "lastSyncedAt": "2026-12-17T13:43:15.783Z"
         }
       ]
     },
