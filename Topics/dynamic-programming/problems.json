@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T13:43:15.783Z",
+  "updatedAt": "2026-12-17T13:43:24.977Z",
   "problems": [
     {
       "frontendId": "5",
@@ -144,6 +144,14 @@
           "path": "Easy/0118-pascals-triangle/0118-pascals-triangle.java",
           "sha": "58f3bdae5c896be1eaf36139dfc3beb763e160d3",
           "lastSyncedAt": "2026-12-16T17:06:32.380Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0118-pascals-triangle.py",
+          "path": "Easy/0118-pascals-triangle/0118-pascals-triangle.py",
+          "sha": "b379e9d4cbd8fe6726cadc7aa2a9e123763deb49",
+          "lastSyncedAt": "2026-12-17T13:43:24.977Z"
         }
       ]
     },
