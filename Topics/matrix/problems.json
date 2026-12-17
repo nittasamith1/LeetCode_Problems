@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T13:42:51.393Z",
+  "updatedAt": "2026-12-17T13:43:04.157Z",
   "problems": [
     {
       "frontendId": "48",
@@ -24,6 +24,14 @@
           "path": "Medium/0048-rotate-image/0048-rotate-image.java",
           "sha": "cd5d9dad2fec3cc9034b50dfb79e176eda941493",
           "lastSyncedAt": "2026-12-16T16:35:15.672Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0048-rotate-image.py",
+          "path": "Medium/0048-rotate-image/0048-rotate-image.py",
+          "sha": "d0d083ad9a60320394eb7483673c2a902a1958d0",
+          "lastSyncedAt": "2026-12-17T13:43:04.157Z"
         }
       ]
     },
