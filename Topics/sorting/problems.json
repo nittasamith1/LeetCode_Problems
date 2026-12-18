@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T13:45:26.617Z",
+  "updatedAt": "2026-12-18T13:06:14.182Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "Medium/0015-3sum/",
+      "readmePath": "Medium/0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0015-3sum.py",
+          "path": "Medium/0015-3sum/0015-3sum.py",
+          "sha": "262c4a9ec82d786d1e068dea4c5e6e0e6a75cb09",
+          "lastSyncedAt": "2026-12-18T13:06:14.182Z"
+        }
+      ]
+    },
     {
       "frontendId": "47",
       "title": "Permutations II",
