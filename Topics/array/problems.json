@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T13:29:31.531Z",
+  "updatedAt": "2026-12-18T13:44:47.047Z",
   "problems": [
     {
       "frontendId": "1",
@@ -500,6 +500,14 @@
           "path": "Medium/0075-sort-colors/0075-sort-colors.java",
           "sha": "357df544dd1d06ceb6d3cfcc642d46bf21f123da",
           "lastSyncedAt": "2026-12-16T17:03:56.064Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0075-sort-colors.py",
+          "path": "Medium/0075-sort-colors/0075-sort-colors.py",
+          "sha": "1e70d120f51ce91af81f7d20f6263b91de6550dc",
+          "lastSyncedAt": "2026-12-18T13:44:47.047Z"
         }
       ]
     },
