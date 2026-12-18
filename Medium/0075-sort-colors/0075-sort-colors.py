@@ -1,0 +1,19 @@
+class Solution:
+    def sortColors(self, nums: list[int]) -> None:
+        """
+        Do not return anything, modify nums in-place instead.
+        """
+        zeros = 0
+        ones = 0
+        twos = 0
+
+        for i in nums:
+            if i == 0:
+                zeros += 1
+            elif i == 1:
+                ones += 1
+            else:
+                twos += 1
+
+        nums[:] = [0] * zeros + [1] * ones + [2] * twos
+        
