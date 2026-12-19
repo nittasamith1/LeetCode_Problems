@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T13:55:39.918Z",
+  "updatedAt": "2026-12-19T16:35:48.795Z",
   "problems": [
     {
       "frontendId": "1",
@@ -672,6 +672,26 @@
           "path": "Medium/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "e77b4135dcb12175cb3f3e5974ba50d56cf375d1",
           "lastSyncedAt": "2026-12-16T16:55:21.324Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "Medium/0152-maximum-product-subarray/",
+      "readmePath": "Medium/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0152-maximum-product-subarray.py",
+          "path": "Medium/0152-maximum-product-subarray/0152-maximum-product-subarray.py",
+          "sha": "00b9a84359ae7e7d8d5fb55de1a51d2de4b96099",
+          "lastSyncedAt": "2026-12-19T16:35:48.795Z"
         }
       ]
     },
