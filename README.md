@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 296 | 188 | 103 | 5 |
+| 297 | 188 | 104 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 80 days | 110 |
+| 2 days | 80 days | 111 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-19 | 1 |
 | 2026-10-20 | 1 |
 | 2026-10-26 | 1 |
 | 2026-11-21 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 3 |
 | 2026-12-16 | 1 |
 | 2026-12-18 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 135 | 46% |
+| Array | 136 | 46% |
 | Math | 57 | 19% |
 | String | 57 | 19% |
 | Hash Table | 51 | 17% |
 | Two Pointers | 48 | 16% |
-| Database | 40 | 14% |
-| Sorting | 37 | 13% |
+| Database | 40 | 13% |
+| Sorting | 37 | 12% |
 | Simulation | 21 | 7% |
 | Stack | 21 | 7% |
 | Binary Search | 19 | 6% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 135 |
+| [Array](Topics/array/) | 136 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 19 |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 5 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 15 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 16 |
 | [Enumeration](Topics/enumeration/) | 7 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
