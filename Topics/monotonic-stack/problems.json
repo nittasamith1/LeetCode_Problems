@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-16T16:55:32.832Z",
+  "updatedAt": "2026-12-20T13:11:51.702Z",
   "problems": [
     {
       "frontendId": "42",
@@ -164,6 +164,14 @@
           "path": "Medium/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
           "sha": "56ecdbf4c32a0012e59dd4b9419fa380c60c13eb",
           "lastSyncedAt": "2026-12-16T16:45:42.850Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2104-sum-of-subarray-ranges.py",
+          "path": "Medium/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.py",
+          "sha": "0d3cb500144766e800a8f7f9942bbeaf28710c3d",
+          "lastSyncedAt": "2026-12-20T13:11:51.702Z"
         }
       ]
     }
