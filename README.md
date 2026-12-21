@@ -72,7 +72,7 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 7 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
-| [greatest-common-divisor](Topics/greatest-common-divisor/) | 0 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 18 |
 | [Hash Table](Topics/hash-table/) | 51 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
