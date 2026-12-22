@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 297 | 188 | 104 | 5 |
+| 298 | 188 | 105 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 80 days | 111 |
+| 1 days | 80 days | 112 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-20 | 1 |
 | 2026-10-26 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 2 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 136 | 46% |
+| Array | 137 | 46% |
 | Math | 57 | 19% |
 | String | 57 | 19% |
-| Hash Table | 51 | 17% |
+| Hash Table | 52 | 17% |
 | Two Pointers | 48 | 16% |
 | Database | 40 | 13% |
-| Sorting | 37 | 12% |
+| Sorting | 38 | 13% |
 | Simulation | 21 | 7% |
 | Stack | 21 | 7% |
 | Binary Search | 19 | 6% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 136 |
+| [Array](Topics/array/) | 137 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 19 |
@@ -60,22 +60,22 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Bucket Sort](Topics/bucket-sort/) | 1 |
-| [Counting](Topics/counting/) | 12 |
+| [Bucket Sort](Topics/bucket-sort/) | 2 |
+| [Counting](Topics/counting/) | 13 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 40 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 5 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 16 |
 | [Enumeration](Topics/enumeration/) | 7 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 18 |
-| [Hash Table](Topics/hash-table/) | 51 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
+| [Hash Table](Topics/hash-table/) | 52 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Linked List](Topics/linked-list/) | 19 |
@@ -92,13 +92,14 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 12 |
 | [Prime Factorization](Topics/prime-factorization/) | 2 |
 | [Queue](Topics/queue/) | 6 |
+| [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 11 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 21 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
-| [Sorting](Topics/sorting/) | 37 |
+| [Sorting](Topics/sorting/) | 38 |
 | [Stack](Topics/stack/) | 21 |
 | [String](Topics/string/) | 57 |
 | [String Matching](Topics/string-matching/) | 3 |
