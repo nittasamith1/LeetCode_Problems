@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T13:27:58.717Z",
+  "updatedAt": "2026-12-22T16:11:23.819Z",
   "problems": [
     {
       "frontendId": "1",
@@ -340,6 +340,14 @@
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "875da13899a75335a86b00e27473637b532b3d57",
           "lastSyncedAt": "2026-12-16T16:30:29.736Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0049-group-anagrams.py",
+          "path": "Medium/0049-group-anagrams/0049-group-anagrams.py",
+          "sha": "1ec642853b2c730b62b566005929f08acf533edc",
+          "lastSyncedAt": "2026-12-22T16:11:23.819Z"
         }
       ]
     },
