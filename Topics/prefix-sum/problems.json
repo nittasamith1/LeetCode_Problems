@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T13:43:58.404Z",
+  "updatedAt": "2026-12-23T16:11:51.111Z",
   "problems": [
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "Medium/0238-product-of-array-except-self/",
+      "readmePath": "Medium/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0238-product-of-array-except-self.py",
+          "path": "Medium/0238-product-of-array-except-self/0238-product-of-array-except-self.py",
+          "sha": "6b669b377c76c389f0cb73cdb4a25fea11ddc15f",
+          "lastSyncedAt": "2026-12-23T16:11:51.111Z"
+        }
+      ]
+    },
     {
       "frontendId": "303",
       "title": "Range Sum Query - Immutable",
