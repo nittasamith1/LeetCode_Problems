@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 298 | 188 | 105 | 5 |
+| 299 | 188 | 106 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 80 days | 112 |
+| 2 days | 80 days | 113 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-26 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 2 |
 | 2026-12-08 | 2 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-22 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 137 | 46% |
+| Array | 138 | 46% |
 | Math | 57 | 19% |
 | String | 57 | 19% |
 | Hash Table | 52 | 17% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 137 |
+| [Array](Topics/array/) | 138 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 19 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Number Theory](Topics/number-theory/) | 8 |
 | [Ordered Set](Topics/ordered-set/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
-| [Prefix Sum](Topics/prefix-sum/) | 12 |
+| [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Prime Factorization](Topics/prime-factorization/) | 2 |
 | [Queue](Topics/queue/) | 6 |
 | [Quickselect](Topics/quickselect/) | 1 |
