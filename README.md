@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 299 | 188 | 106 | 5 |
+| 300 | 189 | 106 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 80 days | 113 |
+| 1 days | 80 days | 114 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-21 | 1 |
 | 2026-11-22 | 2 |
 | 2026-12-08 | 2 |
 | 2026-12-09 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 138 | 46% |
+| Array | 139 | 46% |
 | Math | 57 | 19% |
 | String | 57 | 19% |
 | Hash Table | 52 | 17% |
-| Two Pointers | 48 | 16% |
+| Two Pointers | 49 | 16% |
 | Database | 40 | 13% |
 | Sorting | 38 | 13% |
-| Simulation | 21 | 7% |
+| Simulation | 22 | 7% |
 | Stack | 21 | 7% |
 | Binary Search | 19 | 6% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 138 |
+| [Array](Topics/array/) | 139 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 19 |
@@ -97,7 +97,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 11 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 21 |
+| [Simulation](Topics/simulation/) | 22 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 38 |
 | [Stack](Topics/stack/) | 21 |
@@ -107,6 +107,6 @@ Contains topicwise list of solved problems.
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 48 |
+| [Two Pointers](Topics/two-pointers/) | 49 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
