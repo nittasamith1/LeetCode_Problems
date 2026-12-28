@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T13:45:26.617Z",
+  "updatedAt": "2026-12-28T09:00:58.316Z",
   "problems": [
     {
       "frontendId": "33",
@@ -124,6 +124,14 @@
           "path": "Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "f7a3f4db18fddfef6ffc0ef72c8a2e39fc7114d4",
           "lastSyncedAt": "2026-12-16T17:03:37.564Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.py",
+          "path": "Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
+          "sha": "a15d1e924501d1cea9690f49ad8ef1fc626700a1",
+          "lastSyncedAt": "2026-12-28T09:00:58.316Z"
         }
       ]
     },
