@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T10:47:23.335Z",
+  "updatedAt": "2026-12-28T10:48:24.355Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2279,7 +2279,7 @@
           "filename": "2460-apply-operations-to-an-array.py",
           "path": "Easy/2460-apply-operations-to-an-array/2460-apply-operations-to-an-array.py",
           "sha": "eb59b8aaf187bbee2dad6ff3a96bddfbbc2b6816",
-          "lastSyncedAt": "2026-12-28T10:47:23.335Z"
+          "lastSyncedAt": "2026-12-28T10:48:24.355Z"
         }
       ]
     },
