@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T09:50:54.640Z",
+  "updatedAt": "2026-12-28T09:59:08.836Z",
   "problems": [
     {
       "frontendId": "1",
@@ -132,6 +132,14 @@
           "path": "Easy/0027-remove-element/0027-remove-element.cpp",
           "sha": "a9afe27b9d958b2e8390291afbe49bf1cc23acf4",
           "lastSyncedAt": "2026-12-16T17:08:57.243Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "Easy/0027-remove-element/0027-remove-element.py",
+          "sha": "17ad183748cfcf2d193d31f239ac36d0555861a2",
+          "lastSyncedAt": "2026-12-28T09:59:08.836Z"
         }
       ]
     },
