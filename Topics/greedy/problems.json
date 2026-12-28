@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T17:05:33.857Z",
+  "updatedAt": "2026-12-28T09:35:26.086Z",
   "problems": [
     {
       "frontendId": "11",
@@ -164,6 +164,14 @@
           "path": "Easy/0680-valid-palindrome-ii/0680-valid-palindrome-ii.java",
           "sha": "6844cc5642853ccc7f7c4c123e9dc23acb715403",
           "lastSyncedAt": "2026-12-16T17:03:16.464Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0680-valid-palindrome-ii.py",
+          "path": "Easy/0680-valid-palindrome-ii/0680-valid-palindrome-ii.py",
+          "sha": "5fb11b4facf99fdd7fe1b905ba8943e9a536d714",
+          "lastSyncedAt": "2026-12-28T09:35:26.086Z"
         }
       ]
     },
