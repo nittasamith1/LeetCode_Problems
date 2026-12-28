@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T13:44:55.021Z",
+  "updatedAt": "2026-12-28T10:47:23.335Z",
   "problems": [
     {
       "frontendId": "54",
@@ -324,6 +324,26 @@
           "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "f4965b39b9ebb95f83b0f00058d7551c8946a0c2",
           "lastSyncedAt": "2026-12-17T13:44:55.021Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2460",
+      "title": "Apply Operations to an Array",
+      "slug": "apply-operations-to-an-array",
+      "problemName": "2460-apply-operations-to-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-operations-to-an-array/",
+      "folderPath": "Easy/2460-apply-operations-to-an-array/",
+      "readmePath": "Easy/2460-apply-operations-to-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2460-apply-operations-to-an-array.py",
+          "path": "Easy/2460-apply-operations-to-an-array/2460-apply-operations-to-an-array.py",
+          "sha": "eb59b8aaf187bbee2dad6ff3a96bddfbbc2b6816",
+          "lastSyncedAt": "2026-12-28T10:47:23.335Z"
         }
       ]
     },
