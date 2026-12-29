@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 300 | 189 | 106 | 5 |
+| 301 | 189 | 107 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 80 days | 114 |
+| 2 days | 80 days | 115 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-22 | 2 |
 | 2026-12-08 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 3 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-28 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 139 | 46% |
+| Array | 140 | 47% |
 | Math | 57 | 19% |
 | String | 57 | 19% |
 | Hash Table | 52 | 17% |
-| Two Pointers | 49 | 16% |
+| Two Pointers | 50 | 17% |
 | Database | 40 | 13% |
-| Sorting | 38 | 13% |
+| Sorting | 39 | 13% |
 | Simulation | 22 | 7% |
 | Stack | 21 | 7% |
 | Binary Search | 19 | 6% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 139 |
+| [Array](Topics/array/) | 140 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 19 |
@@ -73,7 +73,7 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 18 |
+| [Greedy](Topics/greedy/) | 19 |
 | [Hash Table](Topics/hash-table/) | 52 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
@@ -99,14 +99,15 @@ Contains topicwise list of solved problems.
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 22 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
-| [Sorting](Topics/sorting/) | 38 |
+| [Sorting](Topics/sorting/) | 39 |
 | [Stack](Topics/stack/) | 21 |
 | [String](Topics/string/) | 57 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
+| [Timsort](Topics/timsort/) | 1 |
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 49 |
+| [Two Pointers](Topics/two-pointers/) | 50 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
