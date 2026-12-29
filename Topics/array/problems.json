@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T09:51:51.018Z",
+  "updatedAt": "2026-12-29T10:09:10.884Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1600,6 +1600,26 @@
           "path": "Medium/0875-koko-eating-bananas/0875-koko-eating-bananas.java",
           "sha": "2554a31eeb37d5ad0d222ede4015da532c0d6ccd",
           "lastSyncedAt": "2026-12-16T17:04:38.665Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "Medium/0881-boats-to-save-people/",
+      "readmePath": "Medium/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0881-boats-to-save-people.py",
+          "path": "Medium/0881-boats-to-save-people/0881-boats-to-save-people.py",
+          "sha": "5ad92cea3761a2c5367a91ddf9ffe4f12db83fe5",
+          "lastSyncedAt": "2026-12-29T10:09:10.884Z"
         }
       ]
     },
