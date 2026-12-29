@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "timsort",
+    "name": "Timsort",
+    "tagId": "88201"
+  },
+  "updatedAt": "2026-12-29T10:09:10.884Z",
+  "problems": [
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "Medium/0881-boats-to-save-people/",
+      "readmePath": "Medium/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0881-boats-to-save-people.py",
+          "path": "Medium/0881-boats-to-save-people/0881-boats-to-save-people.py",
+          "sha": "5ad92cea3761a2c5367a91ddf9ffe4f12db83fe5",
+          "lastSyncedAt": "2026-12-29T10:09:10.884Z"
+        }
+      ]
+    }
+  ]
+}
