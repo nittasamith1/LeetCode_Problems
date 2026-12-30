@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T13:46:09.035Z",
+  "updatedAt": "2026-12-30T08:52:03.643Z",
   "problems": [
     {
       "frontendId": "2",
@@ -552,6 +552,26 @@
           "path": "0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "6c37dbba7a050c2de584c702ff5a72e71ad49f09",
           "lastSyncedAt": "2026-12-16T16:25:57.894Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1015",
+      "title": "Smallest Integer Divisible by K",
+      "slug": "smallest-integer-divisible-by-k",
+      "problemName": "1015-smallest-integer-divisible-by-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-integer-divisible-by-k/",
+      "folderPath": "Medium/1015-smallest-integer-divisible-by-k/",
+      "readmePath": "Medium/1015-smallest-integer-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1015-smallest-integer-divisible-by-k.py",
+          "path": "Medium/1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.py",
+          "sha": "b55a41b1161c6b1a59f206c73d33e433fdfdaf4e",
+          "lastSyncedAt": "2026-12-30T08:52:03.643Z"
         }
       ]
     },
