@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 303 | 189 | 109 | 5 |
+| 304 | 189 | 110 | 5 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
@@ -38,7 +38,7 @@ Contains topicwise list of solved problems.
 | Math | 58 | 19% |
 | String | 58 | 19% |
 | Hash Table | 54 | 18% |
-| Two Pointers | 51 | 17% |
+| Two Pointers | 52 | 17% |
 | Database | 40 | 13% |
 | Sorting | 39 | 13% |
 | Simulation | 22 | 7% |
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Linked List](Topics/linked-list/) | 19 |
+| [Linked List](Topics/linked-list/) | 20 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 58 |
 | [Matrix](Topics/matrix/) | 13 |
@@ -108,6 +108,6 @@ Contains topicwise list of solved problems.
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 51 |
+| [Two Pointers](Topics/two-pointers/) | 52 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
