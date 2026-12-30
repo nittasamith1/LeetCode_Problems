@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-29T10:09:10.884Z",
+  "updatedAt": "2026-12-30T09:35:00.711Z",
   "problems": [
     {
       "frontendId": "5",
@@ -756,6 +756,26 @@
           "path": "Easy/0680-valid-palindrome-ii/0680-valid-palindrome-ii.py",
           "sha": "5fb11b4facf99fdd7fe1b905ba8943e9a536d714",
           "lastSyncedAt": "2026-12-28T09:37:30.570Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "763",
+      "title": "Partition Labels",
+      "slug": "partition-labels",
+      "problemName": "0763-partition-labels",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-labels/",
+      "folderPath": "Medium/0763-partition-labels/",
+      "readmePath": "Medium/0763-partition-labels/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0763-partition-labels.py",
+          "path": "Medium/0763-partition-labels/0763-partition-labels.py",
+          "sha": "e75546ed31d8ac84500220bcd07ea1c830565c0b",
+          "lastSyncedAt": "2026-12-30T09:35:00.711Z"
         }
       ]
     },
