@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:09:10.884Z",
+  "updatedAt": "2026-12-30T10:20:08.345Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1680,6 +1680,14 @@
           "path": "Easy/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "20ec339da1342a29f37d86123b3ca4885aa7c84b",
           "lastSyncedAt": "2026-12-16T17:06:52.217Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0922-sort-array-by-parity-ii.py",
+          "path": "Easy/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.py",
+          "sha": "a38782ceb9e6b4e74e89f7c8322fb04999bc3279",
+          "lastSyncedAt": "2026-12-30T10:20:08.345Z"
         }
       ]
     },
