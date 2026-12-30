@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 302 | 189 | 108 | 5 |
+| 303 | 189 | 109 | 5 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
@@ -36,14 +36,14 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 140 | 46% |
 | Math | 58 | 19% |
-| String | 57 | 19% |
-| Hash Table | 53 | 18% |
-| Two Pointers | 50 | 17% |
+| String | 58 | 19% |
+| Hash Table | 54 | 18% |
+| Two Pointers | 51 | 17% |
 | Database | 40 | 13% |
 | Sorting | 39 | 13% |
 | Simulation | 22 | 7% |
 | Stack | 21 | 7% |
-| Binary Search | 19 | 6% |
+| Greedy | 20 | 7% |
 
 ## Topics
 
@@ -73,8 +73,8 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 19 |
-| [Hash Table](Topics/hash-table/) | 53 |
+| [Greedy](Topics/greedy/) | 20 |
+| [Hash Table](Topics/hash-table/) | 54 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -101,13 +101,13 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 39 |
 | [Stack](Topics/stack/) | 21 |
-| [String](Topics/string/) | 57 |
+| [String](Topics/string/) | 58 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 50 |
+| [Two Pointers](Topics/two-pointers/) | 51 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
