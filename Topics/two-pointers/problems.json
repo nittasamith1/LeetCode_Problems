@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-30T09:35:00.711Z",
+  "updatedAt": "2026-12-30T10:04:13.569Z",
   "problems": [
     {
       "frontendId": "5",
@@ -284,6 +284,26 @@
           "path": "Medium/0080-remove-duplicates-from-sorted-array-ii/0080-remove-duplicates-from-sorted-array-ii.py",
           "sha": "d1bdea0294b62b9a77ddea48ff5e92b632dba000",
           "lastSyncedAt": "2026-12-29T09:51:51.018Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "86",
+      "title": "Partition List",
+      "slug": "partition-list",
+      "problemName": "0086-partition-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-list/",
+      "folderPath": "Medium/0086-partition-list/",
+      "readmePath": "Medium/0086-partition-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0086-partition-list.py",
+          "path": "Medium/0086-partition-list/0086-partition-list.py",
+          "sha": "d3a6981e6d07f69c636a05cdfeb4a1945ce93b88",
+          "lastSyncedAt": "2026-12-30T10:04:13.569Z"
         }
       ]
     },
