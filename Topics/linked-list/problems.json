@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-16T16:55:07.251Z",
+  "updatedAt": "2026-12-30T10:04:13.569Z",
   "problems": [
     {
       "frontendId": "2",
@@ -124,6 +124,26 @@
           "path": "Medium/0061-rotate-list/0061-rotate-list.py",
           "sha": "2162b01a0cd8c3705b7f1c22d4de3fda11a0a900",
           "lastSyncedAt": "2026-12-16T16:43:44.019Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "86",
+      "title": "Partition List",
+      "slug": "partition-list",
+      "problemName": "0086-partition-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-list/",
+      "folderPath": "Medium/0086-partition-list/",
+      "readmePath": "Medium/0086-partition-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0086-partition-list.py",
+          "path": "Medium/0086-partition-list/0086-partition-list.py",
+          "sha": "d3a6981e6d07f69c636a05cdfeb4a1945ce93b88",
+          "lastSyncedAt": "2026-12-30T10:04:13.569Z"
         }
       ]
     },
