@@ -5,7 +5,7 @@
     "name": "Pigeonhole Principle",
     "tagId": "87235"
   },
-  "updatedAt": "2026-12-16T17:00:51.198Z",
+  "updatedAt": "2026-12-30T08:52:03.643Z",
   "problems": [
     {
       "frontendId": "287",
@@ -64,6 +64,26 @@
           "path": "Easy/0961-n-repeated-element-in-size-2n-array/0961-n-repeated-element-in-size-2n-array.java",
           "sha": "b23dd0bd5f02f451a398effd0eb7f0702af00faf",
           "lastSyncedAt": "2026-12-16T17:00:51.198Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1015",
+      "title": "Smallest Integer Divisible by K",
+      "slug": "smallest-integer-divisible-by-k",
+      "problemName": "1015-smallest-integer-divisible-by-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-integer-divisible-by-k/",
+      "folderPath": "Medium/1015-smallest-integer-divisible-by-k/",
+      "readmePath": "Medium/1015-smallest-integer-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1015-smallest-integer-divisible-by-k.py",
+          "path": "Medium/1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.py",
+          "sha": "b55a41b1161c6b1a59f206c73d33e433fdfdaf4e",
+          "lastSyncedAt": "2026-12-30T08:52:03.643Z"
         }
       ]
     }
