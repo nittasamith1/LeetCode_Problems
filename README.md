@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 301 | 189 | 107 | 5 |
+| 302 | 189 | 108 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 80 days | 115 |
+| 3 days | 80 days | 116 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-08 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 3 |
 | 2026-12-11 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 140 | 47% |
-| Math | 57 | 19% |
+| Array | 140 | 46% |
+| Math | 58 | 19% |
 | String | 57 | 19% |
-| Hash Table | 52 | 17% |
+| Hash Table | 53 | 18% |
 | Two Pointers | 50 | 17% |
 | Database | 40 | 13% |
 | Sorting | 39 | 13% |
@@ -74,13 +74,13 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 19 |
-| [Hash Table](Topics/hash-table/) | 52 |
+| [Hash Table](Topics/hash-table/) | 53 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 57 |
+| [Math](Topics/math/) | 58 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
@@ -88,7 +88,7 @@ Contains topicwise list of solved problems.
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 8 |
 | [Ordered Set](Topics/ordered-set/) | 2 |
-| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
+| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Prime Factorization](Topics/prime-factorization/) | 2 |
 | [Queue](Topics/queue/) | 6 |
