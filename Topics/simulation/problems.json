@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-31T09:12:04.214Z",
+  "updatedAt": "2026-12-31T10:37:30.747Z",
   "problems": [
     {
       "frontendId": "54",
@@ -364,6 +364,26 @@
           "path": "Easy/2460-apply-operations-to-an-array/2460-apply-operations-to-an-array.py",
           "sha": "eb59b8aaf187bbee2dad6ff3a96bddfbbc2b6816",
           "lastSyncedAt": "2026-12-28T10:48:24.355Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3477",
+      "title": "Fruits Into Baskets II",
+      "slug": "fruits-into-baskets-ii",
+      "problemName": "3477-fruits-into-baskets-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fruits-into-baskets-ii/",
+      "folderPath": "Easy/3477-fruits-into-baskets-ii/",
+      "readmePath": "Easy/3477-fruits-into-baskets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3477-fruits-into-baskets-ii.py",
+          "path": "Easy/3477-fruits-into-baskets-ii/3477-fruits-into-baskets-ii.py",
+          "sha": "ec3edfe24911aa42d962c11f7f1f41793f9d63d2",
+          "lastSyncedAt": "2026-12-31T10:37:30.747Z"
         }
       ]
     },
