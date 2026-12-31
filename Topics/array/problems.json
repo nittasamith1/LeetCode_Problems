@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T10:36:51.950Z",
+  "updatedAt": "2026-12-31T08:55:19.681Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2264,6 +2264,26 @@
           "path": "Medium/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "f4965b39b9ebb95f83b0f00058d7551c8946a0c2",
           "lastSyncedAt": "2026-12-17T13:44:55.021Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2161",
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "problemName": "2161-partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+      "folderPath": "Medium/2161-partition-array-according-to-given-pivot/",
+      "readmePath": "Medium/2161-partition-array-according-to-given-pivot/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2161-partition-array-according-to-given-pivot.py",
+          "path": "Medium/2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.py",
+          "sha": "bc1509a706f1fb67c4c8f398688156d2215b35ac",
+          "lastSyncedAt": "2026-12-31T08:55:19.681Z"
         }
       ]
     },
