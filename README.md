@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 305 | 189 | 111 | 5 |
+| 306 | 189 | 112 | 5 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 3 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 141 | 46% |
+| Array | 142 | 46% |
 | Math | 58 | 19% |
 | String | 58 | 19% |
-| Hash Table | 54 | 18% |
+| Hash Table | 55 | 18% |
 | Two Pointers | 53 | 17% |
 | Database | 40 | 13% |
 | Sorting | 39 | 13% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 141 |
+| [Array](Topics/array/) | 142 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 19 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 20 |
-| [Hash Table](Topics/hash-table/) | 54 |
+| [Hash Table](Topics/hash-table/) | 55 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 23 |
-| [Sliding Window](Topics/sliding-window/) | 15 |
+| [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 39 |
 | [Stack](Topics/stack/) | 21 |
 | [String](Topics/string/) | 58 |
