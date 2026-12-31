@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T09:35:00.711Z",
+  "updatedAt": "2026-12-31T09:50:47.115Z",
   "problems": [
     {
       "frontendId": "1",
@@ -648,6 +648,26 @@
           "path": "0819-most-common-word/0819-most-common-word.py",
           "sha": "dc286f6c347e3752d1f9ae30dad09b90bc26f064",
           "lastSyncedAt": "2026-12-16T16:27:58.355Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "Medium/0904-fruit-into-baskets/",
+      "readmePath": "Medium/0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0904-fruit-into-baskets.py",
+          "path": "Medium/0904-fruit-into-baskets/0904-fruit-into-baskets.py",
+          "sha": "64ae75abffa58f4efa3e3193c826fbbf4ea1eb09",
+          "lastSyncedAt": "2026-12-31T09:50:47.115Z"
         }
       ]
     },
