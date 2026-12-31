@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-16T17:01:43.047Z",
+  "updatedAt": "2026-12-31T10:37:30.747Z",
   "problems": [
     {
       "frontendId": "493",
@@ -24,6 +24,26 @@
           "path": "Hard/0493-reverse-pairs/0493-reverse-pairs.py",
           "sha": "774d3a079eac815f5f3b655bde40068b9bf22440",
           "lastSyncedAt": "2026-12-16T16:42:52.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3477",
+      "title": "Fruits Into Baskets II",
+      "slug": "fruits-into-baskets-ii",
+      "problemName": "3477-fruits-into-baskets-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fruits-into-baskets-ii/",
+      "folderPath": "Easy/3477-fruits-into-baskets-ii/",
+      "readmePath": "Easy/3477-fruits-into-baskets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3477-fruits-into-baskets-ii.py",
+          "path": "Easy/3477-fruits-into-baskets-ii/3477-fruits-into-baskets-ii.py",
+          "sha": "ec3edfe24911aa42d962c11f7f1f41793f9d63d2",
+          "lastSyncedAt": "2026-12-31T10:37:30.747Z"
         }
       ]
     },
