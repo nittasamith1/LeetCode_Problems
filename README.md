@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 306 | 189 | 112 | 5 |
+| 307 | 190 | 112 | 5 |
 
 ## Activity
 
@@ -28,31 +28,31 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 3 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 142 | 46% |
+| Array | 143 | 47% |
 | Math | 58 | 19% |
 | String | 58 | 19% |
 | Hash Table | 55 | 18% |
 | Two Pointers | 53 | 17% |
 | Database | 40 | 13% |
 | Sorting | 39 | 13% |
-| Simulation | 23 | 8% |
+| Simulation | 24 | 8% |
 | Stack | 21 | 7% |
-| Greedy | 20 | 7% |
+| Binary Search | 20 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 142 |
+| [Array](Topics/array/) | 143 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
-| [Binary Search](Topics/binary-search/) | 19 |
+| [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 16 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -87,7 +87,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Stack](Topics/monotonic-stack/) | 8 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 8 |
-| [Ordered Set](Topics/ordered-set/) | 2 |
+| [Ordered Set](Topics/ordered-set/) | 3 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Prime Factorization](Topics/prime-factorization/) | 2 |
@@ -95,9 +95,9 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 11 |
-| [Segment Tree](Topics/segment-tree/) | 2 |
+| [Segment Tree](Topics/segment-tree/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 23 |
+| [Simulation](Topics/simulation/) | 24 |
 | [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 39 |
 | [Stack](Topics/stack/) | 21 |
