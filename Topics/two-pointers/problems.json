@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-31T09:10:51.994Z",
+  "updatedAt": "2026-12-31T09:12:04.214Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1023,7 +1023,7 @@
           "filename": "2161-partition-array-according-to-given-pivot.py",
           "path": "Medium/2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.py",
           "sha": "bc1509a706f1fb67c4c8f398688156d2215b35ac",
-          "lastSyncedAt": "2026-12-31T09:10:51.994Z"
+          "lastSyncedAt": "2026-12-31T09:12:04.214Z"
         }
       ]
     },
