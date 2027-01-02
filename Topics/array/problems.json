@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T10:39:34.201Z",
+  "updatedAt": "2027-01-02T07:27:57.959Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1848,6 +1848,26 @@
           "path": "Easy/1299-replace-elements-with-greatest-element-on-right-side/1299-replace-elements-with-greatest-element-on-right-side.java",
           "sha": "f088ab2d1c1d13af5df28fc5e35d5dd55797e054",
           "lastSyncedAt": "2026-12-16T16:44:45.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1313",
+      "title": "Decompress Run-Length Encoded List",
+      "slug": "decompress-run-length-encoded-list",
+      "problemName": "1313-decompress-run-length-encoded-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/decompress-run-length-encoded-list/",
+      "folderPath": "Easy/1313-decompress-run-length-encoded-list/",
+      "readmePath": "Easy/1313-decompress-run-length-encoded-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1313-decompress-run-length-encoded-list.py",
+          "path": "Easy/1313-decompress-run-length-encoded-list/1313-decompress-run-length-encoded-list.py",
+          "sha": "dd3da1ec246b9623fd117a5df60d1198bf1d80c4",
+          "lastSyncedAt": "2027-01-02T07:27:57.959Z"
         }
       ]
     },
