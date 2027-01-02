@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 307 | 190 | 112 | 5 |
+| 308 | 191 | 112 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 80 days | 117 |
+| 1 days | 80 days | 118 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-10 | 3 |
 | 2026-12-11 | 1 |
 | 2026-12-13 | 2 |
 | 2026-12-14 | 2 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 1 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 143 | 47% |
+| Array | 144 | 47% |
 | Math | 58 | 19% |
 | String | 58 | 19% |
 | Hash Table | 55 | 18% |
@@ -43,13 +43,13 @@ Contains topicwise list of solved problems.
 | Sorting | 39 | 13% |
 | Simulation | 24 | 8% |
 | Stack | 21 | 7% |
-| Binary Search | 20 | 7% |
+| Binary Search | 20 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 143 |
+| [Array](Topics/array/) | 144 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Search](Topics/binary-search/) | 20 |
